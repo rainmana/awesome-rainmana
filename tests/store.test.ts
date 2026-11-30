@@ -142,4 +142,37 @@ describe('real local D1 candidate isolation', () => {
     expect((await store.entries('baseline')).map(r => r.repository.id)).toEqual([2]);
     expect(JSON.stringify(await local.db.prepare('SELECT payload_json FROM page_cache').all())).not.toContain('PRIVATE_CANARY');
   });
+
+  it('reconciles a restricted discovery that returns public against its history without unrestricting it', async () => {
+    await seed();
+    await synchronize(store, { ...options, fetch: github([[upstream(1, { private: true, visibility: 'private' }), upstream(2)]]) });
+    const returnedRows = [upstream(1, { full_name: 'sample/returned', html_url: 'https://github.com/sample/returned', description: 'Changed while absent.' }), upstream(2)];
+    const returned = await synchronize(store, { ...options, fetch: github([returnedRows]) });
+    expect(returned.ok).toBe(true);
+    if (!returned.ok) throw new Error('unexpected failure');
+    expect(await store.reconciliation(returned.runId)).toMatchObject({ added: [], renamed: [1], metadataChanged: [1], semanticChanged: [1] });
+    expect((await store.entries(returned.runId)).map(r => r.repository.id)).toEqual([2]);
+    const repeated = await synchronize(store, { ...options, fetch: github([returnedRows]) });
+    expect(repeated.ok).toBe(true);
+    if (!repeated.ok) throw new Error('unexpected failure');
+    expect(await store.reconciliation(repeated.runId)).toMatchObject({ added: [], renamed: [], unchanged: [1, 2] });
+    expect((await store.entries(repeated.runId)).map(r => r.repository.id)).toEqual([2]);
+    expect(await local.db.prepare('SELECT github_id FROM visibility_restrictions').all()).toMatchObject({ results: [{ github_id: 1 }] });
+  });
+
+  it('detects reuse of a retained alias after the original repository moved in an earlier run', async () => {
+    await seed();
+    const moved = upstream(1, { full_name: 'sample/moved', html_url: 'https://github.com/sample/moved' });
+    const renamed = await synchronize(store, { ...options, fetch: github([[moved, upstream(2)]]) });
+    expect(renamed.ok).toBe(true);
+    const rows = [moved, upstream(2), upstream(3, { full_name: 'sample/repo-1', html_url: 'https://github.com/sample/repo-1' })];
+    const reused = await synchronize(store, { ...options, fetch: github([rows]) });
+    expect(reused.ok).toBe(true);
+    if (!reused.ok) throw new Error('unexpected failure');
+    expect(await store.reconciliation(reused.runId)).toMatchObject({ added: [3], nameReused: [3] });
+    const repeated = await synchronize(store, { ...options, fetch: github([rows]) });
+    expect(repeated.ok).toBe(true);
+    if (!repeated.ok) throw new Error('unexpected failure');
+    expect(await store.reconciliation(repeated.runId)).toMatchObject({ added: [], nameReused: [] });
+  });
 });

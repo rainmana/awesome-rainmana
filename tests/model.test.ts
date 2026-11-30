@@ -43,3 +43,13 @@ it('flags reused names as distinct identities instead of overwriting their histo
   const report = await reconcile([previous], [replacement]);
   expect(report.nameReused).toEqual([2]); expect(report.added).toEqual([2]); expect(report.notSeen).toEqual([1]);
 });
+
+it('checks all historical owners on rename, but does not treat an identity reclaiming only its own name as reuse', async () => {
+  const previous = record(2); const renamed = structuredClone(previous);
+  renamed.repository.fullName = 'sample/OLD'; renamed.repository.url = 'https://github.com/sample/OLD';
+  const ownAlias = { githubId: 2, fullName: 'sample/old' };
+  const reclaimed = await reconcile([previous], [renamed], [], [ownAlias]);
+  expect(reclaimed.renamed).toEqual([2]); expect(reclaimed.nameReused).toEqual([]);
+  const reused = await reconcile([previous], [renamed], [], [{ githubId: 1, fullName: 'sample/old' }, ownAlias]);
+  expect(reused.renamed).toEqual([2]); expect(reused.nameReused).toEqual([2]); expect(reused.added).toEqual([]);
+});

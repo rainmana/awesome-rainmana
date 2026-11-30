@@ -85,22 +85,33 @@ export const changeReportSchema = z.strictObject({
   semanticChanged: z.array(githubId), unchanged: z.array(githubId), notSeen: z.array(githubId), repeatedlyNotSeen: z.array(githubId),
 });
 export type ChangeReport = z.infer<typeof changeReportSchema>;
+export const repositoryAliasSchema = z.strictObject({ githubId, fullName });
+export type RepositoryAlias = z.infer<typeof repositoryAliasSchema>;
 
 /** Reports historical observations only. No deletion, publication or endorsement authority. */
-export async function reconcile(previous: StarRecord[], current: StarRecord[], priorMissing: number[] = []): Promise<ChangeReport> {
+export async function reconcile(previous: StarRecord[], current: StarRecord[], priorMissing: number[] = [], aliases: RepositoryAlias[] = []): Promise<ChangeReport> {
   const before = new Map(previous.map(r => [r.repository.id, r]));
   const after = new Map(current.map(r => [r.repository.id, r]));
-  const previousNames = new Map(previous.map(r => [r.repository.fullName.toLowerCase(), r.repository.id]));
+  const previousNames = new Map<string, Set<number>>();
+  for (const value of [...aliases, ...previous.map(r => ({ githubId: r.repository.id, fullName: r.repository.fullName }))]) {
+    const alias = repositoryAliasSchema.parse(value);
+    const name = alias.fullName.toLowerCase();
+    const owners = previousNames.get(name) ?? new Set<number>();
+    owners.add(alias.githubId); previousNames.set(name, owners);
+  }
   if (before.size !== previous.length || after.size !== current.length || current.length === 0) throw new Error('INVALID_RECONCILIATION_INPUT');
   const report: ChangeReport = { added: [], renamed: [], nameReused: [], metadataChanged: [], semanticChanged: [], unchanged: [], notSeen: [], repeatedlyNotSeen: [] };
   for (const [id, record] of after) {
     const old = before.get(id);
+    const name = record.repository.fullName.toLowerCase();
+    const renamed = old !== undefined && old.repository.fullName.toLowerCase() !== name;
+    // Report a new assignment, not the same historical collision on every subsequent run.
+    if ((!old || renamed) && [...(previousNames.get(name) ?? [])].some(owner => owner !== id)) report.nameReused.push(id);
     if (!old) {
       report.added.push(id);
-      if (previousNames.has(record.repository.fullName.toLowerCase())) report.nameReused.push(id);
       continue;
     }
-    if (old.repository.fullName.toLowerCase() !== record.repository.fullName.toLowerCase()) report.renamed.push(id);
+    if (renamed) report.renamed.push(id);
     const [a, b] = await Promise.all([recordHashes(old), recordHashes(record)]);
     if (a.metadata !== b.metadata) report.metadataChanged.push(id); else report.unchanged.push(id);
     if (a.semantic !== b.semantic) report.semanticChanged.push(id);

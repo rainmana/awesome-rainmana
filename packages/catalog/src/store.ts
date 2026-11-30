@@ -1,6 +1,6 @@
 import type { D1Database, D1PreparedStatement } from '@cloudflare/workers-types';
-import { canonicalJson, changeReportSchema, recordHashes, starRecordSchema } from './model.ts';
-import type { ChangeReport, StarRecord } from './model.ts';
+import { canonicalJson, changeReportSchema, recordHashes, repositoryAliasSchema, starRecordSchema } from './model.ts';
+import type { ChangeReport, RepositoryAlias, StarRecord } from './model.ts';
 import type { PageCache, PageReceipt, Restriction } from '../../providers/src/github.ts';
 
 export type Run = { id: string; kind: 'legacy' | 'github'; source: string; state: 'running' | 'complete' | 'failed';
@@ -174,11 +174,19 @@ export class ShadowStore {
   }
 
   async discoveryHistory(): Promise<StarRecord[]> {
+    // Internal reconciliation history must survive restrictions; candidate reads still apply the overlay.
     const rows = await this.db.prepare(`SELECT record_json FROM (
       SELECT e.record_json,ROW_NUMBER() OVER(PARTITION BY e.github_id ORDER BY r.completed_at DESC,r.id DESC) AS rank
-      FROM eligible_shadow_entries e JOIN sync_runs r ON r.id=e.run_id JOIN discoveries d ON d.github_id=e.github_id
+      FROM run_entries e JOIN sync_runs r ON r.id=e.run_id JOIN discoveries d ON d.github_id=e.github_id
+      WHERE r.state='complete'
     ) WHERE rank=1`).all<{ record_json: string }>();
     return rows.results.map(r => starRecordSchema.parse(JSON.parse(r.record_json)));
+  }
+  async discoveryAliases(): Promise<RepositoryAlias[]> {
+    const rows = await this.db.prepare(`SELECT a.github_id AS githubId,a.full_name AS fullName
+      FROM repository_aliases a JOIN sync_runs r ON r.id=a.source_run JOIN discoveries d ON d.github_id=a.github_id
+      WHERE r.state='complete' ORDER BY a.github_id,a.full_name`).all<RepositoryAlias>();
+    return rows.results.map(r => repositoryAliasSchema.parse(r));
   }
   async reconciliation(id: string): Promise<ChangeReport | null> {
     const row = await this.db.prepare("SELECT report_json FROM run_reconciliation WHERE run_id=? AND EXISTS(SELECT 1 FROM sync_runs WHERE id=? AND state='complete')")

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "recorded_at": "2026-11-30T06:12:22.045886+00:00",
+  "recorded_at": "2026-11-30T06:21:18.988189+00:00",
   "scope": "Milestone 2 local shadow ingestion; no hosted deployment or production publication",
   "baseline_commit": "f38425036651bb04fabdf39d94c243032552cab1",
   "governance_commit": "94cb2f38cfe7d63c02e74d53135db8cbff7ac916",
@@ -12,9 +12,9 @@
       "worker_build": "passed",
       "test_runner": "Vitest 5.1.2",
       "test_files": 5,
-      "tests_passed": 50,
+      "tests_passed": 53,
       "tests_failed": 0,
-      "test_duration_seconds": 10.09
+      "test_duration_seconds": 10.37
     },
     {
       "command": "npm audit --audit-level=high",
@@ -172,8 +172,8 @@
     "package-lock.json": "0ad3a2b543ada63e095afeb94c30b634bebf587ad597c8328dcc34d6f95faa58",
     "package.json": "5040c93cf8db9f39052376811a3eadc6e2dcb69cfd00f58c5fca7d348ad9b784",
     "packages/catalog/src/legacy.ts": "8d0d6cfdbc2c9d73235511b3efdd953e0494643ed3bc80a535486b95ddbafa91",
-    "packages/catalog/src/model.ts": "20dc568f8594e8731b4f48128cfa7e99288153a7010db7b5ba2f0f8aa5d86c3a",
-    "packages/catalog/src/store.ts": "998639cf77ad29920d110520243039decbc01502222cce0540ef4066d4efdf86",
+    "packages/catalog/src/model.ts": "df0a48d30b01a01a98f79f5188d90df3dd144308dae9e9d573a240e1e052b1e8",
+    "packages/catalog/src/store.ts": "ab64d32d3606f28b2fc6c59dc7070d4ec2d53ca643b6b446a91154ca12472838",
     "packages/providers/src/github.ts": "132cd296d8b57dc1bde52d3c50473165089bf0017e38f89864dc2a4984b681a1",
     "scripts/build-worker.mjs": "aeafee86b88a5f3c2cfa7d2bb4220c0a0516748ca9600ddc53325b5d821acd75",
     "scripts/local-d1.ts": "943566544c036775d5c306b86ec0a90eca64e46cff7cc4fedf50389d73093685",
@@ -181,13 +181,13 @@
     "tests/fixtures.ts": "c8ec762596f6280615779069e8389bb86a55affa02846e3f4ac8c8c353b68507",
     "tests/github.test.ts": "9bfa3ebed8adeb2659d1ef6e84d0fbbcb6487889dee17e2610fc780fe4029bca",
     "tests/legacy.test.ts": "519ff99ee38ef02a00d7d0cac13afcb31c86d5fb1cc3b9e37eb870c55da884d8",
-    "tests/model.test.ts": "32484581accddd4c96f7d78ec3022669cd3853502751b404dad823b06c8a2bfa",
-    "tests/store.test.ts": "3eefccb72e597ae0bc868432bbca4eed8704eefb1830c2dcf0d63b5dfca80d56",
+    "tests/model.test.ts": "f38885a416f5b9eaf92cbc805fd317604c00ba311e39d2a52dc4079fbe7e7d8e",
+    "tests/store.test.ts": "9cb7084a1e801cf630bf12e09f937d09ae001685e3873da28c76532750d70a34",
     "tests/worker.test.ts": "fa767f3eb8a8a29926b2ed4dec3b85acf893967e67d92ffb1abbe7c21def3403",
     "tsconfig.json": "aaac577c2a54c31831120fc12e5873b9e908ad022cf018b96abb00044ddbbf37",
     "vitest.config.ts": "0c5407efa80b277cf83d851539c44f9760b7c2cfa9a69d2546cfd3f3596ca5c8",
     "workers/ingest/src/index.ts": "77cdef923486c324efa6ba2225fa44168d0484e022f75237c4702e7f748634b8",
-    "workers/ingest/src/sync.ts": "127c48eccd89efdecf06dbad3e4cc88b6bac2b6b473748e2934d2004d660de6b"
+    "workers/ingest/src/sync.ts": "dfc37b980bf12cfaf559475d5b108890112febf188396a38729ad867ae6ddbe0"
   },
   "not_executed": [
     "Cloudflare hosted deployment",
@@ -197,5 +197,23 @@
     "seven-day/14-cycle parallel acceptance",
     "live website/D1/R2 rollback"
   ],
-  "review_status_source": "See the exact-head GitHub PR CI checks and independent Codex review receipt; this file does not assert future review results."
+  "review_status_source": "See the exact-head GitHub PR CI checks and independent Codex review receipt; this file does not assert future review results.",
+  "live_runs_implementation_commit": "bd1213304dcb603aea76143f48eb91e84f383734",
+  "review_regressions": {
+    "initial_review_commit": "bd1213304dcb603aea76143f48eb91e84f383734",
+    "findings": [
+      "https://github.com/rainmana/awesome-rainmana/pull/3#discussion_r4735617228",
+      "https://github.com/rainmana/awesome-rainmana/pull/3#discussion_r4735617238"
+    ],
+    "reproduction": {
+      "tests_failed_before_fix": 2,
+      "command": "npm test -- tests/store.test.ts -t 'reconciles a restricted|detects reuse of a retained'"
+    },
+    "fixes": [
+      "Historical reconciliation reads completed observations independently of the sticky visibility overlay; candidate reads remain restricted.",
+      "Name reuse consults all retained aliases and stable IDs on additions/renames, without repeating unchanged assignments."
+    ],
+    "final_local_validation": "53 tests passed; strict typecheck and Worker build passed. Three new regressions cover both findings plus alias ownership/reclaim behavior.",
+    "live_receipts_scope": "The three live transport traversals preceded these reconciliation-only fixes; final source hashes and local regression results include the fixes. Final CI/review are recorded on the PR."
+  }
 }

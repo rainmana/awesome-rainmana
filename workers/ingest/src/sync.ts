@@ -24,7 +24,7 @@ export async function synchronize(store: ShadowStore, options: Omit<GitHubOption
     // Calculate the report before completion. It is informational, never permission to publish.
     const priorEntries = await store.discoveryHistory();
     const priorMissing = previous ? (await store.reconciliation(previous.id))?.notSeen ?? [] : [];
-    const changes = await reconcile(priorEntries, result.capture.records, priorMissing);
+    const changes = await reconcile(priorEntries, result.capture.records, priorMissing, await store.discoveryAliases());
     const cache = options.cache;
     if (!cache) await new D1PageCache(store.db, store.now).prune();
     await store.complete(handle, result.capture.records.length, result.capture.fingerprint, changes);
