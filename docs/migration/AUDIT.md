@@ -45,7 +45,7 @@ The traversal is complete at the HTTP pagination level, not an atomic server sna
 | Existing workflow allows force-with-lease | `categorize-repos.yml:41` specifies `--force-with-lease`. This predates the migration and conflicts with the requested future policy. It was neither exercised nor changed by this audit. |
 | Provider failures are hidden | Legacy `openai.ChatCompletion.create` plus unpinned `openai` is compatibility-sensitive. All exceptions become `other`; there is no cache or prior-classification retention. Actual installed SDK/version and provider execution were not validated here. |
 | Network and dependency limits absent | Metadata requests have no explicit timeout/retry policy; packages are unpinned; action references are mutable version tags; no explicit workflow permissions or concurrency controls are declared. |
-| No PR verification pipeline | Both workflows only support schedules/manual dispatch. No lint, test, build, privacy or preservation checks run on PRs. |
+| No repository-owned PR verification workflow | Both workflows only support schedules/manual dispatch. No lint, test, build, privacy or preservation checks run on PRs. |
 | Governance absent locally | No `AGENTS.md`, `CODEOWNERS`, security policy, dependency lockfile, deploy configuration, schemas or tests existed among the seven tracked files. |
 
 These are audit findings, not authorization to modify the active jobs. Remediation belongs in separately reviewed PRs after architecture authorization. Adding a new workflow is also a reviewable policy change, not an implicit part of this packet.

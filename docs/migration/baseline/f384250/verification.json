@@ -413,7 +413,7 @@
     }
   ],
   "not_executed": [
-    "PR CI (no PR-triggered workflow)",
+    "Repository-owned PR test CI (no PR-triggered test workflow)",
     "independent GitHub Codex review completion",
     "Cloudflare deployment",
     "Jev authenticated contract test",

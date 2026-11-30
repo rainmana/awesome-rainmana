@@ -47,7 +47,7 @@ Use semantic code releases, independently versioned ontology/export schemas and 
 | Environment isolation | Inspect deployed bindings/secrets/hosts; staging token cannot deploy/publish production | No environments deployed |
 | Restore prior publication | Git bundle restore now; future D1/R2/website rollback with current revocations | Local Git restore executed; deployed rollback pending |
 | Automated tests actually execute | Saved commands/results tied to commit/head | Offline audit tests and byte reproduction executed; see verification evidence |
-| Passing CI | Exact PR-head checks, logs and branch policy | No PR-triggered CI exists; no CI workflow changed in this packet |
+| Passing CI | Exact PR-head checks, logs and branch policy | No repository-owned PR test workflow exists; no CI workflow changed in this packet |
 | Independent review | GitHub Codex review on PR, resolved findings, current head | Requested after PR creation; completion must be checked on GitHub |
 | Deployment validation | Real staging URL, runtime checks, measured accessibility/search/performance | Not deployed; no deployment evidence claimed |
 
