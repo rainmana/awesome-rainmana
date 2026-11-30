@@ -1,0 +1,317 @@
+{
+  "observed_at": "2026-11-30T02:23:16.502612+00:00",
+  "read_only": true,
+  "endpoints": {
+    "repository": {
+      "endpoint": "repos/rainmana/awesome-rainmana",
+      "exit_code": 0,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:17 GMT",
+        "etag": "W/\"4ab9936ff72c5f05736a186af5a75914485a2239592cf71728a2dee7ee998406\"",
+        "x-github-request-id": "402D:141DB2:3F7B478:CC9EEF4:6B0CDE14",
+        "x-ratelimit-remaining": "14938",
+        "x-ratelimit-reset": "1796008269"
+      },
+      "data": {
+        "id": 752133291,
+        "node_id": "R_kgDOLNSkqw",
+        "full_name": "rainmana/awesome-rainmana",
+        "visibility": "public",
+        "default_branch": "master",
+        "stargazers_count": 47,
+        "forks_count": 4,
+        "subscribers_count": 1,
+        "size": 13243,
+        "created_at": "2024-02-03T05:47:42Z",
+        "updated_at": "2026-11-26T20:05:45Z",
+        "pushed_at": "2026-11-30T00:27:30Z",
+        "license": {
+          "key": "cc0-1.0",
+          "name": "Creative Commons Zero v1.0 Universal",
+          "spdx_id": "CC0-1.0",
+          "url": "https://api.github.com/licenses/cc0-1.0",
+          "node_id": "MDc6TGljZW5zZTY="
+        },
+        "homepage": "",
+        "has_pages": false,
+        "archived": false,
+        "disabled": false,
+        "allow_auto_merge": false
+      }
+    },
+    "branches": {
+      "endpoint": "repos/rainmana/awesome-rainmana/branches",
+      "exit_code": 0,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:17 GMT",
+        "etag": "W/\"801a95d161f9a8fb5f1337df4131443330c18e7485e30e70ba72157d665c8e99\"",
+        "x-github-request-id": "9448:2C4BAE:42A1325:D6C539E:6B0CDE15",
+        "x-ratelimit-remaining": "14937",
+        "x-ratelimit-reset": "1796008269"
+      },
+      "data": [
+        {
+          "name": "master",
+          "commit": {
+            "sha": "f38425036651bb04fabdf39d94c243032552cab1",
+            "url": "https://api.github.com/repos/rainmana/awesome-rainmana/commits/f38425036651bb04fabdf39d94c243032552cab1"
+          },
+          "protected": false
+        }
+      ]
+    },
+    "protection": {
+      "endpoint": "repos/rainmana/awesome-rainmana/branches/master/protection",
+      "exit_code": 1,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:18 GMT",
+        "x-github-request-id": "83CD:1481E3:7F935B7:195140A9:6B0CDE15",
+        "x-ratelimit-remaining": "14936",
+        "x-ratelimit-reset": "1796008269"
+      },
+      "data": {
+        "message": "Resource not accessible by integration",
+        "documentation_url": "https://docs.github.com/rest/branches/branch-protection#get-branch-protection",
+        "status": "403"
+      }
+    },
+    "rulesets": {
+      "endpoint": "repos/rainmana/awesome-rainmana/rulesets",
+      "exit_code": 0,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:18 GMT",
+        "etag": "\"7195cae8f3ba22d0eb2c955198c8db4bf258f6b21a26679e34c512061fcf2ff3\"",
+        "x-github-request-id": "8BFB:3F0848:1112871:375B4E4:6B0CDE16",
+        "x-ratelimit-remaining": "14935",
+        "x-ratelimit-reset": "1796008269"
+      },
+      "data": []
+    },
+    "actions_permissions": {
+      "endpoint": "repos/rainmana/awesome-rainmana/actions/permissions",
+      "exit_code": 1,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:18 GMT",
+        "x-github-request-id": "402D:141DB2:3F7BF46:CCA1223:6B0CDE15",
+        "x-ratelimit-remaining": "14994",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "data": {
+        "message": "Resource not accessible by integration",
+        "documentation_url": "https://docs.github.com/rest/actions/permissions#get-github-actions-permissions-for-a-repository",
+        "status": "403"
+      }
+    },
+    "workflow_permissions": {
+      "endpoint": "repos/rainmana/awesome-rainmana/actions/permissions/workflow",
+      "exit_code": 1,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:19 GMT",
+        "x-github-request-id": "CCE2:B9BAC:BAB61BD:24FEEECA:6B0CDE16",
+        "x-ratelimit-remaining": "14993",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "data": {
+        "message": "Resource not accessible by integration",
+        "documentation_url": "https://docs.github.com/rest/actions/permissions#get-default-workflow-permissions-for-a-repository",
+        "status": "403"
+      }
+    },
+    "workflows": {
+      "endpoint": "repos/rainmana/awesome-rainmana/actions/workflows",
+      "exit_code": 0,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:19 GMT",
+        "etag": "W/\"448101e6e26f318efb75bd410534466a170a39ccaa47690b8ae0d34f485102b9\"",
+        "x-github-request-id": "A0E6:34AC9:8D49D99:1BFB4660:6B0CDE17",
+        "x-ratelimit-remaining": "14934",
+        "x-ratelimit-reset": "1796008269"
+      },
+      "data": {
+        "total_count": 2,
+        "workflows": [
+          {
+            "id": 156811283,
+            "node_id": "W_kwDOLNSkq84JWMAT",
+            "name": "Categorize Repositories",
+            "path": ".github/workflows/categorize-repos.yml",
+            "state": "active",
+            "created_at": "2025-04-17T15:01:47.000-06:00",
+            "updated_at": "2025-04-17T15:01:47.000-06:00",
+            "url": "https://api.github.com/repos/rainmana/awesome-rainmana/actions/workflows/156811283",
+            "html_url": "https://github.com/rainmana/awesome-rainmana/blob/master/.github/workflows/categorize-repos.yml",
+            "badge_url": "https://github.com/rainmana/awesome-rainmana/workflows/Categorize%20Repositories/badge.svg"
+          },
+          {
+            "id": 84727256,
+            "node_id": "W_kwDOLNSkq84FDNXY",
+            "name": "update awesome-stars",
+            "path": ".github/workflows/schedules.yml",
+            "state": "active",
+            "created_at": "2024-02-02T22:47:47.000-07:00",
+            "updated_at": "2024-02-02T22:47:47.000-07:00",
+            "url": "https://api.github.com/repos/rainmana/awesome-rainmana/actions/workflows/84727256",
+            "html_url": "https://github.com/rainmana/awesome-rainmana/blob/master/.github/workflows/schedules.yml",
+            "badge_url": "https://github.com/rainmana/awesome-rainmana/workflows/update%20awesome-stars/badge.svg"
+          }
+        ]
+      }
+    },
+    "runs": {
+      "endpoint": "repos/rainmana/awesome-rainmana/actions/runs?per_page=8",
+      "exit_code": 0,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:19 GMT",
+        "etag": "W/\"d25080a3f3b2afc311d8eafed0d978e6655ced5e0a0cad414b2d384ff25f6545\"",
+        "link": "<https://api.github.com/repositories/752133291/actions/runs?per_page=8&page=2>; rel=\"next\", <https://api.github.com/repositories/752133291/actions/runs?per_page=8&page=83>; rel=\"last\"",
+        "x-github-request-id": "25D9:33D93:4262B7B:D5DCCD8:6B0CDE17",
+        "x-ratelimit-remaining": "14933",
+        "x-ratelimit-reset": "1796008269"
+      },
+      "data": {
+        "total_count": 660,
+        "runs": [
+          {
+            "id": 46328567041,
+            "name": "Categorize Repositories",
+            "event": "schedule",
+            "status": "completed",
+            "conclusion": "success",
+            "head_sha": "c096c114da28208099a5820409f156c161ce47e6",
+            "created_at": "2026-11-30T00:23:04Z",
+            "html_url": "https://github.com/rainmana/awesome-rainmana/actions/runs/46328567041",
+            "run_attempt": 1
+          },
+          {
+            "id": 46328073125,
+            "name": "update awesome-stars",
+            "event": "schedule",
+            "status": "completed",
+            "conclusion": "success",
+            "head_sha": "5072d4ee6a4be42ff6e002d99f60db05747d7dd3",
+            "created_at": "2026-11-30T00:18:11Z",
+            "html_url": "https://github.com/rainmana/awesome-rainmana/actions/runs/46328073125",
+            "run_attempt": 1
+          },
+          {
+            "id": 46260695834,
+            "name": "update awesome-stars",
+            "event": "schedule",
+            "status": "completed",
+            "conclusion": "success",
+            "head_sha": "5072d4ee6a4be42ff6e002d99f60db05747d7dd3",
+            "created_at": "2026-11-29T12:08:19Z",
+            "html_url": "https://github.com/rainmana/awesome-rainmana/actions/runs/46260695834",
+            "run_attempt": 1
+          },
+          {
+            "id": 46205702181,
+            "name": "update awesome-stars",
+            "event": "schedule",
+            "status": "completed",
+            "conclusion": "success",
+            "head_sha": "d43d3ed8e8f518a49127bc8ec492a11f89b5aefc",
+            "created_at": "2026-11-29T00:17:54Z",
+            "html_url": "https://github.com/rainmana/awesome-rainmana/actions/runs/46205702181",
+            "run_attempt": 1
+          },
+          {
+            "id": 46143142705,
+            "name": "update awesome-stars",
+            "event": "schedule",
+            "status": "completed",
+            "conclusion": "success",
+            "head_sha": "d43d3ed8e8f518a49127bc8ec492a11f89b5aefc",
+            "created_at": "2026-11-28T12:07:59Z",
+            "html_url": "https://github.com/rainmana/awesome-rainmana/actions/runs/46143142705",
+            "run_attempt": 1
+          },
+          {
+            "id": 46086898347,
+            "name": "update awesome-stars",
+            "event": "schedule",
+            "status": "completed",
+            "conclusion": "success",
+            "head_sha": "ec700ffe023e5b5f274ce79369716147257b0733",
+            "created_at": "2026-11-28T00:15:23Z",
+            "html_url": "https://github.com/rainmana/awesome-rainmana/actions/runs/46086898347",
+            "run_attempt": 1
+          },
+          {
+            "id": 45996280708,
+            "name": "update awesome-stars",
+            "event": "schedule",
+            "status": "completed",
+            "conclusion": "success",
+            "head_sha": "ec700ffe023e5b5f274ce79369716147257b0733",
+            "created_at": "2026-11-27T12:09:25Z",
+            "html_url": "https://github.com/rainmana/awesome-rainmana/actions/runs/45996280708",
+            "run_attempt": 1
+          },
+          {
+            "id": 45915735513,
+            "name": "update awesome-stars",
+            "event": "schedule",
+            "status": "completed",
+            "conclusion": "success",
+            "head_sha": "c826acf2eabb2b6699dfc7c952cfde92cb002814",
+            "created_at": "2026-11-27T00:16:07Z",
+            "html_url": "https://github.com/rainmana/awesome-rainmana/actions/runs/45915735513",
+            "run_attempt": 1
+          }
+        ]
+      }
+    },
+    "releases": {
+      "endpoint": "repos/rainmana/awesome-rainmana/releases?per_page=100",
+      "exit_code": 0,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:20 GMT",
+        "etag": "\"7195cae8f3ba22d0eb2c955198c8db4bf258f6b21a26679e34c512061fcf2ff3\"",
+        "x-github-request-id": "A0E6:34AC9:8D4A289:1BFB56EC:6B0CDE17",
+        "x-ratelimit-remaining": "14932",
+        "x-ratelimit-reset": "1796008269"
+      },
+      "data": []
+    },
+    "pulls": {
+      "endpoint": "repos/rainmana/awesome-rainmana/pulls?state=open&per_page=100",
+      "exit_code": 0,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:20 GMT",
+        "etag": "\"7195cae8f3ba22d0eb2c955198c8db4bf258f6b21a26679e34c512061fcf2ff3\"",
+        "x-github-request-id": "CCE2:B9BAC:BAB6A6E:24FF0AFA:6B0CDE17",
+        "x-ratelimit-remaining": "14931",
+        "x-ratelimit-reset": "1796008269"
+      },
+      "data": []
+    },
+    "contributors": {
+      "endpoint": "repos/rainmana/awesome-rainmana/contributors?per_page=100",
+      "exit_code": 0,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:21 GMT",
+        "etag": "W/\"e30605a70be541481e45cc24f07bd74167f4c1e32432561232a7a7d971895ec6\"",
+        "x-github-request-id": "5DD3:13D3BA:103B3C9:34BCC41:6B0CDE18",
+        "x-ratelimit-remaining": "14930",
+        "x-ratelimit-reset": "1796008269"
+      },
+      "data": [
+        {
+          "login": "github-actions[bot]",
+          "id": 41898282,
+          "type": "Bot",
+          "contributions": 2500,
+          "html_url": "https://github.com/apps/github-actions"
+        },
+        {
+          "login": "rainmana",
+          "id": 66031080,
+          "type": "User",
+          "contributions": 6,
+          "html_url": "https://github.com/rainmana"
+        }
+      ]
+    }
+  }
+}

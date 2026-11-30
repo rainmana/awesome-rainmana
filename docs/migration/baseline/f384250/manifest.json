@@ -1,0 +1,87 @@
+{
+  "anchor_policy": "Raw heading text and exact legacy fragment targets; rendered anchors must be verified before rewriting.",
+  "catalog_files": {
+    "README.md": {
+      "catalog_entry_occurrences": 3781,
+      "fragment_links": 93,
+      "headings": 96,
+      "repository_link_occurrences": 3796,
+      "unique_catalog_entries": 3781,
+      "unique_repository_links": 3787
+    },
+    "REPO_CATEGORIES.md": {
+      "catalog_entry_occurrences": 0,
+      "fragment_links": 0,
+      "headings": 1,
+      "repository_link_occurrences": 0,
+      "unique_catalog_entries": 0,
+      "unique_repository_links": 0
+    },
+    "topics.md": {
+      "catalog_entry_occurrences": 8868,
+      "fragment_links": 344,
+      "headings": 347,
+      "repository_link_occurrences": 8887,
+      "unique_catalog_entries": 3781,
+      "unique_repository_links": 3787
+    }
+  },
+  "files": [
+    {
+      "bytes": 1392,
+      "git_blob": "9a3848972d6077d08d3aed33ffac07677c8f48a3",
+      "mode": "100644",
+      "path": ".github/workflows/categorize-repos.yml",
+      "sha256": "a2b0b83041b196ca0206862a147911967f3d99e77f62d4a7b20956f228f46c43"
+    },
+    {
+      "bytes": 1378,
+      "git_blob": "f5359b324484bf9e1dad1e4c473f0d5d60a6e0a8",
+      "mode": "100644",
+      "path": ".github/workflows/schedules.yml",
+      "sha256": "78ea3e1849c8fdb04b07eff8f8322ff88bd8463f45af688d0d6d9e289e1d49e8"
+    },
+    {
+      "bytes": 7048,
+      "git_blob": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+      "mode": "100644",
+      "path": "LICENSE",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "bytes": 569573,
+      "git_blob": "8c99b95431921b0b32506f6e80592483b1a8d5fb",
+      "mode": "100644",
+      "path": "README.md",
+      "sha256": "c058a331015efe5396a5e167a12480176d66ebe0cb7a03ee9e89eb08730ee943"
+    },
+    {
+      "bytes": 25,
+      "git_blob": "283c91149cf0a811e5ad53e1e83afc237ef5af7e",
+      "mode": "100644",
+      "path": "REPO_CATEGORIES.md",
+      "sha256": "f8f05abe0b85297a45f5fde558dbfaf3a0b51c2142b3d44ec102245f010b7d95"
+    },
+    {
+      "bytes": 3277,
+      "git_blob": "40082573521edcac4a8550e61e2fad5539897777",
+      "mode": "100644",
+      "path": "scripts/generate_repo_categories.py",
+      "sha256": "d43063bfb12b7f5ce32cb241a2fea044cac4fd5f6133f1bda505c9fc9d232dea"
+    },
+    {
+      "bytes": 1435437,
+      "git_blob": "4a17d8ba4862c1991e276f2ea8b64e5d910ab236",
+      "mode": "100644",
+      "path": "topics.md",
+      "sha256": "66cdcc25cdadca28130a1965086d425f009aa18f0f1a7e951c5937dfcd5f8d85"
+    }
+  ],
+  "reachable_commits": 2506,
+  "repository": "rainmana/awesome-rainmana",
+  "schema_version": 1,
+  "source_commit": "f38425036651bb04fabdf39d94c243032552cab1",
+  "source_tree": "640080e38bbc3e82d5c0c452feb83872c6a4d382",
+  "unique_catalog_entries": 3781,
+  "unique_repository_links": 3787
+}

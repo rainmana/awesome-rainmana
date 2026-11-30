@@ -1,0 +1,617 @@
+{
+  "started_at": "2026-11-30T02:23:21.097689+00:00",
+  "completed_at": "2026-11-30T02:25:05.707144+00:00",
+  "complete_api_traversal": true,
+  "atomic_remote_snapshot": false,
+  "public_record_count": 3781,
+  "pages": [
+    {
+      "page": 1,
+      "endpoint": "users/rainmana/starred?per_page=100&sort=created&direction=asc&page=1",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:23 GMT",
+        "etag": "W/\"d96c8b5493b7c93359205765426fc99b54bea11f2cf07ad719d6b17c2e594bcf\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=2>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\"",
+        "x-github-request-id": "8BFB:3F0848:11136FB:375E363:6B0CDE16",
+        "x-ratelimit-remaining": "14992",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "8d47b5a80099446b335d4af88f7e9ff19d61ae947f28046b8a42578d00a117b4"
+    },
+    {
+      "page": 2,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=2",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:26 GMT",
+        "etag": "W/\"cf2367b0b552e24701d893bc5930eabe065e7be0aeb905bc37885c3c3ee0e3f2\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=3>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "4F8B:1752F7:822CBAB:19C0FCF8:6B0CDE1B",
+        "x-ratelimit-remaining": "14991",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "f77722d60f0cff7f8e48a630a065d57bfd0b66154cbe03218a0df708cb60dd34"
+    },
+    {
+      "page": 3,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=3",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:28 GMT",
+        "etag": "W/\"7c5208de1e0f5583d11adca2fbad6b73c49a4c0c323f4e29cd4c610a6dd093be\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=2>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=4>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "CD34:2F532C:780A527:17EECA0F:6B0CDE1E",
+        "x-ratelimit-remaining": "14990",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "d6aa75f94fab9d97041d11c7ad9251d8fff93dc98d4ac9c6d8bdc400229422ba"
+    },
+    {
+      "page": 4,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=4",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:31 GMT",
+        "etag": "W/\"1dca92e554068c7f43df839f45677d9a1b83bffcbbf7744e4d5d4cf7d6db5ffd\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=3>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=5>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "5DD3:13D3BA:103DAF4:34C4C0C:6B0CDE19",
+        "x-ratelimit-remaining": "14989",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "c6dba446f49d63f13f8c20122d1b362865cf7c7c1e734b72aab5152df36e9a26"
+    },
+    {
+      "page": 5,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=5",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:33 GMT",
+        "etag": "W/\"29251263f2decbf255fc7c513268baff91d6657f3d0d6298af3037bc17dd33a5\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=4>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=6>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "C635:6743A:4263A69:D5DDF80:6B0CDE23",
+        "x-ratelimit-remaining": "14988",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "b30ec21ca032c0982de18819c4055381cb7480c99e7c87bfb797bfb4d310a633"
+    },
+    {
+      "page": 6,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=6",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:36 GMT",
+        "etag": "W/\"583e97af1e88638906fc04be094f30f7bd64c0e41eb10d4f08bb61ea9aaf84f0\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=5>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=7>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "B575:12C855:998C134:1E5954D4:6B0CDE25",
+        "x-ratelimit-remaining": "14987",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "d13b4e09856b07ab1b65d51460cd7d55c6ccbd344c4a1cd6e050cb73c9753572"
+    },
+    {
+      "page": 7,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=7",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:38 GMT",
+        "etag": "W/\"69f7554bd5fbbf244cc8823e6cb685f9dc456fccf23385424751ed4e4eb87c1f\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=6>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=8>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "8BFB:3F0848:111815D:376D41B:6B0CDE1B",
+        "x-ratelimit-remaining": "14986",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "c1df26e08d318f37cb1d58e69d66a198469690b14da56c228f94c52b2c8bc8e0"
+    },
+    {
+      "page": 8,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=8",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:40 GMT",
+        "etag": "W/\"446a5f594088e4d37b42f737ac7a2b7f4e0c24f8c2d84f1117f66e18f1947d8b\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=7>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=9>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "B575:12C855:998DE7A:1E59B1C5:6B0CDE28",
+        "x-ratelimit-remaining": "14985",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "ac099e5d3535812cbd9a76bca618a8d1aa990f525454a783c714936772e2f374"
+    },
+    {
+      "page": 9,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=9",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:43 GMT",
+        "etag": "W/\"1acf5fd873bc10d76fc50a791e4a9d39dcd2327d2fa3119d960d6d1da0d7d4dd\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=8>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=10>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "E6ED:2461AA:3FEAB71:CE4CE61:6B0CDE2D",
+        "x-ratelimit-remaining": "14984",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "70aa235a976234cc844f93c3e6eb8eedda77d1d99d3d5cef1cfc6030fe3453a7"
+    },
+    {
+      "page": 10,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=10",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:45 GMT",
+        "etag": "W/\"bd8448108462c841213970509df88d1ca921ae5eb42ecd611f30c633b98832e6\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=9>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=11>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "8545:25F85:4017518:CED0CB1:6B0CDE2F",
+        "x-ratelimit-remaining": "14983",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "3fac1e570a223fa6813f900527f7898a1a3ec38d5fff37624dfaa1cdbfd24914"
+    },
+    {
+      "page": 11,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=11",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:48 GMT",
+        "etag": "W/\"a6f277a4c71fe56be289abc61455b1a49e6808d42f453ea747a0144eb0f1d90c\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=10>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=12>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "FF86:FF408:4118A30:D20365A:6B0CDE32",
+        "x-ratelimit-remaining": "14982",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "827ccf3b5ae584629dc8182df62863483c79b21f57afa8ff15552156f68dda22"
+    },
+    {
+      "page": 12,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=12",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:51 GMT",
+        "etag": "W/\"9ac74edd38a19ffb0424541b967938943b00a1fae248feaa3138b9fde95978e0\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=11>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=13>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "4F8B:1752F7:823697A:19C2F38D:6B0CDE1E",
+        "x-ratelimit-remaining": "14981",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "1865fee8113622169cb9096efab5e2abcde8b7b8217ab576d2d8edf72013fddd"
+    },
+    {
+      "page": 13,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=13",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:53 GMT",
+        "etag": "W/\"0a14141e89f3879016463157926c17514d645cfbeaa23e7bac5d3a4afd209ca2\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=12>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=14>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "F57B:38BC4:1190696:391143A:6B0CDE37",
+        "x-ratelimit-remaining": "14980",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "0fe868c4926b3af276ebee6a44db97ea7d0eb035ac3cebdeae68d2e8fcd2c4c0"
+    },
+    {
+      "page": 14,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=14",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:55 GMT",
+        "etag": "W/\"9fe85cdec10efb07b12877186e444f65bac43fb6bf0097de7efa5e3b26a40b47\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=13>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=15>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "53FF:17105:1271186:3BDE67B:6B0CDE39",
+        "x-ratelimit-remaining": "14979",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "b7ba5cbcc8c0540b6787116a828a6aa634ba990220e13daf2364cdcd2202266e"
+    },
+    {
+      "page": 15,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=15",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:23:58 GMT",
+        "etag": "W/\"4567276664245e6f074d087f26526f2d6e7ed2391220804f2b7b46ba07725d4e\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=14>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=16>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "53FF:17105:1271E00:3BE0F53:6B0CDE3B",
+        "x-ratelimit-remaining": "14978",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "c442062b74dbd2ab0cd1eceb5bb0bd4eb0d9fbb4e82cbfc6eb6be5f30ee17748"
+    },
+    {
+      "page": 16,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=16",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:01 GMT",
+        "etag": "W/\"7b23fb76e8a0d76ff31528e2f11a76c7c2190b904e82fcc7510c0c1c24b56871\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=15>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=17>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "ADD1:1481E3:7FA332F:19546A41:6B0CDE3E",
+        "x-ratelimit-remaining": "14977",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "eed39faffe9e386dc680eb1434644f4f987148ed5e97c70c8acedb096958d26e"
+    },
+    {
+      "page": 17,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=17",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:03 GMT",
+        "etag": "W/\"8210c208df1cfd0d63bdb8c9a4e8ee49c0071792cdd00f3c82c9e3904686684a\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=16>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=18>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "FF86:FF408:411E97E:D216B52:6B0CDE34",
+        "x-ratelimit-remaining": "14976",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "230198067797cd3f8f88934379b5e7698583e0c540e2b9075b58b0dec2495329"
+    },
+    {
+      "page": 18,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=18",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:06 GMT",
+        "etag": "W/\"342e723c334cfa3265b6bd14bb6ff879a21f8cf4adcf04aea9859f17319b3cf2\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=17>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=19>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "6DC0:148132:410998A:D1AB1EA:6B0CDE43",
+        "x-ratelimit-remaining": "14975",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "676fb51cbfee4b0d33558fd385223130e2f8e4bf9fce7fa635e43e2abedeb23f"
+    },
+    {
+      "page": 19,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=19",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:08 GMT",
+        "etag": "W/\"a0ecb3431173dcc2767d800027e3e15b6f6f88e096a300a554db0f6ae0c87f52\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=18>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=20>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "8BFB:3F0848:11213D0:378AA38:6B0CDE2A",
+        "x-ratelimit-remaining": "14974",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "e30a1eba3f0481fd62e627dc0830fdfa30b1a97f6724d00d5b8a70b775062696"
+    },
+    {
+      "page": 20,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=20",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:11 GMT",
+        "etag": "W/\"c725c86b5e58255f279d38dd5a719deccf23ebb0347d550a26ec6f94ceb264db\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=19>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=21>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "EB18:101FF1:40DAA8D:D16CEE7:6B0CDE49",
+        "x-ratelimit-remaining": "14973",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "cf3d7efe36164fca6cdf6bc91eec213c06ebb0216d244dbfc6097d2d2d43a92a"
+    },
+    {
+      "page": 21,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=21",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:14 GMT",
+        "etag": "W/\"f5b2f3da434bdb4d2f3e59ad007834e89b5cd43e4f8592c23ccd0a99e84c946a\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=20>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=22>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "53FF:17105:127752A:3BF2923:6B0CDE3E",
+        "x-ratelimit-remaining": "14971",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "f0be4a156e818754a00f9f465fc91b43e7556ba0a6d7b42fd6758eb35bbd1fa8"
+    },
+    {
+      "page": 22,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=22",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:16 GMT",
+        "etag": "W/\"f408149e7b623a90eaebbbd4018e63e06672d1a4580badaa8e8a80acfeca7fd6\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=21>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=23>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "BA16:24E771:7C61259:18A2199B:6B0CDE4E",
+        "x-ratelimit-remaining": "14970",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "9908f39495b6231d6a8da4eecf982670b2addbb0f8f7e89b3a9bed6aff1b0593"
+    },
+    {
+      "page": 23,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=23",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:19 GMT",
+        "etag": "W/\"d9848b05a1f92ba5ead8edb925c4f98d3dac29b865eb117ebb477da0cf1d6257\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=22>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=24>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "44C5:18350:41CCF03:D3FC64F:6B0CDE51",
+        "x-ratelimit-remaining": "14969",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "0178ad8a09e53844b7eb6e20c8c4eb6f35a67d70fb6864cc89ce9a615ed7540d"
+    },
+    {
+      "page": 24,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=24",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:22 GMT",
+        "etag": "W/\"d1ae8eacdd826ca607e9fa3fb0078ad6e5735d672b7a60964996c7e261015c48\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=23>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=25>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "965A:148132:410FD7A:D1BF724:6B0CDE54",
+        "x-ratelimit-remaining": "14968",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "2c9fd5cb9e22cb5bac17d50081362836e7140e0d6086a7a1041add3814e3753b"
+    },
+    {
+      "page": 25,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=25",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:25 GMT",
+        "etag": "W/\"afb8eba3e4fa644e1179632d50abf102ee9ef6b1a80e6ce5a69e82a9d847f4ee\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=24>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=26>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "77FA:34AC9:8D60478:1BFFBE60:6B0CDE57",
+        "x-ratelimit-remaining": "14967",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "48e11b8d913047a696d971b7f2624929a891a5cf79372c472bd0a0276e6fd848"
+    },
+    {
+      "page": 26,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=26",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:28 GMT",
+        "etag": "W/\"66f76e46c8b21f313e6361634956c50af084fc44883196286636c3bcf7cc9505\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=25>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=27>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "3DC6:203B:F3F320:31565A4:6B0CDE59",
+        "x-ratelimit-remaining": "14966",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "99f00fafdc09ce9e3af9b5ad424cf167aca3218f9a547d4db6f4ab5327c801de"
+    },
+    {
+      "page": 27,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=27",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:31 GMT",
+        "etag": "W/\"62b8b320afa1a1849d7fe09a94041b10c5b04ced218599c72611b3c7792890ed\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=26>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=28>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "77FA:34AC9:8D621E4:1C001B9E:6B0CDE59",
+        "x-ratelimit-remaining": "14965",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 99,
+      "excluded_nonpublic_count": 1,
+      "public_projection_sha256": "4ee56324c7d40ea674017d579d70280a6b32ccdf981cc36dfbcbf1710fb9b815"
+    },
+    {
+      "page": 28,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=28",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:34 GMT",
+        "etag": "W/\"f9f41aae1130f1b58f5b159ec6c2b3e04447c579e9e17e7b5f18d8518d5e3faa\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=27>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=29>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "8BFB:3F0848:1129010:37A386E:6B0CDE48",
+        "x-ratelimit-remaining": "14964",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 99,
+      "excluded_nonpublic_count": 1,
+      "public_projection_sha256": "ce1249231ce24d751f4f5e47f5b40beb5ed695a254a35e9510593b3a10289245"
+    },
+    {
+      "page": 29,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=29",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:37 GMT",
+        "etag": "W/\"f884f07b7564a6e85bfbb31fa7199f22dfb3f521166fde87ca1518566399aac9\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=28>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=30>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "EB18:101FF1:40E492D:D18CF23:6B0CDE4B",
+        "x-ratelimit-remaining": "14963",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "332ee7bcfb050d8fb9f57d54bf9ddb882364cb6b3cd1e1e13b0f6234206037a4"
+    },
+    {
+      "page": 30,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=30",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:40 GMT",
+        "etag": "W/\"f1aa17aa0b7d5f00aaad8e6715cfc6e5bdf0198068da9842f00d4440757f1081\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=29>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=31>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "8270:339011:84CD9BC:1A410D8B:6B0CDE65",
+        "x-ratelimit-remaining": "14962",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "a71a782907ef0c7de972f4e4fc8950077033e68b6ee259eadebbc2bac12d1c75"
+    },
+    {
+      "page": 31,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=31",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:43 GMT",
+        "etag": "W/\"2265666d40827c28936e8c65846421e319cd2f470695f98e24a667841ab679a0\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=30>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=32>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "C558:326F57:404ED97:CF5FABE:6B0CDE68",
+        "x-ratelimit-remaining": "14961",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "7673ea72b2eb462698776d3aaf965decaa0e7e88192f8dbad6765e2fef9d7512"
+    },
+    {
+      "page": 32,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=32",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:45 GMT",
+        "etag": "W/\"265edbedba08a6afa1ea78904e05c5a93f6e8216a7c53789387f52776cdb6558\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=31>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=33>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "8270:339011:84CFEA0:1A418244:6B0CDE68",
+        "x-ratelimit-remaining": "14960",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 98,
+      "excluded_nonpublic_count": 2,
+      "public_projection_sha256": "5789b00595b4f38917b73492c3846400a2255f0a7d8ca094d99e8f5d1fe3c4c7"
+    },
+    {
+      "page": 33,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=33",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:48 GMT",
+        "etag": "W/\"b5d710d7c6ec0df0cbc9d6cab548b6036e34950a09acc5715a204bec56ad01e9\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=32>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=34>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "EB18:101FF1:40E8E72:D19ACD3:6B0CDE65",
+        "x-ratelimit-remaining": "14959",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "8f2d1590c42dc7a3241cb050cb19880c18f07ab0e0eb9e6e5e5bbebd305038a7"
+    },
+    {
+      "page": 34,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=34",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:51 GMT",
+        "etag": "W/\"06ac087ef76eb2a342a24bfe13caf191818a1b1ace1a764d0d0b270c0bafbb67\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=33>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=35>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "6C82:29BAF8:783B83B:17D19C6A:6B0CDE70",
+        "x-ratelimit-remaining": "14958",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 98,
+      "excluded_nonpublic_count": 2,
+      "public_projection_sha256": "7c4233f77de2255d0cd661ff97bf66b30be4b7eb03a923f26dfe76bbf6c39977"
+    },
+    {
+      "page": 35,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=35",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:54 GMT",
+        "etag": "W/\"0864733745b5ec2e90ffa4e3f3986711d00e4ee569ab0927aa0f0e028ba5881f\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=34>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=36>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "ABEF:24E771:7C6F77F:18A4F12A:6B0CDE73",
+        "x-ratelimit-remaining": "14957",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "d10580714853f46febfb9a0f4c3675254d31ae8afe7bbd52aa57f8535c5b74e0"
+    },
+    {
+      "page": 36,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=36",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:24:59 GMT",
+        "etag": "W/\"f179a2b1fc0ba8e96f60c643dda9476d4a0a05c6bd8b63608fdad5fe5d61caf7\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=35>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=37>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "74A2:339011:84D4578:1A42643B:6B0CDE76",
+        "x-ratelimit-remaining": "14956",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 100,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "c865488eaee8ff32c956cbb92e6e231be75a993f137da2e755bf6612f9ca0c83"
+    },
+    {
+      "page": 37,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=37",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:25:02 GMT",
+        "etag": "W/\"ffab1130ce2d0d2f6505032effa41648f6f80ccba9de6a0e3ed3faaded9bb190\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=36>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"next\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=38>; rel=\"last\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "2D9C:3C2B36:861F15D:1A87F0D3:6B0CDE7B",
+        "x-ratelimit-remaining": "14955",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 100,
+      "public_count": 98,
+      "excluded_nonpublic_count": 2,
+      "public_projection_sha256": "9fd13014028933c3a3ec695f6c8da14a0f3f9c1480c164301eea8b28695ba0a3"
+    },
+    {
+      "page": 38,
+      "endpoint": "user/66031080/starred?per_page=100&sort=created&direction=asc&page=38",
+      "headers": {
+        "date": "Mon, 30 Nov 2026 02:25:05 GMT",
+        "etag": "W/\"ad1bfc574fde4925c14c6203ab46581f62f7505d8b830a20913a1c4b7da1569d\"",
+        "link": "<https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=37>; rel=\"prev\", <https://api.github.com/user/66031080/starred?per_page=100&sort=created&direction=asc&page=1>; rel=\"first\"",
+        "x-github-request-id": "7205:1FE4:B45CD6A:237A5B67:6B0CDE7E",
+        "x-ratelimit-remaining": "14954",
+        "x-ratelimit-reset": "1796008754"
+      },
+      "response_count": 89,
+      "public_count": 89,
+      "excluded_nonpublic_count": 0,
+      "public_projection_sha256": "873b34da4ead85bb021da8934062da7dc3f4f2897220ab67ee6131ba3c14da36"
+    }
+  ]
+}
