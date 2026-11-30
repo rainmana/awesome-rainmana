@@ -1,6 +1,6 @@
 # ADR 002: identity, synchronization and immutable publication
 
-Status: **proposed**, not implemented.
+Status: **ingestion direction accepted and implemented in shadow mode**; see INGESTION.md for actual scope/evidence. Publication, removal adjudication and cutover remain proposed and unimplemented.
 
 ## Canonical model
 
