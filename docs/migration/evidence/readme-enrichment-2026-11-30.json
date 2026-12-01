@@ -1,0 +1,47 @@
+{
+  "capturedAt": "2026-12-01T04:55:12.129Z",
+  "sourceRun": "github:a3817bbc-486e-4236-804f-aca71ee02342",
+  "sourceCompletedAt": "2026-12-01T01:43:34.408Z",
+  "datasetId": "04493370330753bd49e99a438c30a39e0db16bb3150e6e6d572b899df2a16d80",
+  "selected": 10,
+  "captured": 10,
+  "missing": 0,
+  "failures": {},
+  "requests": 40,
+  "excerptBytes": 47196,
+  "receiptHash": "e1970f1d990fa8b8d33a796b13065c8d0d0b741c90b48d634e7036b828665340",
+  "providerCalls": 0,
+  "paidProviderEnabled": false,
+  "frozenPacketModified": false,
+  "enrichment": {
+    "mode": "disabled",
+    "jobs": [
+      {
+        "state": "queued",
+        "count": 10
+      }
+    ],
+    "spending": {
+      "chargedOrReservedMicros": 0,
+      "outstandingMicros": 0,
+      "attempts": 0
+    },
+    "accountingHold": false
+  },
+  "localValidation": {
+    "typescriptTests": 117,
+    "typescriptFiles": 11,
+    "pythonTests": 9,
+    "baselineReproduction": "passed",
+    "dependencyVulnerabilities": 0,
+    "realHumanLabels": 0,
+    "deployment": "not_run",
+    "independentReview": "see final PR head"
+  },
+  "limitations": [
+    "README contents remain in ignored local storage; only this count/hash receipt is committed.",
+    "Provider behavior and spending controls are tested with injected simulations; no live provider contract or prices are validated.",
+    "The frozen metadata-only evaluation packet is unchanged and has no human labels.",
+    "No hosted resources, queues, public exports, paid calls or production cutover."
+  ]
+}
