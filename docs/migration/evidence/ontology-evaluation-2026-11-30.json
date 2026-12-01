@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "recorded_at": "2026-12-01T01:58:18.050813+00:00",
+  "recorded_at": "2026-12-01T02:02:40.565832+00:00",
   "scope": "Milestone 3 implementation foundation; actual human labels and classifier quality remain pending",
   "integration_head": "330e3e585d9257bc12f54a625a1c23425a95e600",
   "ontology": {
@@ -54,8 +54,8 @@
       "command": "npm run verify",
       "exit_code": 0,
       "test_files": 9,
-      "tests_passed": 79,
-      "duration_seconds": 11.43,
+      "tests_passed": 80,
+      "duration_seconds": 11.39,
       "typecheck": "passed",
       "worker_build": "passed",
       "schema_and_packet_check": "passed"
@@ -96,7 +96,7 @@
     "packages/classification/src/contracts.ts": "c15de7bde0d75f537c451a5ceb8fdc3b8db154dcbfc336dee71e84a313f462da",
     "packages/classification/src/store.ts": "c68edab144f771e7b12c8b26cea8fd91a5c35d9ce75860c09a4428237dce3c12",
     "packages/evaluation/src/labeling-page.ts": "78ad7d81df0b42730a66b913779aec2e213e7ff605a817d67dd1308f1f3744f4",
-    "packages/evaluation/src/labels.ts": "d3d5cc9ba90dbeecf16fb95d8b797f2e6ec429612f8fa4a7628b1874817f9347",
+    "packages/evaluation/src/labels.ts": "26dfaea56e5e494b2c266a0615c038c03be99ffd14dffd641e90c6631ab60f84",
     "packages/evaluation/src/metrics.ts": "e976a1ab53ffddb816e2787c22e684de82072efa852307a6a6e0007e91ff3736",
     "packages/evaluation/src/packet.ts": "c1048e94e18c334fd5c90e735517b6fa15a83147fdc20546f9c6aaec9b0be814",
     "packages/ontology/src/ontology.ts": "1562209df504b1aa3be2c3b29c74b7c630be2b93cce38ff03263635344f20f9a",
@@ -105,7 +105,7 @@
     "scripts/ontology.ts": "9e6c10cce39e2a5cca41f608265de68e8c3523c9e7b8abbf5ecb07a2f3f56f13",
     "tests/classification-fixtures.ts": "a8c5268663bd18d7a9abe4d180190069bf5e480e4597e7fc1137d503227ec83d",
     "tests/classification.test.ts": "b8cc5e8ad73b1becdaf2bd8dccaedc1ba9245e181dcfdb800077e0320ebb25df",
-    "tests/evaluation.test.ts": "7e33d50896f78c510f2bb6212fb1603a65972bd2368893bdaf67e89c91ed622b",
+    "tests/evaluation.test.ts": "49a1020ceb0b03207de411f1a152e099454757aa7ff9f800bba9eeb163cdf8ad",
     "tests/labeling-page.test.ts": "38c617e5a7014f07b54fb50046a6000f7ae98469513b1b490ee857e0df32ee86",
     "tests/ontology.test.ts": "b21d1cc8b070efc0399c62504b280d96780cbcfa2ea75997bf8385d2bc0e6c8e"
   },

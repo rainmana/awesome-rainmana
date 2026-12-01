@@ -51,7 +51,9 @@ export async function validateLabels(value: unknown, packetValue: Packet, ontolo
     if (annotations.length < (item.secondReviewRequired ? 2 : 1)) { pending.push(item.repositoryId); continue; }
     const first = annotations[0]!;
     let disagree = false;
-    for (let i = 1; i < annotations.length; i++) { reviewedPairs++; if (same(first.judgments, annotations[i]!.judgments)) agreements++; else disagree = true; }
+    for (let i = 0; i < annotations.length; i++) for (let j = i + 1; j < annotations.length; j++) {
+      reviewedPairs++; if (same(annotations[i]!.judgments, annotations[j]!.judgments)) agreements++; else disagree = true;
+    }
     if (disagree) disagreements.push(item.repositoryId);
     if (disagree && !adjudication) { pending.push(item.repositoryId); continue; }
     gold.push({ repositoryId: item.repositoryId, judgments: adjudication?.judgments ?? first.judgments });

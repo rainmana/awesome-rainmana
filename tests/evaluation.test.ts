@@ -59,6 +59,14 @@ describe('frozen sampling and human provenance', () => {
     reviews[1]!.reviewedAt = '2026-12-01T00:00:00Z';
     await expect(validateLabels(labels, packet, ontology)).rejects.toThrow('STALE_ADJUDICATION');
   });
+  it('counts every independent reviewer pair when more than two humans review an example', async () => {
+    const labels = syntheticLabels(packet); const item = packet.items.find(i => i.secondReviewRequired)!;
+    const reviews = labels.annotations.filter(a => a.repositoryId === item.repositoryId);
+    reviews[1]!.judgments.find(j => j.dimension === 'capability')!.categoryIds = ['capability.test-execution'];
+    labels.annotations.push({ ...structuredClone(reviews[1]!), annotator: 'fixture-human-c' });
+    const result = await validateLabels(labels, packet, ontology);
+    expect(result.reviewedPairs).toBe(32); expect(result.agreement).toBe(30 / 32);
+  });
 });
 
 describe('evaluation arithmetic and release boundaries (synthetic data only)', () => {
