@@ -80,18 +80,26 @@ describe('public snapshot contracts and deterministic exports', () => {
     expect(bundle.files['README.md']).toContain('Legacy language'); expect(bundle.files['topics.md']).toContain('old\\-topic');
   });
   it('escapes hostile Markdown/XML text and emits parseable feeds with matching membership', async () => {
-    const c = await capture(); c.records[0]!.repository.description = '<script>alert("x")</script> & [click](javascript:alert(1))\n# Forged heading\0\ud800';
+    const c = await capture(); c.records[0]!.repository.description = '<script>alert("x")</script><a href="https://attacker.invalid">click</a><img src="https://attacker.invalid/tracker"> & [click](javascript:alert(1))\n# Forged heading\0\ud800';
     c.records[0]!.repository.topics = ['<img src=x onerror=alert(1)>'];
     const bundle = await renderBundle((await buildSnapshot(c, ontology, sections, now())).snapshot, now());
     for (const file of ['README.md', 'topics.md', 'REPO_CATEGORIES.md'] as const) {
       expect(bundle.files[file]).not.toContain('<script>'); expect(bundle.files[file]).not.toContain('[click](javascript:'); expect(bundle.files[file]).not.toContain('\n# Forged');
     }
     const parsed = JSON.parse(execFileSync('python3', ['-c', `import json,sys,xml.etree.ElementTree as E
+from html.parser import HTMLParser
+class Description(HTMLParser):
+ def __init__(self): super().__init__(); self.tags=[]; self.text=[]
+ def handle_starttag(self,tag,attrs): self.tags.append(tag)
+ def handle_data(self,data): self.text.append(data)
 v=json.load(sys.stdin)
 r=E.fromstring(v['rss']); a=E.fromstring(v['atom'])
-print(json.dumps({'rss':[i.findtext('guid') for i in r.findall('./channel/item')], 'atom':[i.findtext('{http://www.w3.org/2005/Atom}id') for i in a.findall('{http://www.w3.org/2005/Atom}entry')]}))`],
+h=r.findtext('./channel/item/description'); p=Description(); p.feed(h)
+print(json.dumps({'rss':[i.findtext('guid') for i in r.findall('./channel/item')], 'atom':[i.findtext('{http://www.w3.org/2005/Atom}id') for i in a.findall('{http://www.w3.org/2005/Atom}entry')], 'descriptionHtml':h,'descriptionTags':p.tags,'descriptionText':''.join(p.text)}))`],
       { input: JSON.stringify({ rss: bundle.files['rss.xml'], atom: bundle.files['atom.xml'] }), encoding: 'utf8' }));
     expect(parsed.rss).toEqual(JSON.parse(bundle.files['feed.json']).items.map((r: { id: string }) => r.id)); expect(parsed.atom).toEqual(parsed.rss);
+    expect(parsed.descriptionHtml).not.toContain('<script>'); expect(parsed.descriptionHtml).toContain('&lt;script&gt;');
+    expect(parsed.descriptionTags).toEqual([]); expect(parsed.descriptionText).toContain('<img src="https://attacker.invalid/tracker">');
   });
   it('omits unknown discovery dates from recent feeds and detects rehashed inconsistent public DTOs', async () => {
     const c = await capture(); c.records[0]!.starredAt = null; const s = (await buildSnapshot(c, ontology, sections, now())).snapshot;

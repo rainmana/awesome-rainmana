@@ -16,6 +16,8 @@ export async function bytesHash(text: string): Promise<string> {
 // Remove XML-forbidden controls and lone surrogates; source text is never markup or instructions.
 const plain = (value: string) => new TextDecoder('utf-8', { ignoreBOM: true }).decode(new TextEncoder().encode(value)).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f\ufffe\uffff]/g, '');
 export const xml = (value: string) => plain(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
+// RSS description is an HTML payload inside XML, unlike Atom's explicit type="text".
+const rssText = (value: string) => xml(plain(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'));
 export const markdown = (value: string) => plain(value).replace(/[\r\n\t]+/g, ' ').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/[\\`*_{}\[\]()#+.!|~-]/g, '\\$&');
 function writer() {
   let size = 0; const pieces: string[] = [];
@@ -62,7 +64,7 @@ export async function renderBundle(value: unknown, now = new Date()): Promise<Bu
   const atom = writer(); atom.add(`<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><id>urn:rainmana:snapshot:${snapshot.snapshotId}</id><title>${xml(title)}</title><updated>${snapshot.source.completedAt}</updated><author><name>rainmana</name><uri>${CATALOG_URL}</uri></author><link href="${CATALOG_URL}"/>`);
   for (const r of recent) {
     const id = `urn:github:repository:${r.id}`; const published = new Date(r.discovery.starredAt!).toISOString();
-    rss.add(`<item><guid isPermaLink="false">${id}</guid><title>${xml(r.fullName)}</title><link>${xml(r.url)}</link><description>${xml(r.description.text ?? '')}</description><pubDate>${new Date(published).toUTCString()}</pubDate></item>`);
+    rss.add(`<item><guid isPermaLink="false">${id}</guid><title>${xml(r.fullName)}</title><link>${xml(r.url)}</link><description>${rssText(r.description.text ?? '')}</description><pubDate>${new Date(published).toUTCString()}</pubDate></item>`);
     atom.add(`<entry><id>${id}</id><title>${xml(r.fullName)}</title><link href="${xml(r.url)}"/><published>${published}</published><updated>${published}</updated><summary type="text">${xml(r.description.text ?? '')}</summary></entry>`);
   }
   rss.add('</channel></rss>\n'); atom.add('</feed>\n'); files['rss.xml'] = rss.text(); files['atom.xml'] = atom.text();
