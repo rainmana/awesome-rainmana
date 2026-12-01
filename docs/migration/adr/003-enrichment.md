@@ -1,6 +1,6 @@
 # ADR 003: controlled ontology and evidence-bound enrichment
 
-Status: **proposed**. Documentation investigated; no authenticated Jev request, paid model call, human evaluation or production enrichment has run.
+Status: **ontology/evaluation foundation implemented; seed and quality gates remain proposed**. See [ONTOLOGY.md](../ONTOLOGY.md) for exact scope. No authenticated Jev request, paid model call, real human evaluation or production enrichment has run.
 
 ## Ontology
 

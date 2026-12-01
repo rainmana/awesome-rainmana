@@ -1,0 +1,1233 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "status": "draft",
+  "categories": [
+    {
+      "id": "domain.ai",
+      "dimension": "domain",
+      "label": "Artificial intelligence",
+      "definition": "Methods and software that learn from data or perform tasks using machine intelligence.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "domain.developer-tools",
+      "dimension": "domain",
+      "label": "Developer tools",
+      "definition": "Tools supporting the creation, analysis, testing, packaging or maintenance of software.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "domain.data",
+      "dimension": "domain",
+      "label": "Data systems",
+      "definition": "Systems for storing, moving, querying, processing or presenting structured and unstructured data.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "domain.infrastructure",
+      "dimension": "domain",
+      "label": "Infrastructure",
+      "definition": "Systems for provisioning, running, connecting and observing computing workloads.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "domain.security",
+      "dimension": "domain",
+      "label": "Security and privacy",
+      "definition": "Tools for assessing or protecting confidentiality, integrity, availability or personal privacy.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "domain.web",
+      "dimension": "domain",
+      "label": "Web and application development",
+      "definition": "Software for building interactive websites, application interfaces and application services.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "domain.media",
+      "dimension": "domain",
+      "label": "Creative media",
+      "definition": "Software for creating, editing, processing or distributing audio, images, video and interactive media.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "domain.science",
+      "dimension": "domain",
+      "label": "Science and engineering",
+      "definition": "Software supporting scientific computation, measurement, experimentation and engineering analysis.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "domain.productivity",
+      "dimension": "domain",
+      "label": "Personal and team productivity",
+      "definition": "Applications supporting personal information management, collaboration and recurring work.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "domain.education",
+      "dimension": "domain",
+      "label": "Education",
+      "definition": "Resources and software whose primary purpose is teaching, learning or practicing skills.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "domain.hardware",
+      "dimension": "domain",
+      "label": "Hardware and physical systems",
+      "definition": "Software and designs interacting with devices, electronics, robotics or physical processes.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "domain.community",
+      "dimension": "domain",
+      "label": "Community resources",
+      "definition": "Curated references and resources organized to help a community discover or understand a subject.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.language-models",
+      "dimension": "subdomain",
+      "label": "Language models",
+      "definition": "Models and tooling for understanding or generating natural language.",
+      "aliases": [],
+      "parents": [
+        "domain.ai"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.computer-vision",
+      "dimension": "subdomain",
+      "label": "Computer vision",
+      "definition": "Methods for interpreting, detecting or recognizing information in images and video.",
+      "aliases": [],
+      "parents": [
+        "domain.ai"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.speech",
+      "dimension": "subdomain",
+      "label": "Speech and audio intelligence",
+      "definition": "Models and tooling for speech recognition, speech synthesis and audio understanding.",
+      "aliases": [],
+      "parents": [
+        "domain.ai"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.agents",
+      "dimension": "subdomain",
+      "label": "AI agents",
+      "definition": "Systems that use model decisions to coordinate multiple steps or tools toward an objective.",
+      "aliases": [],
+      "parents": [
+        "domain.ai"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.model-operations",
+      "dimension": "subdomain",
+      "label": "Model operations",
+      "definition": "Tools for deploying, monitoring, evaluating or managing machine learning models.",
+      "aliases": [],
+      "parents": [
+        "domain.ai"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.testing",
+      "dimension": "subdomain",
+      "label": "Software testing",
+      "definition": "Tools for specifying, executing or analyzing checks of software behavior.",
+      "aliases": [],
+      "parents": [
+        "domain.developer-tools"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.build-systems",
+      "dimension": "subdomain",
+      "label": "Build and packaging",
+      "definition": "Tools that compile, bundle, package or coordinate software build processes.",
+      "aliases": [],
+      "parents": [
+        "domain.developer-tools"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.editors",
+      "dimension": "subdomain",
+      "label": "Code editors",
+      "definition": "Environments and extensions for reading, editing and navigating source code.",
+      "aliases": [],
+      "parents": [
+        "domain.developer-tools"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.databases",
+      "dimension": "subdomain",
+      "label": "Databases",
+      "definition": "Engines and tools for durable data storage and structured query execution.",
+      "aliases": [],
+      "parents": [
+        "domain.data"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.data-engineering",
+      "dimension": "subdomain",
+      "label": "Data engineering",
+      "definition": "Systems for ingesting, transforming, orchestrating and moving data between systems.",
+      "aliases": [],
+      "parents": [
+        "domain.data"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.analytics",
+      "dimension": "subdomain",
+      "label": "Analytics and visualization",
+      "definition": "Tools for analyzing data and communicating patterns through summaries or visual representations.",
+      "aliases": [],
+      "parents": [
+        "domain.data"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.containers",
+      "dimension": "subdomain",
+      "label": "Containers",
+      "definition": "Tools for building, running, scheduling or managing isolated application containers.",
+      "aliases": [],
+      "parents": [
+        "domain.infrastructure"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.observability",
+      "dimension": "subdomain",
+      "label": "Observability",
+      "definition": "Systems for collecting and analyzing logs, metrics, traces and operational signals.",
+      "aliases": [],
+      "parents": [
+        "domain.infrastructure"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.networking",
+      "dimension": "subdomain",
+      "label": "Networking",
+      "definition": "Tools for connecting systems and managing network communication.",
+      "aliases": [],
+      "parents": [
+        "domain.infrastructure"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.application-security",
+      "dimension": "subdomain",
+      "label": "Application security",
+      "definition": "Tools for finding, understanding or preventing security defects in software applications.",
+      "aliases": [],
+      "parents": [
+        "domain.security"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.privacy",
+      "dimension": "subdomain",
+      "label": "Privacy tools",
+      "definition": "Tools for limiting disclosure, tracking or unnecessary collection of personal information.",
+      "aliases": [],
+      "parents": [
+        "domain.security"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.frontend",
+      "dimension": "subdomain",
+      "label": "Frontend development",
+      "definition": "Libraries and frameworks for user interfaces rendered in browsers or client applications.",
+      "aliases": [],
+      "parents": [
+        "domain.web"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.backend",
+      "dimension": "subdomain",
+      "label": "Backend development",
+      "definition": "Frameworks and services for server-side application behavior and APIs.",
+      "aliases": [],
+      "parents": [
+        "domain.web"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.music-audio",
+      "dimension": "subdomain",
+      "label": "Music and audio tools",
+      "definition": "Tools for creating, editing, performing or analyzing music and audio media.",
+      "aliases": [],
+      "parents": [
+        "domain.media"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.graphics-video",
+      "dimension": "subdomain",
+      "label": "Graphics and video tools",
+      "definition": "Tools for generating, editing, rendering or processing visual media.",
+      "aliases": [],
+      "parents": [
+        "domain.media"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.scientific-computing",
+      "dimension": "subdomain",
+      "label": "Scientific computing",
+      "definition": "Computational methods and libraries for scientific or engineering problems.",
+      "aliases": [],
+      "parents": [
+        "domain.science"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "subdomain.knowledge-management",
+      "dimension": "subdomain",
+      "label": "Knowledge management",
+      "definition": "Applications for organizing, finding and maintaining notes, documents and personal or team knowledge.",
+      "aliases": [],
+      "parents": [
+        "domain.productivity"
+      ],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.text-generation",
+      "dimension": "capability",
+      "label": "Text generation",
+      "definition": "Produces natural-language text from an input or prompt.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.image-generation",
+      "dimension": "capability",
+      "label": "Image generation",
+      "definition": "Produces new images from prompts, conditions or other source material.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.speech-recognition",
+      "dimension": "capability",
+      "label": "Speech recognition",
+      "definition": "Converts speech audio into a textual representation.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.speech-synthesis",
+      "dimension": "capability",
+      "label": "Speech synthesis",
+      "definition": "Produces spoken audio from text or a linguistic representation.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.information-retrieval",
+      "dimension": "capability",
+      "label": "Information retrieval",
+      "definition": "Finds relevant items in a collection in response to a query or information need.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.retrieval-augmented-generation",
+      "dimension": "capability",
+      "label": "Retrieval-augmented generation",
+      "definition": "Supplies retrieved evidence to a generation process as part of its documented operation.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.embedding",
+      "dimension": "capability",
+      "label": "Embedding generation",
+      "definition": "Maps input items to numeric vector representations intended for downstream use.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.classification",
+      "dimension": "capability",
+      "label": "Classification",
+      "definition": "Assigns items to predefined classes or labels based on their content or attributes.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.model-training",
+      "dimension": "capability",
+      "label": "Model training",
+      "definition": "Fits or updates model parameters from training examples.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.model-inference",
+      "dimension": "capability",
+      "label": "Model inference",
+      "definition": "Runs a trained model to produce predictions or outputs for new inputs.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.evaluation",
+      "dimension": "capability",
+      "label": "Evaluation",
+      "definition": "Measures system or model behavior against specified examples, judgments or criteria.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.workflow-automation",
+      "dimension": "capability",
+      "label": "Workflow automation",
+      "definition": "Coordinates execution of recurring tasks, steps or integrations.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.static-analysis",
+      "dimension": "capability",
+      "label": "Static code analysis",
+      "definition": "Analyzes source code or compiled artifacts without executing the target program.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.test-execution",
+      "dimension": "capability",
+      "label": "Test execution",
+      "definition": "Runs defined software tests and records their outcomes.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.code-generation",
+      "dimension": "capability",
+      "label": "Code generation",
+      "definition": "Produces source code or program artifacts from specifications, schemas or prompts.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.data-ingestion",
+      "dimension": "capability",
+      "label": "Data ingestion",
+      "definition": "Reads external data into a processing or storage system.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.data-transformation",
+      "dimension": "capability",
+      "label": "Data transformation",
+      "definition": "Converts or restructures data between documented representations.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.visualization",
+      "dimension": "capability",
+      "label": "Data visualization",
+      "definition": "Produces visual representations of data or relationships.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.search-indexing",
+      "dimension": "capability",
+      "label": "Search indexing",
+      "definition": "Builds or maintains indexes used to retrieve items efficiently.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.api-serving",
+      "dimension": "capability",
+      "label": "API serving",
+      "definition": "Exposes programmatic interfaces for external clients to invoke supported operations.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.monitoring",
+      "dimension": "capability",
+      "label": "Monitoring",
+      "definition": "Collects or checks operational signals to identify changes or faults.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.deployment",
+      "dimension": "capability",
+      "label": "Workload deployment",
+      "definition": "Installs or releases application workloads into a target environment.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.document-parsing",
+      "dimension": "capability",
+      "label": "Document parsing",
+      "definition": "Extracts structured content from document formats.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.web-extraction",
+      "dimension": "capability",
+      "label": "Web extraction",
+      "definition": "Retrieves and extracts information from web pages.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.access-control",
+      "dimension": "capability",
+      "label": "Access control",
+      "definition": "Enforces rules governing which actors may access resources or operations.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.version-control",
+      "dimension": "capability",
+      "label": "Version control",
+      "definition": "Records or manages revisions of source code or other files.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "capability.media-editing",
+      "dimension": "capability",
+      "label": "Media editing",
+      "definition": "Modifies or assembles existing audio, image or video content.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.library",
+      "dimension": "artifact",
+      "label": "Library",
+      "definition": "Reusable code intended to be imported or linked by other software.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.framework",
+      "dimension": "artifact",
+      "label": "Framework",
+      "definition": "A reusable structure that organizes application or system implementation.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.cli",
+      "dimension": "artifact",
+      "label": "Command-line tool",
+      "definition": "A program whose documented primary interface can be invoked from a command line.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.application",
+      "dimension": "artifact",
+      "label": "Application",
+      "definition": "Software intended to perform end-user tasks through a usable application interface.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.service",
+      "dimension": "artifact",
+      "label": "Service",
+      "definition": "A long-running or remotely invoked software component that serves other clients.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.plugin",
+      "dimension": "artifact",
+      "label": "Plugin or extension",
+      "definition": "A component intended to extend a named host application or framework.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.model",
+      "dimension": "artifact",
+      "label": "Model",
+      "definition": "Published learned parameters or a model architecture intended for inference or training.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.dataset",
+      "dimension": "artifact",
+      "label": "Dataset",
+      "definition": "A collection of data distributed for use, research or evaluation.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.benchmark",
+      "dimension": "artifact",
+      "label": "Benchmark",
+      "definition": "A defined suite of tasks or measurements for comparing system behavior.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.paper",
+      "dimension": "artifact",
+      "label": "Paper or research artifact",
+      "definition": "A research publication or its accompanying experimental implementation.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.tutorial",
+      "dimension": "artifact",
+      "label": "Tutorial or course",
+      "definition": "Instructional material arranged to teach or practice a topic.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.reference-list",
+      "dimension": "artifact",
+      "label": "Curated reference list",
+      "definition": "A collection of links or references organized around a subject.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "artifact.template",
+      "dimension": "artifact",
+      "label": "Template or starter",
+      "definition": "A starting project or configuration intended to be adapted for new work.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "audience.developer",
+      "dimension": "audience",
+      "label": "Developers",
+      "definition": "People building or maintaining software systems.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "audience.operator",
+      "dimension": "audience",
+      "label": "Operators",
+      "definition": "People deploying, administering or operating computing systems.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "audience.researcher",
+      "dimension": "audience",
+      "label": "Researchers",
+      "definition": "People conducting research or evaluating scientific methods.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "audience.data-practitioner",
+      "dimension": "audience",
+      "label": "Data practitioners",
+      "definition": "People analyzing data or building data processing and machine learning workflows.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "audience.creator",
+      "dimension": "audience",
+      "label": "Creative practitioners",
+      "definition": "People creating or editing artistic and multimedia work.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "audience.end-user",
+      "dimension": "audience",
+      "label": "General end users",
+      "definition": "People using an application to accomplish tasks without developing that application.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "audience.educator",
+      "dimension": "audience",
+      "label": "Educators",
+      "definition": "People teaching or preparing instructional material.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "audience.learner",
+      "dimension": "audience",
+      "label": "Learners",
+      "definition": "People studying or practicing a subject or skill.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "platform.linux",
+      "dimension": "platform",
+      "label": "Linux",
+      "definition": "Explicitly supports execution on Linux systems.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "platform.macos",
+      "dimension": "platform",
+      "label": "macOS",
+      "definition": "Explicitly supports execution on Apple macOS systems.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "platform.windows",
+      "dimension": "platform",
+      "label": "Windows",
+      "definition": "Explicitly supports execution on Microsoft Windows systems.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "platform.browser",
+      "dimension": "platform",
+      "label": "Web browser",
+      "definition": "Explicitly supports execution inside a web browser.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "platform.android",
+      "dimension": "platform",
+      "label": "Android",
+      "definition": "Explicitly supports execution on Android devices.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "platform.ios",
+      "dimension": "platform",
+      "label": "iOS",
+      "definition": "Explicitly supports execution on Apple iOS devices.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "platform.embedded",
+      "dimension": "platform",
+      "label": "Embedded devices",
+      "definition": "Explicitly targets constrained or dedicated embedded devices.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "platform.gpu",
+      "dimension": "platform",
+      "label": "GPU compute",
+      "definition": "Explicitly supports GPU execution for a documented computation path.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "deployment.local",
+      "dimension": "deployment",
+      "label": "Local execution",
+      "definition": "Can be run directly in a user-controlled local computing environment.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "deployment.self-hosted",
+      "dimension": "deployment",
+      "label": "Self-hosted server",
+      "definition": "Can be operated as a server by the deploying user or organization.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "deployment.managed-service",
+      "dimension": "deployment",
+      "label": "Managed service",
+      "definition": "Offers a hosted service operated by the project or a named provider.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "deployment.browser-client",
+      "dimension": "deployment",
+      "label": "Browser client",
+      "definition": "Runs the documented application logic on the client inside a browser.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "deployment.serverless",
+      "dimension": "deployment",
+      "label": "Serverless runtime",
+      "definition": "Explicitly supports an event-driven managed function or edge-worker runtime.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "deployment.embedded",
+      "dimension": "deployment",
+      "label": "Embedded deployment",
+      "definition": "Is deployed as part of a device or dedicated embedded system.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.python",
+      "dimension": "ecosystem",
+      "label": "Python",
+      "definition": "Provides a documented Python API, integration or runtime dependency.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.javascript",
+      "dimension": "ecosystem",
+      "label": "JavaScript and TypeScript",
+      "definition": "Provides a documented JavaScript or TypeScript API, integration or runtime dependency.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.rust",
+      "dimension": "ecosystem",
+      "label": "Rust",
+      "definition": "Provides a documented Rust API, integration or runtime dependency.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.go",
+      "dimension": "ecosystem",
+      "label": "Go",
+      "definition": "Provides a documented Go API, integration or runtime dependency.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.jvm",
+      "dimension": "ecosystem",
+      "label": "JVM",
+      "definition": "Integrates with or targets a documented Java Virtual Machine runtime or API.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.dotnet",
+      "dimension": "ecosystem",
+      "label": ".NET",
+      "definition": "Integrates with or targets the documented .NET runtime or APIs.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.cpp",
+      "dimension": "ecosystem",
+      "label": "C and C++",
+      "definition": "Provides a documented C or C++ API, integration or runtime dependency.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.pytorch",
+      "dimension": "ecosystem",
+      "label": "PyTorch",
+      "definition": "Provides a documented integration with the PyTorch machine learning ecosystem.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.tensorflow",
+      "dimension": "ecosystem",
+      "label": "TensorFlow",
+      "definition": "Provides a documented integration with the TensorFlow machine learning ecosystem.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.react",
+      "dimension": "ecosystem",
+      "label": "React",
+      "definition": "Provides a documented integration with React applications.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.kubernetes",
+      "dimension": "ecosystem",
+      "label": "Kubernetes",
+      "definition": "Provides a documented integration with Kubernetes workloads or APIs.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "ecosystem.cloudflare",
+      "dimension": "ecosystem",
+      "label": "Cloudflare",
+      "definition": "Provides a documented integration with Cloudflare platform services.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "research.information-retrieval",
+      "dimension": "research",
+      "label": "Information retrieval",
+      "definition": "Studies methods for finding relevant information within collections.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "research.natural-language-processing",
+      "dimension": "research",
+      "label": "Natural language processing",
+      "definition": "Studies computational methods for understanding or generating human language.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "research.computer-vision",
+      "dimension": "research",
+      "label": "Computer vision",
+      "definition": "Studies computational interpretation of image and video information.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "research.reinforcement-learning",
+      "dimension": "research",
+      "label": "Reinforcement learning",
+      "definition": "Studies learning behavior through rewards from interaction with an environment.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "research.interpretability",
+      "dimension": "research",
+      "label": "Interpretability",
+      "definition": "Studies explanations or understanding of learned model behavior and representations.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "research.robustness",
+      "dimension": "research",
+      "label": "Robustness",
+      "definition": "Studies behavior under distribution shift, perturbation or adversarial conditions.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "research.generative-modeling",
+      "dimension": "research",
+      "label": "Generative modeling",
+      "definition": "Studies models that learn to generate data resembling a target distribution.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "research.human-computer-interaction",
+      "dimension": "research",
+      "label": "Human-computer interaction",
+      "definition": "Studies the design and evaluation of interactions between people and computing systems.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    },
+    {
+      "id": "research.robotics",
+      "dimension": "research",
+      "label": "Robotics",
+      "definition": "Studies computational perception, planning or control for embodied systems.",
+      "aliases": [],
+      "parents": [],
+      "status": "active",
+      "replacedBy": []
+    }
+  ],
+  "relations": [
+    {
+      "type": "related_to",
+      "from": "capability.information-retrieval",
+      "to": "research.information-retrieval"
+    },
+    {
+      "type": "related_to",
+      "from": "capability.static-analysis",
+      "to": "subdomain.application-security"
+    }
+  ]
+}

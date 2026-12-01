@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "datasetId": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "ontologyHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "annotations": {
+      "maxItems": 1500,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "repositoryId": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 9007199254740991
+          },
+          "annotator": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,60}$"
+          },
+          "origin": {
+            "type": "string",
+            "const": "human"
+          },
+          "humanAttested": {
+            "type": "boolean",
+            "const": true
+          },
+          "reviewedAt": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+          },
+          "judgments": {
+            "minItems": 9,
+            "maxItems": 9,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "dimension": {
+                  "type": "string",
+                  "enum": [
+                    "domain",
+                    "subdomain",
+                    "capability",
+                    "artifact",
+                    "audience",
+                    "platform",
+                    "deployment",
+                    "ecosystem",
+                    "research"
+                  ]
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "labeled",
+                    "unknown"
+                  ]
+                },
+                "categoryIds": {
+                  "maxItems": 100,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(domain|subdomain|capability|artifact|audience|platform|deployment|ecosystem|research)\\.[a-z][a-z0-9-]{0,79}$"
+                  }
+                },
+                "evidenceIds": {
+                  "maxItems": 16,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "dimension",
+                "status",
+                "categoryIds",
+                "evidenceIds"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "repositoryId",
+          "annotator",
+          "origin",
+          "humanAttested",
+          "reviewedAt",
+          "judgments"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "adjudications": {
+      "maxItems": 150,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "repositoryId": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 9007199254740991
+          },
+          "adjudicator": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,60}$"
+          },
+          "origin": {
+            "type": "string",
+            "const": "human"
+          },
+          "humanAttested": {
+            "type": "boolean",
+            "const": true
+          },
+          "reviewedAt": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+          },
+          "judgments": {
+            "minItems": 9,
+            "maxItems": 9,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "dimension": {
+                  "type": "string",
+                  "enum": [
+                    "domain",
+                    "subdomain",
+                    "capability",
+                    "artifact",
+                    "audience",
+                    "platform",
+                    "deployment",
+                    "ecosystem",
+                    "research"
+                  ]
+                },
+                "status": {
+                  "type": "string",
+                  "enum": [
+                    "labeled",
+                    "unknown"
+                  ]
+                },
+                "categoryIds": {
+                  "maxItems": 100,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(domain|subdomain|capability|artifact|audience|platform|deployment|ecosystem|research)\\.[a-z][a-z0-9-]{0,79}$"
+                  }
+                },
+                "evidenceIds": {
+                  "maxItems": 16,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "dimension",
+                "status",
+                "categoryIds",
+                "evidenceIds"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "reviewedAnnotationHashes": {
+            "minItems": 1,
+            "maxItems": 10,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        },
+        "required": [
+          "repositoryId",
+          "adjudicator",
+          "origin",
+          "humanAttested",
+          "reviewedAt",
+          "judgments",
+          "reviewedAnnotationHashes",
+          "rationale"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "datasetId",
+    "ontologyHash",
+    "annotations",
+    "adjudications"
+  ],
+  "additionalProperties": false
+}

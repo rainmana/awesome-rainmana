@@ -7,8 +7,8 @@ Status language: **executed** means actual evidence exists; **proposed** means a
 | Milestone | Scope and exit gate | Status |
 | --- | --- | --- |
 | 1. Audit/preservation/ADRs | Pinned complete file/link manifest, public-ID crosswalk, local restore, defects/settings limitations, architecture and cost proposals, reviewable PR | Executed; independent review passed; maintainer authorized continuation |
-| 2. Isolated ingestion/import | TypeScript/runtime schemas, complete legacy import, stable IDs, visibility gate, paginated candidate runs; failure-injection tests; no live publisher | Implemented and locally validated; see INGESTION.md and final PR checks/review |
-| 3. Ontology/evaluation | Controlled seed/schema, manual overrides, human-labeled corpus, held-out metrics and taxonomy regression | Pending |
+| 2. Isolated ingestion/import | TypeScript/runtime schemas, complete legacy import, stable IDs, visibility gate, paginated candidate runs; failure-injection tests; no live publisher | Implemented; 53 tests and independent review passed on PR #3; maintainer merged. PR #4 integrates the stack into master |
+| 3. Ontology/evaluation | Controlled seed/schema, manual overrides, human-labeled corpus, held-out metrics and taxonomy regression | Foundation implemented; 117-category draft, separate stores, 150-item unlabeled packet and synthetic metric tests. Human labels, corpus enrichment and real quality evaluation pending; see ONTOLOGY.md |
 | 4. Descriptions/enrichment | Separate providers, provenance, semantic hashes, retries/reservations, approved paid pilot and factuality review | Pending budget/provider approval |
 | 5. Public snapshots/exports | Allowlisted public projection; compatible Markdown, machine schemas, feeds and atomic candidate validation | Pending |
 | 6. Working staging website | Astro/Workers deployment; relevant search, shareable filters, crawlable pages, accessibility and performance evidence | Pending account/environment authorization |
@@ -39,8 +39,8 @@ Use semantic code releases, independently versioned ontology/export schemas and 
 | No private repo/editorial leak | Explicit visibility rejection; secret-canary scans of exports, search, feeds, caches, embeddings, logs and client assets | Public projections/cache and D1 canary tests pass; live reads exclude nonpublic rows. Future publication/editorial paths still need tests |
 | AI cannot invent endorsements | Forged service credentials and hostile README attempts rejected; human actor audit required | Ingestion drops endorsement fields; discovery storage permits only Discovered. AI/admin authorization tests remain pending |
 | Unchanged input costs no AI | Repeat identical input and metric-only changes; spy provider sees zero calls | Stable semantic hashing tested and observed in repeated live reads; no enrichment/provider integration yet |
-| Stable category IDs | Taxonomy migration fixtures, deprecated IDs, foreign keys and compatibility diffs | Design only |
-| Manual assignments survive machines | Concurrent/stale jobs, explicit includes/excludes and taxonomy migration tests | Design only |
+| Stable category IDs | Taxonomy migration fixtures, deprecated IDs, foreign keys and compatibility diffs | Graph/evolution validation and migration regressions implemented; seed acceptance and real taxonomy releases pending |
+| Manual assignments survive machines | Concurrent/stale jobs, explicit includes/excludes and taxonomy migration tests | Separate local D1 stores, human-authorizer boundary, optimistic revisions and machine-update regressions implemented; hosted privileges/admin pending |
 | Search relevance | Human judgments, representative technical queries and published metrics | No results claimed; evaluation not run |
 | Legacy consumers remain usable | Original seven-file hash check now; future Markdown paths, rendered anchors, full catalog and attribution checks | Original files unchanged; future redesign pending |
 | Website/GitHub snapshot consistency | Same content ID/hash; publication ledger; target-failure/recovery tests | Design only |
