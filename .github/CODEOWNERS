@@ -1,0 +1,8 @@
+# Ownership becomes enforced only when the maintainer configures required review.
+* @rainmana
+/.github/ @rainmana
+/AGENTS.md @rainmana
+/docs/migration/adr/ @rainmana
+/packages/catalog/ @rainmana
+/workers/ @rainmana
+/migrations/ @rainmana

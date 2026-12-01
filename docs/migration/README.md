@@ -1,11 +1,13 @@
 # Awesome Rainmana 2.0: migration review packet
 
-**Status: milestone 1 audit and proposed architecture; not approved for implementation or cutover.**
+**Status: audit complete; the maintainer authorized isolated implementation after review. Production cutover and paid-provider activation remain unapproved.**
+
+The [governance bootstrap](GOVERNANCE.md) and [isolated ingestion/import runbook](INGESTION.md) describe the subsequent implementation and evidence. The baseline below remains an immutable audit checkpoint.
 
 Audit date: November 29, 2026 (America/Boise). Machine evidence uses UTC on November 30.
 Baseline: [`f38425036651bb04fabdf39d94c243032552cab1`](https://github.com/rainmana/awesome-rainmana/commit/f38425036651bb04fabdf39d94c243032552cab1).
 
-The public repository remains `rainmana/awesome-rainmana`, on `master`, with its original seven files unchanged. This packet adds only migration documentation, evidence and an offline inventory utility. It does not install a replacement sync, change a workflow, provision infrastructure, purchase services, alter repository settings, or publish a website.
+The public repository remains `rainmana/awesome-rainmana`, on `master`, with its original seven files unchanged. The original audit packet added documentation, evidence and an offline inventory utility. Subsequent isolated implementation adds a shadow reader/importer and a new PR verification workflow; it does not replace production synchronization, provision hosted infrastructure, purchase services, alter repository settings or publish a website.
 
 ## Review order
 
@@ -46,6 +48,6 @@ python -m unittest discover -s docs/migration/tools -v
 
 Without `--verify`, use a new output directory. The utility refuses to overwrite an existing directory and only reads immutable Git blobs, never the changing working tree. It does not execute the legacy generator. Inventory fixtures cover duplicate references, supporting links, URL host checks, suffix handling and legacy fragment preservation. They are not ingestion or privacy tests for a future platform.
 
-## Decision requested after review
+## Authorization boundaries
 
-Approve or amend the proposed architecture and the next isolated implementation slice (milestone 2: schema, complete import and read-only shadow ingestion). That approval would not authorize production changes, merging this draft, a paid provider, or domain routing. Paid budgets, security-policy/workflow changes and production cutover have separate gates. No phase is marked complete merely because it has a design document.
+The maintainer's instruction to continue authorizes the next isolated slice: schema, complete legacy import, read-only shadow ingestion and additive PR verification. It does not authorize production cutover, merging the PR stack, a paid provider or domain routing. Policy changes remain independently reviewable before maintainer merge. No phase is marked complete merely because it has a design document.

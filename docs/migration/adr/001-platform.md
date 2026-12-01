@@ -1,6 +1,6 @@
 # ADR 001: Cloudflare platform and privilege boundaries
 
-Status: **proposed**. No resources provisioned. Approval authorizes an isolated implementation slice, not production cutover.
+Status: **accepted direction for isolated implementation** after the maintainer's continuation instruction. No hosted resources provisioned. See INGESTION.md for the implemented subset; production cutover remains unapproved.
 
 ## Decision
 
