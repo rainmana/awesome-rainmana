@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "executed_at": "2026-11-30T02:35:29.329796+00:00",
+  "source_commit": "f38425036651bb04fabdf39d94c243032552cab1",
+  "scope": "audit artifacts only; no replacement ingestion, CI or deployment asserted",
+  "checks": [
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "working",
+        "path": ".github/workflows/categorize-repos.yml"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "isolated_restore",
+        "path": ".github/workflows/categorize-repos.yml"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "working",
+        "path": ".github/workflows/schedules.yml"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "isolated_restore",
+        "path": ".github/workflows/schedules.yml"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "working",
+        "path": "LICENSE"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "isolated_restore",
+        "path": "LICENSE"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "working",
+        "path": "README.md"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "isolated_restore",
+        "path": "README.md"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "working",
+        "path": "REPO_CATEGORIES.md"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "isolated_restore",
+        "path": "REPO_CATEGORIES.md"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "working",
+        "path": "scripts/generate_repo_categories.py"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "isolated_restore",
+        "path": "scripts/generate_repo_categories.py"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "working",
+        "path": "topics.md"
+      }
+    },
+    {
+      "check": "original_file_sha256",
+      "result": "pass",
+      "detail": {
+        "root": "isolated_restore",
+        "path": "topics.md"
+      }
+    },
+    {
+      "check": "public_star_projection",
+      "result": "pass",
+      "detail": {
+        "records": 3781,
+        "allowlisted_fields": [
+          "full_name",
+          "html_url",
+          "id",
+          "node_id",
+          "starred_at",
+          "visibility"
+        ]
+      }
+    },
+    {
+      "check": "unique_public_ids",
+      "result": "pass",
+      "detail": 3781
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 1
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 2
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 3
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 4
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 5
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 6
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 7
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 8
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 9
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 10
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 11
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 12
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 13
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 14
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 15
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 16
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 17
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 18
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 19
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 20
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 21
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 22
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 23
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 24
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 25
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 26
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 27
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 28
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 29
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 30
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 31
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 32
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 33
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 34
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 35
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 36
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 37
+    },
+    {
+      "check": "public_page_hash",
+      "result": "pass",
+      "detail": 38
+    },
+    {
+      "check": "complete_public_traversal",
+      "result": "pass",
+      "detail": {
+        "pages": 38,
+        "public_records": 3781,
+        "excluded_rows": 8
+      }
+    },
+    {
+      "check": "catalog_public_identity_bijection",
+      "result": "pass",
+      "detail": {
+        "baseline": 3781,
+        "public": 3781,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    {
+      "check": "crosswalk_all_references",
+      "result": "pass",
+      "detail": 3787
+    },
+    {
+      "check": "independent_catalog_extraction",
+      "result": "pass",
+      "detail": {
+        "path": "README.md",
+        "entries": 3781,
+        "identities": 3781
+      }
+    },
+    {
+      "check": "independent_catalog_extraction",
+      "result": "pass",
+      "detail": {
+        "path": "topics.md",
+        "entries": 8868,
+        "identities": 3781
+      }
+    },
+    {
+      "check": "every_occurrence_referenced",
+      "result": "pass",
+      "detail": 12683
+    },
+    {
+      "check": "offline_test_suite",
+      "result": "pass",
+      "detail": {
+        "command": "python -m unittest discover -s docs/migration/tools -v",
+        "output": "test_bare_link_with_comma_delimiter (test_baseline.LegacyInventoryTests.test_bare_link_with_comma_delimiter) ... ok\ntest_duplicates_provenance_and_supporting_links (test_baseline.LegacyInventoryTests.test_duplicates_provenance_and_supporting_links) ... ok\ntest_empty_categories_not_silent_catalog_success (test_baseline.LegacyInventoryTests.test_empty_categories_not_silent_catalog_success) ... ok\ntest_exact_git_suffix_and_case (test_baseline.LegacyInventoryTests.test_exact_git_suffix_and_case) ... ok\ntest_external_host_rejected (test_baseline.LegacyInventoryTests.test_external_host_rejected) ... ok\ntest_preserves_fragments_and_plain_entries (test_baseline.LegacyInventoryTests.test_preserves_fragments_and_plain_entries) ... ok\ntest_inventory_uses_pinned_blobs_not_worktree (test_baseline.PinnedTreeTests.test_inventory_uses_pinned_blobs_not_worktree) ... ok\ntest_missing_legacy_file_fails_closed (test_baseline.PinnedTreeTests.test_missing_legacy_file_fails_closed) ... ok\ntest_mutable_ref_is_rejected (test_baseline.PinnedTreeTests.test_mutable_ref_is_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.093s\n\nOK\n"
+      }
+    },
+    {
+      "check": "byte_exact_reproduction",
+      "result": "pass",
+      "detail": {
+        "command": "python docs/migration/tools/baseline.py --commit f38425036651bb04fabdf39d94c243032552cab1 --output docs/migration/baseline/f384250 --verify",
+        "output": "PASS: all four baseline artifacts reproduce byte-for-byte from pinned Git blobs\n"
+      }
+    },
+    {
+      "check": "backup_artifact",
+      "result": "recorded",
+      "detail": {
+        "name": "awesome-rainmana-baseline.bundle",
+        "bytes": 5546258,
+        "sha256": "78096e5d23d7eaa437c4b2696b1c85724d66c94380f1b8d1b6d5b9f6ec4da47a"
+      }
+    },
+    {
+      "check": "backup_artifact",
+      "result": "recorded",
+      "detail": {
+        "name": "legacy-tree-f384250.tar",
+        "bytes": 2027520,
+        "sha256": "8b1481d874c75cbfa34dded7bafeaf34b71e4fa86cde9c01354aecbccf721411"
+      }
+    },
+    {
+      "check": "local_document_links",
+      "result": "pass"
+    }
+  ],
+  "not_executed": [
+    "Repository-owned PR test CI (no PR-triggered test workflow)",
+    "independent GitHub Codex review completion",
+    "Cloudflare deployment",
+    "Jev authenticated contract test",
+    "human classification/search evaluation",
+    "production mutation or rollback"
+  ],
+  "tool_sha256": {
+    "baseline.py": "77a23e222c0b5ad6c3058c68af4d20a998446db39796c9b3a8a9056c1e56874c",
+    "test_baseline.py": "e43d145bec19bebde2c4710dd30c061ba2a8b24fc19e1350a189489bcdb67254"
+  }
+}

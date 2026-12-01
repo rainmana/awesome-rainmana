@@ -1,0 +1,4855 @@
+{
+  "fragment_links": [
+    {
+      "line": 8,
+      "path": "README.md",
+      "target": "#assembly"
+    },
+    {
+      "line": 9,
+      "path": "README.md",
+      "target": "#astro"
+    },
+    {
+      "line": 10,
+      "path": "README.md",
+      "target": "#autohotkey"
+    },
+    {
+      "line": 11,
+      "path": "README.md",
+      "target": "#batchfile"
+    },
+    {
+      "line": 12,
+      "path": "README.md",
+      "target": "#bitbake"
+    },
+    {
+      "line": 13,
+      "path": "README.md",
+      "target": "#blitzbasic"
+    },
+    {
+      "line": 14,
+      "path": "README.md",
+      "target": "#c"
+    },
+    {
+      "line": 15,
+      "path": "README.md",
+      "target": "#c#"
+    },
+    {
+      "line": 16,
+      "path": "README.md",
+      "target": "#c++"
+    },
+    {
+      "line": 17,
+      "path": "README.md",
+      "target": "#cmake"
+    },
+    {
+      "line": 18,
+      "path": "README.md",
+      "target": "#cobol"
+    },
+    {
+      "line": 19,
+      "path": "README.md",
+      "target": "#css"
+    },
+    {
+      "line": 20,
+      "path": "README.md",
+      "target": "#clojure"
+    },
+    {
+      "line": 21,
+      "path": "README.md",
+      "target": "#codeql"
+    },
+    {
+      "line": 22,
+      "path": "README.md",
+      "target": "#common-lisp"
+    },
+    {
+      "line": 23,
+      "path": "README.md",
+      "target": "#crystal"
+    },
+    {
+      "line": 24,
+      "path": "README.md",
+      "target": "#d"
+    },
+    {
+      "line": 25,
+      "path": "README.md",
+      "target": "#dart"
+    },
+    {
+      "line": 26,
+      "path": "README.md",
+      "target": "#dockerfile"
+    },
+    {
+      "line": 27,
+      "path": "README.md",
+      "target": "#elixir"
+    },
+    {
+      "line": 28,
+      "path": "README.md",
+      "target": "#emacs-lisp"
+    },
+    {
+      "line": 29,
+      "path": "README.md",
+      "target": "#f#"
+    },
+    {
+      "line": 30,
+      "path": "README.md",
+      "target": "#fluent"
+    },
+    {
+      "line": 31,
+      "path": "README.md",
+      "target": "#g-code"
+    },
+    {
+      "line": 32,
+      "path": "README.md",
+      "target": "#gdscript"
+    },
+    {
+      "line": 33,
+      "path": "README.md",
+      "target": "#go"
+    },
+    {
+      "line": 34,
+      "path": "README.md",
+      "target": "#groovy"
+    },
+    {
+      "line": 35,
+      "path": "README.md",
+      "target": "#hcl"
+    },
+    {
+      "line": 36,
+      "path": "README.md",
+      "target": "#html"
+    },
+    {
+      "line": 37,
+      "path": "README.md",
+      "target": "#hack"
+    },
+    {
+      "line": 38,
+      "path": "README.md",
+      "target": "#haskell"
+    },
+    {
+      "line": 39,
+      "path": "README.md",
+      "target": "#idl"
+    },
+    {
+      "line": 40,
+      "path": "README.md",
+      "target": "#imhex-pattern-language"
+    },
+    {
+      "line": 41,
+      "path": "README.md",
+      "target": "#java"
+    },
+    {
+      "line": 42,
+      "path": "README.md",
+      "target": "#javascript"
+    },
+    {
+      "line": 43,
+      "path": "README.md",
+      "target": "#jinja"
+    },
+    {
+      "line": 44,
+      "path": "README.md",
+      "target": "#julia"
+    },
+    {
+      "line": 45,
+      "path": "README.md",
+      "target": "#jupyter-notebook"
+    },
+    {
+      "line": 46,
+      "path": "README.md",
+      "target": "#just"
+    },
+    {
+      "line": 47,
+      "path": "README.md",
+      "target": "#kaitai-struct"
+    },
+    {
+      "line": 48,
+      "path": "README.md",
+      "target": "#kotlin"
+    },
+    {
+      "line": 49,
+      "path": "README.md",
+      "target": "#lean"
+    },
+    {
+      "line": 50,
+      "path": "README.md",
+      "target": "#less"
+    },
+    {
+      "line": 51,
+      "path": "README.md",
+      "target": "#lilypond"
+    },
+    {
+      "line": 52,
+      "path": "README.md",
+      "target": "#lua"
+    },
+    {
+      "line": 53,
+      "path": "README.md",
+      "target": "#mdx"
+    },
+    {
+      "line": 54,
+      "path": "README.md",
+      "target": "#makefile"
+    },
+    {
+      "line": 55,
+      "path": "README.md",
+      "target": "#markdown"
+    },
+    {
+      "line": 56,
+      "path": "README.md",
+      "target": "#meson"
+    },
+    {
+      "line": 57,
+      "path": "README.md",
+      "target": "#mojo"
+    },
+    {
+      "line": 58,
+      "path": "README.md",
+      "target": "#nim"
+    },
+    {
+      "line": 59,
+      "path": "README.md",
+      "target": "#nix"
+    },
+    {
+      "line": 60,
+      "path": "README.md",
+      "target": "#nunjucks"
+    },
+    {
+      "line": 61,
+      "path": "README.md",
+      "target": "#ocaml"
+    },
+    {
+      "line": 62,
+      "path": "README.md",
+      "target": "#objective-c"
+    },
+    {
+      "line": 63,
+      "path": "README.md",
+      "target": "#objective-c++"
+    },
+    {
+      "line": 64,
+      "path": "README.md",
+      "target": "#odin"
+    },
+    {
+      "line": 65,
+      "path": "README.md",
+      "target": "#others"
+    },
+    {
+      "line": 66,
+      "path": "README.md",
+      "target": "#php"
+    },
+    {
+      "line": 67,
+      "path": "README.md",
+      "target": "#pascal"
+    },
+    {
+      "line": 68,
+      "path": "README.md",
+      "target": "#perl"
+    },
+    {
+      "line": 69,
+      "path": "README.md",
+      "target": "#powershell"
+    },
+    {
+      "line": 70,
+      "path": "README.md",
+      "target": "#processing"
+    },
+    {
+      "line": 71,
+      "path": "README.md",
+      "target": "#prolog"
+    },
+    {
+      "line": 72,
+      "path": "README.md",
+      "target": "#purescript"
+    },
+    {
+      "line": 73,
+      "path": "README.md",
+      "target": "#python"
+    },
+    {
+      "line": 74,
+      "path": "README.md",
+      "target": "#qml"
+    },
+    {
+      "line": 75,
+      "path": "README.md",
+      "target": "#r"
+    },
+    {
+      "line": 76,
+      "path": "README.md",
+      "target": "#rexx"
+    },
+    {
+      "line": 77,
+      "path": "README.md",
+      "target": "#rich-text-format"
+    },
+    {
+      "line": 78,
+      "path": "README.md",
+      "target": "#ruby"
+    },
+    {
+      "line": 79,
+      "path": "README.md",
+      "target": "#rust"
+    },
+    {
+      "line": 80,
+      "path": "README.md",
+      "target": "#scss"
+    },
+    {
+      "line": 81,
+      "path": "README.md",
+      "target": "#sass"
+    },
+    {
+      "line": 82,
+      "path": "README.md",
+      "target": "#scala"
+    },
+    {
+      "line": 83,
+      "path": "README.md",
+      "target": "#scheme"
+    },
+    {
+      "line": 84,
+      "path": "README.md",
+      "target": "#shell"
+    },
+    {
+      "line": 85,
+      "path": "README.md",
+      "target": "#solidity"
+    },
+    {
+      "line": 86,
+      "path": "README.md",
+      "target": "#squirrel"
+    },
+    {
+      "line": 87,
+      "path": "README.md",
+      "target": "#standard-ml"
+    },
+    {
+      "line": 88,
+      "path": "README.md",
+      "target": "#svelte"
+    },
+    {
+      "line": 89,
+      "path": "README.md",
+      "target": "#swift"
+    },
+    {
+      "line": 90,
+      "path": "README.md",
+      "target": "#tex"
+    },
+    {
+      "line": 91,
+      "path": "README.md",
+      "target": "#typescript"
+    },
+    {
+      "line": 92,
+      "path": "README.md",
+      "target": "#vbscript"
+    },
+    {
+      "line": 93,
+      "path": "README.md",
+      "target": "#verilog"
+    },
+    {
+      "line": 94,
+      "path": "README.md",
+      "target": "#vim-script"
+    },
+    {
+      "line": 95,
+      "path": "README.md",
+      "target": "#visual-basic"
+    },
+    {
+      "line": 96,
+      "path": "README.md",
+      "target": "#visual-basic-.net"
+    },
+    {
+      "line": 97,
+      "path": "README.md",
+      "target": "#vue"
+    },
+    {
+      "line": 98,
+      "path": "README.md",
+      "target": "#xslt"
+    },
+    {
+      "line": 99,
+      "path": "README.md",
+      "target": "#yara"
+    },
+    {
+      "line": 100,
+      "path": "README.md",
+      "target": "#zig"
+    },
+    {
+      "line": 8,
+      "path": "topics.md",
+      "target": "#3d"
+    },
+    {
+      "line": 9,
+      "path": "topics.md",
+      "target": "#agent"
+    },
+    {
+      "line": 10,
+      "path": "topics.md",
+      "target": "#agent-skills"
+    },
+    {
+      "line": 11,
+      "path": "topics.md",
+      "target": "#agentic-ai"
+    },
+    {
+      "line": 12,
+      "path": "topics.md",
+      "target": "#agents"
+    },
+    {
+      "line": 13,
+      "path": "topics.md",
+      "target": "#ai"
+    },
+    {
+      "line": 14,
+      "path": "topics.md",
+      "target": "#ai-agent"
+    },
+    {
+      "line": 15,
+      "path": "topics.md",
+      "target": "#ai-agents"
+    },
+    {
+      "line": 16,
+      "path": "topics.md",
+      "target": "#algorithm"
+    },
+    {
+      "line": 17,
+      "path": "topics.md",
+      "target": "#algorithms"
+    },
+    {
+      "line": 18,
+      "path": "topics.md",
+      "target": "#analytics"
+    },
+    {
+      "line": 19,
+      "path": "topics.md",
+      "target": "#android"
+    },
+    {
+      "line": 20,
+      "path": "topics.md",
+      "target": "#android-app"
+    },
+    {
+      "line": 21,
+      "path": "topics.md",
+      "target": "#angular"
+    },
+    {
+      "line": 22,
+      "path": "topics.md",
+      "target": "#animation"
+    },
+    {
+      "line": 23,
+      "path": "topics.md",
+      "target": "#ansible"
+    },
+    {
+      "line": 24,
+      "path": "topics.md",
+      "target": "#api"
+    },
+    {
+      "line": 25,
+      "path": "topics.md",
+      "target": "#arduino"
+    },
+    {
+      "line": 26,
+      "path": "topics.md",
+      "target": "#artificial-intelligence"
+    },
+    {
+      "line": 27,
+      "path": "topics.md",
+      "target": "#atom"
+    },
+    {
+      "line": 28,
+      "path": "topics.md",
+      "target": "#automation"
+    },
+    {
+      "line": 29,
+      "path": "topics.md",
+      "target": "#awesome"
+    },
+    {
+      "line": 30,
+      "path": "topics.md",
+      "target": "#awesome-list"
+    },
+    {
+      "line": 31,
+      "path": "topics.md",
+      "target": "#aws"
+    },
+    {
+      "line": 32,
+      "path": "topics.md",
+      "target": "#azure"
+    },
+    {
+      "line": 33,
+      "path": "topics.md",
+      "target": "#babel"
+    },
+    {
+      "line": 34,
+      "path": "topics.md",
+      "target": "#backend"
+    },
+    {
+      "line": 35,
+      "path": "topics.md",
+      "target": "#bash"
+    },
+    {
+      "line": 36,
+      "path": "topics.md",
+      "target": "#beginner-project"
+    },
+    {
+      "line": 37,
+      "path": "topics.md",
+      "target": "#bioinformatics"
+    },
+    {
+      "line": 38,
+      "path": "topics.md",
+      "target": "#bitcoin"
+    },
+    {
+      "line": 39,
+      "path": "topics.md",
+      "target": "#blockchain"
+    },
+    {
+      "line": 40,
+      "path": "topics.md",
+      "target": "#bootstrap"
+    },
+    {
+      "line": 41,
+      "path": "topics.md",
+      "target": "#bot"
+    },
+    {
+      "line": 42,
+      "path": "topics.md",
+      "target": "#bugbounty"
+    },
+    {
+      "line": 43,
+      "path": "topics.md",
+      "target": "#c"
+    },
+    {
+      "line": 44,
+      "path": "topics.md",
+      "target": "#c-plus-plus"
+    },
+    {
+      "line": 45,
+      "path": "topics.md",
+      "target": "#c-sharp"
+    },
+    {
+      "line": 46,
+      "path": "topics.md",
+      "target": "#chatbot"
+    },
+    {
+      "line": 47,
+      "path": "topics.md",
+      "target": "#chatgpt"
+    },
+    {
+      "line": 48,
+      "path": "topics.md",
+      "target": "#chatgpt-api"
+    },
+    {
+      "line": 49,
+      "path": "topics.md",
+      "target": "#chrome"
+    },
+    {
+      "line": 50,
+      "path": "topics.md",
+      "target": "#chrome-extension"
+    },
+    {
+      "line": 51,
+      "path": "topics.md",
+      "target": "#claude"
+    },
+    {
+      "line": 52,
+      "path": "topics.md",
+      "target": "#claude-code"
+    },
+    {
+      "line": 53,
+      "path": "topics.md",
+      "target": "#claude-skills"
+    },
+    {
+      "line": 54,
+      "path": "topics.md",
+      "target": "#cli"
+    },
+    {
+      "line": 55,
+      "path": "topics.md",
+      "target": "#clojure"
+    },
+    {
+      "line": 56,
+      "path": "topics.md",
+      "target": "#cloud"
+    },
+    {
+      "line": 57,
+      "path": "topics.md",
+      "target": "#cms"
+    },
+    {
+      "line": 58,
+      "path": "topics.md",
+      "target": "#code"
+    },
+    {
+      "line": 59,
+      "path": "topics.md",
+      "target": "#code-quality"
+    },
+    {
+      "line": 60,
+      "path": "topics.md",
+      "target": "#code-review"
+    },
+    {
+      "line": 61,
+      "path": "topics.md",
+      "target": "#coding"
+    },
+    {
+      "line": 62,
+      "path": "topics.md",
+      "target": "#command-line"
+    },
+    {
+      "line": 63,
+      "path": "topics.md",
+      "target": "#compiler"
+    },
+    {
+      "line": 64,
+      "path": "topics.md",
+      "target": "#computer-science"
+    },
+    {
+      "line": 65,
+      "path": "topics.md",
+      "target": "#computer-vision"
+    },
+    {
+      "line": 66,
+      "path": "topics.md",
+      "target": "#continuous-integration"
+    },
+    {
+      "line": 67,
+      "path": "topics.md",
+      "target": "#covid-19"
+    },
+    {
+      "line": 68,
+      "path": "topics.md",
+      "target": "#cpp"
+    },
+    {
+      "line": 69,
+      "path": "topics.md",
+      "target": "#crawler"
+    },
+    {
+      "line": 70,
+      "path": "topics.md",
+      "target": "#cryptocurrency"
+    },
+    {
+      "line": 71,
+      "path": "topics.md",
+      "target": "#cryptography"
+    },
+    {
+      "line": 72,
+      "path": "topics.md",
+      "target": "#crystal"
+    },
+    {
+      "line": 73,
+      "path": "topics.md",
+      "target": "#csharp"
+    },
+    {
+      "line": 74,
+      "path": "topics.md",
+      "target": "#css"
+    },
+    {
+      "line": 75,
+      "path": "topics.md",
+      "target": "#cybersecurity"
+    },
+    {
+      "line": 76,
+      "path": "topics.md",
+      "target": "#dart"
+    },
+    {
+      "line": 77,
+      "path": "topics.md",
+      "target": "#data"
+    },
+    {
+      "line": 78,
+      "path": "topics.md",
+      "target": "#data-analysis"
+    },
+    {
+      "line": 79,
+      "path": "topics.md",
+      "target": "#data-engineering"
+    },
+    {
+      "line": 80,
+      "path": "topics.md",
+      "target": "#data-science"
+    },
+    {
+      "line": 81,
+      "path": "topics.md",
+      "target": "#data-structures"
+    },
+    {
+      "line": 82,
+      "path": "topics.md",
+      "target": "#data-visualization"
+    },
+    {
+      "line": 83,
+      "path": "topics.md",
+      "target": "#database"
+    },
+    {
+      "line": 84,
+      "path": "topics.md",
+      "target": "#deep-learning"
+    },
+    {
+      "line": 85,
+      "path": "topics.md",
+      "target": "#deno"
+    },
+    {
+      "line": 86,
+      "path": "topics.md",
+      "target": "#deployment"
+    },
+    {
+      "line": 87,
+      "path": "topics.md",
+      "target": "#design"
+    },
+    {
+      "line": 88,
+      "path": "topics.md",
+      "target": "#developer-tools"
+    },
+    {
+      "line": 89,
+      "path": "topics.md",
+      "target": "#development"
+    },
+    {
+      "line": 90,
+      "path": "topics.md",
+      "target": "#devops"
+    },
+    {
+      "line": 91,
+      "path": "topics.md",
+      "target": "#discord"
+    },
+    {
+      "line": 92,
+      "path": "topics.md",
+      "target": "#distributed-systems"
+    },
+    {
+      "line": 93,
+      "path": "topics.md",
+      "target": "#django"
+    },
+    {
+      "line": 94,
+      "path": "topics.md",
+      "target": "#docker"
+    },
+    {
+      "line": 95,
+      "path": "topics.md",
+      "target": "#documentation"
+    },
+    {
+      "line": 96,
+      "path": "topics.md",
+      "target": "#dotfiles"
+    },
+    {
+      "line": 97,
+      "path": "topics.md",
+      "target": "#dotnet"
+    },
+    {
+      "line": 98,
+      "path": "topics.md",
+      "target": "#downloader"
+    },
+    {
+      "line": 99,
+      "path": "topics.md",
+      "target": "#dsh-plugin"
+    },
+    {
+      "line": 100,
+      "path": "topics.md",
+      "target": "#education"
+    },
+    {
+      "line": 101,
+      "path": "topics.md",
+      "target": "#electron"
+    },
+    {
+      "line": 102,
+      "path": "topics.md",
+      "target": "#elixir"
+    },
+    {
+      "line": 103,
+      "path": "topics.md",
+      "target": "#emacs"
+    },
+    {
+      "line": 104,
+      "path": "topics.md",
+      "target": "#embedded"
+    },
+    {
+      "line": 105,
+      "path": "topics.md",
+      "target": "#emoji"
+    },
+    {
+      "line": 106,
+      "path": "topics.md",
+      "target": "#emulator"
+    },
+    {
+      "line": 107,
+      "path": "topics.md",
+      "target": "#english"
+    },
+    {
+      "line": 108,
+      "path": "topics.md",
+      "target": "#es6"
+    },
+    {
+      "line": 109,
+      "path": "topics.md",
+      "target": "#eslint"
+    },
+    {
+      "line": 110,
+      "path": "topics.md",
+      "target": "#esp32"
+    },
+    {
+      "line": 111,
+      "path": "topics.md",
+      "target": "#ethereum"
+    },
+    {
+      "line": 112,
+      "path": "topics.md",
+      "target": "#express"
+    },
+    {
+      "line": 113,
+      "path": "topics.md",
+      "target": "#facebook"
+    },
+    {
+      "line": 114,
+      "path": "topics.md",
+      "target": "#fastapi"
+    },
+    {
+      "line": 115,
+      "path": "topics.md",
+      "target": "#finance"
+    },
+    {
+      "line": 116,
+      "path": "topics.md",
+      "target": "#firebase"
+    },
+    {
+      "line": 117,
+      "path": "topics.md",
+      "target": "#firefox"
+    },
+    {
+      "line": 118,
+      "path": "topics.md",
+      "target": "#flask"
+    },
+    {
+      "line": 119,
+      "path": "topics.md",
+      "target": "#flipperzero"
+    },
+    {
+      "line": 120,
+      "path": "topics.md",
+      "target": "#flutter"
+    },
+    {
+      "line": 121,
+      "path": "topics.md",
+      "target": "#flutter-apps"
+    },
+    {
+      "line": 122,
+      "path": "topics.md",
+      "target": "#font"
+    },
+    {
+      "line": 123,
+      "path": "topics.md",
+      "target": "#framework"
+    },
+    {
+      "line": 124,
+      "path": "topics.md",
+      "target": "#frontend"
+    },
+    {
+      "line": 125,
+      "path": "topics.md",
+      "target": "#game"
+    },
+    {
+      "line": 126,
+      "path": "topics.md",
+      "target": "#game-development"
+    },
+    {
+      "line": 127,
+      "path": "topics.md",
+      "target": "#game-engine"
+    },
+    {
+      "line": 128,
+      "path": "topics.md",
+      "target": "#gamedev"
+    },
+    {
+      "line": 129,
+      "path": "topics.md",
+      "target": "#gamemaker"
+    },
+    {
+      "line": 130,
+      "path": "topics.md",
+      "target": "#games"
+    },
+    {
+      "line": 131,
+      "path": "topics.md",
+      "target": "#generative-ai"
+    },
+    {
+      "line": 132,
+      "path": "topics.md",
+      "target": "#gis"
+    },
+    {
+      "line": 133,
+      "path": "topics.md",
+      "target": "#git"
+    },
+    {
+      "line": 134,
+      "path": "topics.md",
+      "target": "#github"
+    },
+    {
+      "line": 135,
+      "path": "topics.md",
+      "target": "#github-api"
+    },
+    {
+      "line": 136,
+      "path": "topics.md",
+      "target": "#go"
+    },
+    {
+      "line": 137,
+      "path": "topics.md",
+      "target": "#godot"
+    },
+    {
+      "line": 138,
+      "path": "topics.md",
+      "target": "#golang"
+    },
+    {
+      "line": 139,
+      "path": "topics.md",
+      "target": "#good-first-issue"
+    },
+    {
+      "line": 140,
+      "path": "topics.md",
+      "target": "#google"
+    },
+    {
+      "line": 141,
+      "path": "topics.md",
+      "target": "#google-cloud"
+    },
+    {
+      "line": 142,
+      "path": "topics.md",
+      "target": "#gradle"
+    },
+    {
+      "line": 143,
+      "path": "topics.md",
+      "target": "#graphql"
+    },
+    {
+      "line": 144,
+      "path": "topics.md",
+      "target": "#gui"
+    },
+    {
+      "line": 145,
+      "path": "topics.md",
+      "target": "#hack"
+    },
+    {
+      "line": 146,
+      "path": "topics.md",
+      "target": "#hackathon"
+    },
+    {
+      "line": 147,
+      "path": "topics.md",
+      "target": "#hacking"
+    },
+    {
+      "line": 148,
+      "path": "topics.md",
+      "target": "#hacking-tool"
+    },
+    {
+      "line": 149,
+      "path": "topics.md",
+      "target": "#hacking-tools"
+    },
+    {
+      "line": 150,
+      "path": "topics.md",
+      "target": "#hacktoberfest"
+    },
+    {
+      "line": 151,
+      "path": "topics.md",
+      "target": "#haskell"
+    },
+    {
+      "line": 152,
+      "path": "topics.md",
+      "target": "#home-assistant"
+    },
+    {
+      "line": 153,
+      "path": "topics.md",
+      "target": "#homebrew"
+    },
+    {
+      "line": 154,
+      "path": "topics.md",
+      "target": "#homebridge"
+    },
+    {
+      "line": 155,
+      "path": "topics.md",
+      "target": "#html"
+    },
+    {
+      "line": 156,
+      "path": "topics.md",
+      "target": "#html5"
+    },
+    {
+      "line": 157,
+      "path": "topics.md",
+      "target": "#http"
+    },
+    {
+      "line": 158,
+      "path": "topics.md",
+      "target": "#https"
+    },
+    {
+      "line": 159,
+      "path": "topics.md",
+      "target": "#icon-font"
+    },
+    {
+      "line": 160,
+      "path": "topics.md",
+      "target": "#image-processing"
+    },
+    {
+      "line": 161,
+      "path": "topics.md",
+      "target": "#information-gathering"
+    },
+    {
+      "line": 162,
+      "path": "topics.md",
+      "target": "#instagram"
+    },
+    {
+      "line": 163,
+      "path": "topics.md",
+      "target": "#ios"
+    },
+    {
+      "line": 164,
+      "path": "topics.md",
+      "target": "#iot"
+    },
+    {
+      "line": 165,
+      "path": "topics.md",
+      "target": "#ipfs"
+    },
+    {
+      "line": 166,
+      "path": "topics.md",
+      "target": "#java"
+    },
+    {
+      "line": 167,
+      "path": "topics.md",
+      "target": "#javafx"
+    },
+    {
+      "line": 168,
+      "path": "topics.md",
+      "target": "#javascript"
+    },
+    {
+      "line": 169,
+      "path": "topics.md",
+      "target": "#jekyll"
+    },
+    {
+      "line": 170,
+      "path": "topics.md",
+      "target": "#jekyll-theme"
+    },
+    {
+      "line": 171,
+      "path": "topics.md",
+      "target": "#jenkins"
+    },
+    {
+      "line": 172,
+      "path": "topics.md",
+      "target": "#js"
+    },
+    {
+      "line": 173,
+      "path": "topics.md",
+      "target": "#json"
+    },
+    {
+      "line": 174,
+      "path": "topics.md",
+      "target": "#julia"
+    },
+    {
+      "line": 175,
+      "path": "topics.md",
+      "target": "#kali-linux"
+    },
+    {
+      "line": 176,
+      "path": "topics.md",
+      "target": "#knowledge-graph"
+    },
+    {
+      "line": 177,
+      "path": "topics.md",
+      "target": "#kotlin"
+    },
+    {
+      "line": 178,
+      "path": "topics.md",
+      "target": "#kubernetes"
+    },
+    {
+      "line": 179,
+      "path": "topics.md",
+      "target": "#language"
+    },
+    {
+      "line": 180,
+      "path": "topics.md",
+      "target": "#laravel"
+    },
+    {
+      "line": 181,
+      "path": "topics.md",
+      "target": "#latex"
+    },
+    {
+      "line": 182,
+      "path": "topics.md",
+      "target": "#learning"
+    },
+    {
+      "line": 183,
+      "path": "topics.md",
+      "target": "#library"
+    },
+    {
+      "line": 184,
+      "path": "topics.md",
+      "target": "#linux"
+    },
+    {
+      "line": 185,
+      "path": "topics.md",
+      "target": "#llm"
+    },
+    {
+      "line": 186,
+      "path": "topics.md",
+      "target": "#localization"
+    },
+    {
+      "line": 187,
+      "path": "topics.md",
+      "target": "#low-code"
+    },
+    {
+      "line": 188,
+      "path": "topics.md",
+      "target": "#lua"
+    },
+    {
+      "line": 189,
+      "path": "topics.md",
+      "target": "#mac"
+    },
+    {
+      "line": 190,
+      "path": "topics.md",
+      "target": "#machine-learning"
+    },
+    {
+      "line": 191,
+      "path": "topics.md",
+      "target": "#machine-learning-projects"
+    },
+    {
+      "line": 192,
+      "path": "topics.md",
+      "target": "#macos"
+    },
+    {
+      "line": 193,
+      "path": "topics.md",
+      "target": "#malware"
+    },
+    {
+      "line": 194,
+      "path": "topics.md",
+      "target": "#markdown"
+    },
+    {
+      "line": 195,
+      "path": "topics.md",
+      "target": "#material-design"
+    },
+    {
+      "line": 196,
+      "path": "topics.md",
+      "target": "#maven"
+    },
+    {
+      "line": 197,
+      "path": "topics.md",
+      "target": "#mcp"
+    },
+    {
+      "line": 198,
+      "path": "topics.md",
+      "target": "#mcp-server"
+    },
+    {
+      "line": 199,
+      "path": "topics.md",
+      "target": "#microservices"
+    },
+    {
+      "line": 200,
+      "path": "topics.md",
+      "target": "#microsoft"
+    },
+    {
+      "line": 201,
+      "path": "topics.md",
+      "target": "#minecraft"
+    },
+    {
+      "line": 202,
+      "path": "topics.md",
+      "target": "#mobile"
+    },
+    {
+      "line": 203,
+      "path": "topics.md",
+      "target": "#mongodb"
+    },
+    {
+      "line": 204,
+      "path": "topics.md",
+      "target": "#monitoring"
+    },
+    {
+      "line": 205,
+      "path": "topics.md",
+      "target": "#music"
+    },
+    {
+      "line": 206,
+      "path": "topics.md",
+      "target": "#mysql"
+    },
+    {
+      "line": 207,
+      "path": "topics.md",
+      "target": "#natural-language-processing"
+    },
+    {
+      "line": 208,
+      "path": "topics.md",
+      "target": "#neovim"
+    },
+    {
+      "line": 209,
+      "path": "topics.md",
+      "target": "#nestjs"
+    },
+    {
+      "line": 210,
+      "path": "topics.md",
+      "target": "#neural-network"
+    },
+    {
+      "line": 211,
+      "path": "topics.md",
+      "target": "#nextjs"
+    },
+    {
+      "line": 212,
+      "path": "topics.md",
+      "target": "#nim"
+    },
+    {
+      "line": 213,
+      "path": "topics.md",
+      "target": "#nlp"
+    },
+    {
+      "line": 214,
+      "path": "topics.md",
+      "target": "#no-code"
+    },
+    {
+      "line": 215,
+      "path": "topics.md",
+      "target": "#node"
+    },
+    {
+      "line": 216,
+      "path": "topics.md",
+      "target": "#nodejs"
+    },
+    {
+      "line": 217,
+      "path": "topics.md",
+      "target": "#nosql"
+    },
+    {
+      "line": 218,
+      "path": "topics.md",
+      "target": "#npm"
+    },
+    {
+      "line": 219,
+      "path": "topics.md",
+      "target": "#numpy"
+    },
+    {
+      "line": 220,
+      "path": "topics.md",
+      "target": "#objective-c"
+    },
+    {
+      "line": 221,
+      "path": "topics.md",
+      "target": "#obsidian"
+    },
+    {
+      "line": 222,
+      "path": "topics.md",
+      "target": "#obsidian-md"
+    },
+    {
+      "line": 223,
+      "path": "topics.md",
+      "target": "#obsidian-plugin"
+    },
+    {
+      "line": 224,
+      "path": "topics.md",
+      "target": "#open-data"
+    },
+    {
+      "line": 225,
+      "path": "topics.md",
+      "target": "#open-source"
+    },
+    {
+      "line": 226,
+      "path": "topics.md",
+      "target": "#openai"
+    },
+    {
+      "line": 227,
+      "path": "topics.md",
+      "target": "#opencv"
+    },
+    {
+      "line": 228,
+      "path": "topics.md",
+      "target": "#opengl"
+    },
+    {
+      "line": 229,
+      "path": "topics.md",
+      "target": "#operating-system"
+    },
+    {
+      "line": 230,
+      "path": "topics.md",
+      "target": "#osint"
+    },
+    {
+      "line": 231,
+      "path": "topics.md",
+      "target": "#osint-tools"
+    },
+    {
+      "line": 232,
+      "path": "topics.md",
+      "target": "#others"
+    },
+    {
+      "line": 233,
+      "path": "topics.md",
+      "target": "#p2p"
+    },
+    {
+      "line": 234,
+      "path": "topics.md",
+      "target": "#package-manager"
+    },
+    {
+      "line": 235,
+      "path": "topics.md",
+      "target": "#parsing"
+    },
+    {
+      "line": 236,
+      "path": "topics.md",
+      "target": "#penetration-testing"
+    },
+    {
+      "line": 237,
+      "path": "topics.md",
+      "target": "#pentesting"
+    },
+    {
+      "line": 238,
+      "path": "topics.md",
+      "target": "#perl"
+    },
+    {
+      "line": 239,
+      "path": "topics.md",
+      "target": "#phishing"
+    },
+    {
+      "line": 240,
+      "path": "topics.md",
+      "target": "#php"
+    },
+    {
+      "line": 241,
+      "path": "topics.md",
+      "target": "#physics"
+    },
+    {
+      "line": 242,
+      "path": "topics.md",
+      "target": "#pixel-art"
+    },
+    {
+      "line": 243,
+      "path": "topics.md",
+      "target": "#portfolio"
+    },
+    {
+      "line": 244,
+      "path": "topics.md",
+      "target": "#portfolio-website"
+    },
+    {
+      "line": 245,
+      "path": "topics.md",
+      "target": "#postgresql"
+    },
+    {
+      "line": 246,
+      "path": "topics.md",
+      "target": "#powershell"
+    },
+    {
+      "line": 247,
+      "path": "topics.md",
+      "target": "#privacy"
+    },
+    {
+      "line": 248,
+      "path": "topics.md",
+      "target": "#productivity"
+    },
+    {
+      "line": 249,
+      "path": "topics.md",
+      "target": "#programming"
+    },
+    {
+      "line": 250,
+      "path": "topics.md",
+      "target": "#programming-language"
+    },
+    {
+      "line": 251,
+      "path": "topics.md",
+      "target": "#project-management"
+    },
+    {
+      "line": 252,
+      "path": "topics.md",
+      "target": "#prompt-engineering"
+    },
+    {
+      "line": 253,
+      "path": "topics.md",
+      "target": "#pwa"
+    },
+    {
+      "line": 254,
+      "path": "topics.md",
+      "target": "#python"
+    },
+    {
+      "line": 255,
+      "path": "topics.md",
+      "target": "#python3"
+    },
+    {
+      "line": 256,
+      "path": "topics.md",
+      "target": "#pytorch"
+    },
+    {
+      "line": 257,
+      "path": "topics.md",
+      "target": "#qt"
+    },
+    {
+      "line": 258,
+      "path": "topics.md",
+      "target": "#quantitative-finance"
+    },
+    {
+      "line": 259,
+      "path": "topics.md",
+      "target": "#r"
+    },
+    {
+      "line": 260,
+      "path": "topics.md",
+      "target": "#rag"
+    },
+    {
+      "line": 261,
+      "path": "topics.md",
+      "target": "#rails"
+    },
+    {
+      "line": 262,
+      "path": "topics.md",
+      "target": "#raspberry-pi"
+    },
+    {
+      "line": 263,
+      "path": "topics.md",
+      "target": "#react"
+    },
+    {
+      "line": 264,
+      "path": "topics.md",
+      "target": "#react-native"
+    },
+    {
+      "line": 265,
+      "path": "topics.md",
+      "target": "#reactjs"
+    },
+    {
+      "line": 266,
+      "path": "topics.md",
+      "target": "#redteam"
+    },
+    {
+      "line": 267,
+      "path": "topics.md",
+      "target": "#redux"
+    },
+    {
+      "line": 268,
+      "path": "topics.md",
+      "target": "#reinforcement-learning"
+    },
+    {
+      "line": 269,
+      "path": "topics.md",
+      "target": "#rest-api"
+    },
+    {
+      "line": 270,
+      "path": "topics.md",
+      "target": "#reverse-engineering"
+    },
+    {
+      "line": 271,
+      "path": "topics.md",
+      "target": "#robotics"
+    },
+    {
+      "line": 272,
+      "path": "topics.md",
+      "target": "#ruby"
+    },
+    {
+      "line": 273,
+      "path": "topics.md",
+      "target": "#rust"
+    },
+    {
+      "line": 274,
+      "path": "topics.md",
+      "target": "#sass"
+    },
+    {
+      "line": 275,
+      "path": "topics.md",
+      "target": "#scala"
+    },
+    {
+      "line": 276,
+      "path": "topics.md",
+      "target": "#scikit-learn"
+    },
+    {
+      "line": 277,
+      "path": "topics.md",
+      "target": "#security"
+    },
+    {
+      "line": 278,
+      "path": "topics.md",
+      "target": "#security-tools"
+    },
+    {
+      "line": 279,
+      "path": "topics.md",
+      "target": "#self-hosted"
+    },
+    {
+      "line": 280,
+      "path": "topics.md",
+      "target": "#server"
+    },
+    {
+      "line": 281,
+      "path": "topics.md",
+      "target": "#serverless"
+    },
+    {
+      "line": 282,
+      "path": "topics.md",
+      "target": "#shell"
+    },
+    {
+      "line": 283,
+      "path": "topics.md",
+      "target": "#sketch"
+    },
+    {
+      "line": 284,
+      "path": "topics.md",
+      "target": "#skills"
+    },
+    {
+      "line": 285,
+      "path": "topics.md",
+      "target": "#software"
+    },
+    {
+      "line": 286,
+      "path": "topics.md",
+      "target": "#solidity"
+    },
+    {
+      "line": 287,
+      "path": "topics.md",
+      "target": "#spring"
+    },
+    {
+      "line": 288,
+      "path": "topics.md",
+      "target": "#spring-boot"
+    },
+    {
+      "line": 289,
+      "path": "topics.md",
+      "target": "#sql"
+    },
+    {
+      "line": 290,
+      "path": "topics.md",
+      "target": "#sql-server"
+    },
+    {
+      "line": 291,
+      "path": "topics.md",
+      "target": "#sqlite"
+    },
+    {
+      "line": 292,
+      "path": "topics.md",
+      "target": "#stable-diffusion"
+    },
+    {
+      "line": 293,
+      "path": "topics.md",
+      "target": "#static-site-generator"
+    },
+    {
+      "line": 294,
+      "path": "topics.md",
+      "target": "#statistics"
+    },
+    {
+      "line": 295,
+      "path": "topics.md",
+      "target": "#storybook"
+    },
+    {
+      "line": 296,
+      "path": "topics.md",
+      "target": "#support"
+    },
+    {
+      "line": 297,
+      "path": "topics.md",
+      "target": "#svelte"
+    },
+    {
+      "line": 298,
+      "path": "topics.md",
+      "target": "#swift"
+    },
+    {
+      "line": 299,
+      "path": "topics.md",
+      "target": "#swiftui"
+    },
+    {
+      "line": 300,
+      "path": "topics.md",
+      "target": "#symfony"
+    },
+    {
+      "line": 301,
+      "path": "topics.md",
+      "target": "#tailwind"
+    },
+    {
+      "line": 302,
+      "path": "topics.md",
+      "target": "#tailwindcss"
+    },
+    {
+      "line": 303,
+      "path": "topics.md",
+      "target": "#telegram"
+    },
+    {
+      "line": 304,
+      "path": "topics.md",
+      "target": "#telegram-bot"
+    },
+    {
+      "line": 305,
+      "path": "topics.md",
+      "target": "#tensorflow"
+    },
+    {
+      "line": 306,
+      "path": "topics.md",
+      "target": "#terminal"
+    },
+    {
+      "line": 307,
+      "path": "topics.md",
+      "target": "#termux"
+    },
+    {
+      "line": 308,
+      "path": "topics.md",
+      "target": "#termux-hacking"
+    },
+    {
+      "line": 309,
+      "path": "topics.md",
+      "target": "#termux-tool"
+    },
+    {
+      "line": 310,
+      "path": "topics.md",
+      "target": "#terraform"
+    },
+    {
+      "line": 311,
+      "path": "topics.md",
+      "target": "#testing"
+    },
+    {
+      "line": 312,
+      "path": "topics.md",
+      "target": "#text-to-speech"
+    },
+    {
+      "line": 313,
+      "path": "topics.md",
+      "target": "#trading"
+    },
+    {
+      "line": 314,
+      "path": "topics.md",
+      "target": "#tui"
+    },
+    {
+      "line": 315,
+      "path": "topics.md",
+      "target": "#twitter"
+    },
+    {
+      "line": 316,
+      "path": "topics.md",
+      "target": "#typescript"
+    },
+    {
+      "line": 317,
+      "path": "topics.md",
+      "target": "#ubuntu"
+    },
+    {
+      "line": 318,
+      "path": "topics.md",
+      "target": "#ui"
+    },
+    {
+      "line": 319,
+      "path": "topics.md",
+      "target": "#ui-design"
+    },
+    {
+      "line": 320,
+      "path": "topics.md",
+      "target": "#unity"
+    },
+    {
+      "line": 321,
+      "path": "topics.md",
+      "target": "#unreal-engine"
+    },
+    {
+      "line": 322,
+      "path": "topics.md",
+      "target": "#vagrant"
+    },
+    {
+      "line": 323,
+      "path": "topics.md",
+      "target": "#verilog"
+    },
+    {
+      "line": 324,
+      "path": "topics.md",
+      "target": "#video"
+    },
+    {
+      "line": 325,
+      "path": "topics.md",
+      "target": "#vim"
+    },
+    {
+      "line": 326,
+      "path": "topics.md",
+      "target": "#virtual-reality"
+    },
+    {
+      "line": 327,
+      "path": "topics.md",
+      "target": "#visual-basic"
+    },
+    {
+      "line": 328,
+      "path": "topics.md",
+      "target": "#visual-studio-code"
+    },
+    {
+      "line": 329,
+      "path": "topics.md",
+      "target": "#visualization"
+    },
+    {
+      "line": 330,
+      "path": "topics.md",
+      "target": "#vpn"
+    },
+    {
+      "line": 331,
+      "path": "topics.md",
+      "target": "#vscode"
+    },
+    {
+      "line": 332,
+      "path": "topics.md",
+      "target": "#vue"
+    },
+    {
+      "line": 333,
+      "path": "topics.md",
+      "target": "#vuejs"
+    },
+    {
+      "line": 334,
+      "path": "topics.md",
+      "target": "#wagtail"
+    },
+    {
+      "line": 335,
+      "path": "topics.md",
+      "target": "#web"
+    },
+    {
+      "line": 336,
+      "path": "topics.md",
+      "target": "#web-development"
+    },
+    {
+      "line": 337,
+      "path": "topics.md",
+      "target": "#web3"
+    },
+    {
+      "line": 338,
+      "path": "topics.md",
+      "target": "#webapp"
+    },
+    {
+      "line": 339,
+      "path": "topics.md",
+      "target": "#webpack"
+    },
+    {
+      "line": 340,
+      "path": "topics.md",
+      "target": "#website"
+    },
+    {
+      "line": 341,
+      "path": "topics.md",
+      "target": "#whatsapp"
+    },
+    {
+      "line": 342,
+      "path": "topics.md",
+      "target": "#windows"
+    },
+    {
+      "line": 343,
+      "path": "topics.md",
+      "target": "#windows-11"
+    },
+    {
+      "line": 344,
+      "path": "topics.md",
+      "target": "#wordpress"
+    },
+    {
+      "line": 345,
+      "path": "topics.md",
+      "target": "#workflow"
+    },
+    {
+      "line": 346,
+      "path": "topics.md",
+      "target": "#xamarin"
+    },
+    {
+      "line": 347,
+      "path": "topics.md",
+      "target": "#xcode"
+    },
+    {
+      "line": 348,
+      "path": "topics.md",
+      "target": "#xml"
+    },
+    {
+      "line": 349,
+      "path": "topics.md",
+      "target": "#youtube"
+    },
+    {
+      "line": 350,
+      "path": "topics.md",
+      "target": "#zig"
+    },
+    {
+      "line": 351,
+      "path": "topics.md",
+      "target": "#zsh"
+    }
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "line": 2,
+      "path": "README.md",
+      "text": "Awesome Stars [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)"
+    },
+    {
+      "level": 2,
+      "line": 6,
+      "path": "README.md",
+      "text": "Contents"
+    },
+    {
+      "level": 2,
+      "line": 102,
+      "path": "README.md",
+      "text": "Assembly"
+    },
+    {
+      "level": 2,
+      "line": 113,
+      "path": "README.md",
+      "text": "Astro"
+    },
+    {
+      "level": 2,
+      "line": 121,
+      "path": "README.md",
+      "text": "AutoHotkey"
+    },
+    {
+      "level": 2,
+      "line": 125,
+      "path": "README.md",
+      "text": "Batchfile"
+    },
+    {
+      "level": 2,
+      "line": 129,
+      "path": "README.md",
+      "text": "BitBake"
+    },
+    {
+      "level": 2,
+      "line": 133,
+      "path": "README.md",
+      "text": "BlitzBasic"
+    },
+    {
+      "level": 2,
+      "line": 137,
+      "path": "README.md",
+      "text": "C"
+    },
+    {
+      "level": 2,
+      "line": 347,
+      "path": "README.md",
+      "text": "C# #"
+    },
+    {
+      "level": 2,
+      "line": 438,
+      "path": "README.md",
+      "text": "C++"
+    },
+    {
+      "level": 2,
+      "line": 611,
+      "path": "README.md",
+      "text": "CMake"
+    },
+    {
+      "level": 2,
+      "line": 616,
+      "path": "README.md",
+      "text": "COBOL"
+    },
+    {
+      "level": 2,
+      "line": 620,
+      "path": "README.md",
+      "text": "CSS"
+    },
+    {
+      "level": 2,
+      "line": 644,
+      "path": "README.md",
+      "text": "Clojure"
+    },
+    {
+      "level": 2,
+      "line": 648,
+      "path": "README.md",
+      "text": "CodeQL"
+    },
+    {
+      "level": 2,
+      "line": 653,
+      "path": "README.md",
+      "text": "Common Lisp"
+    },
+    {
+      "level": 2,
+      "line": 657,
+      "path": "README.md",
+      "text": "Crystal"
+    },
+    {
+      "level": 2,
+      "line": 663,
+      "path": "README.md",
+      "text": "D"
+    },
+    {
+      "level": 2,
+      "line": 667,
+      "path": "README.md",
+      "text": "Dart"
+    },
+    {
+      "level": 2,
+      "line": 678,
+      "path": "README.md",
+      "text": "Dockerfile"
+    },
+    {
+      "level": 2,
+      "line": 690,
+      "path": "README.md",
+      "text": "Elixir"
+    },
+    {
+      "level": 2,
+      "line": 698,
+      "path": "README.md",
+      "text": "Emacs Lisp"
+    },
+    {
+      "level": 2,
+      "line": 704,
+      "path": "README.md",
+      "text": "F# #"
+    },
+    {
+      "level": 2,
+      "line": 708,
+      "path": "README.md",
+      "text": "Fluent"
+    },
+    {
+      "level": 2,
+      "line": 712,
+      "path": "README.md",
+      "text": "G-code"
+    },
+    {
+      "level": 2,
+      "line": 716,
+      "path": "README.md",
+      "text": "GDScript"
+    },
+    {
+      "level": 2,
+      "line": 720,
+      "path": "README.md",
+      "text": "Go"
+    },
+    {
+      "level": 2,
+      "line": 980,
+      "path": "README.md",
+      "text": "Groovy"
+    },
+    {
+      "level": 2,
+      "line": 984,
+      "path": "README.md",
+      "text": "HCL"
+    },
+    {
+      "level": 2,
+      "line": 988,
+      "path": "README.md",
+      "text": "HTML"
+    },
+    {
+      "level": 2,
+      "line": 1084,
+      "path": "README.md",
+      "text": "Hack"
+    },
+    {
+      "level": 2,
+      "line": 1088,
+      "path": "README.md",
+      "text": "Haskell"
+    },
+    {
+      "level": 2,
+      "line": 1096,
+      "path": "README.md",
+      "text": "IDL"
+    },
+    {
+      "level": 2,
+      "line": 1100,
+      "path": "README.md",
+      "text": "ImHex Pattern Language"
+    },
+    {
+      "level": 2,
+      "line": 1104,
+      "path": "README.md",
+      "text": "Java"
+    },
+    {
+      "level": 2,
+      "line": 1217,
+      "path": "README.md",
+      "text": "JavaScript"
+    },
+    {
+      "level": 2,
+      "line": 1477,
+      "path": "README.md",
+      "text": "Jinja"
+    },
+    {
+      "level": 2,
+      "line": 1481,
+      "path": "README.md",
+      "text": "Julia"
+    },
+    {
+      "level": 2,
+      "line": 1485,
+      "path": "README.md",
+      "text": "Jupyter Notebook"
+    },
+    {
+      "level": 2,
+      "line": 1540,
+      "path": "README.md",
+      "text": "Just"
+    },
+    {
+      "level": 2,
+      "line": 1544,
+      "path": "README.md",
+      "text": "Kaitai Struct"
+    },
+    {
+      "level": 2,
+      "line": 1548,
+      "path": "README.md",
+      "text": "Kotlin"
+    },
+    {
+      "level": 2,
+      "line": 1559,
+      "path": "README.md",
+      "text": "Lean"
+    },
+    {
+      "level": 2,
+      "line": 1563,
+      "path": "README.md",
+      "text": "Less"
+    },
+    {
+      "level": 2,
+      "line": 1567,
+      "path": "README.md",
+      "text": "LilyPond"
+    },
+    {
+      "level": 2,
+      "line": 1572,
+      "path": "README.md",
+      "text": "Lua"
+    },
+    {
+      "level": 2,
+      "line": 1601,
+      "path": "README.md",
+      "text": "MDX"
+    },
+    {
+      "level": 2,
+      "line": 1610,
+      "path": "README.md",
+      "text": "Makefile"
+    },
+    {
+      "level": 2,
+      "line": 1619,
+      "path": "README.md",
+      "text": "Markdown"
+    },
+    {
+      "level": 2,
+      "line": 1625,
+      "path": "README.md",
+      "text": "Meson"
+    },
+    {
+      "level": 2,
+      "line": 1629,
+      "path": "README.md",
+      "text": "Mojo"
+    },
+    {
+      "level": 2,
+      "line": 1633,
+      "path": "README.md",
+      "text": "Nim"
+    },
+    {
+      "level": 2,
+      "line": 1649,
+      "path": "README.md",
+      "text": "Nix"
+    },
+    {
+      "level": 2,
+      "line": 1654,
+      "path": "README.md",
+      "text": "Nunjucks"
+    },
+    {
+      "level": 2,
+      "line": 1658,
+      "path": "README.md",
+      "text": "OCaml"
+    },
+    {
+      "level": 2,
+      "line": 1663,
+      "path": "README.md",
+      "text": "Objective-C"
+    },
+    {
+      "level": 2,
+      "line": 1684,
+      "path": "README.md",
+      "text": "Objective-C++"
+    },
+    {
+      "level": 2,
+      "line": 1688,
+      "path": "README.md",
+      "text": "Odin"
+    },
+    {
+      "level": 2,
+      "line": 1694,
+      "path": "README.md",
+      "text": "Others"
+    },
+    {
+      "level": 2,
+      "line": 2085,
+      "path": "README.md",
+      "text": "PHP"
+    },
+    {
+      "level": 2,
+      "line": 2122,
+      "path": "README.md",
+      "text": "Pascal"
+    },
+    {
+      "level": 2,
+      "line": 2126,
+      "path": "README.md",
+      "text": "Perl"
+    },
+    {
+      "level": 2,
+      "line": 2135,
+      "path": "README.md",
+      "text": "PowerShell"
+    },
+    {
+      "level": 2,
+      "line": 2169,
+      "path": "README.md",
+      "text": "Processing"
+    },
+    {
+      "level": 2,
+      "line": 2173,
+      "path": "README.md",
+      "text": "Prolog"
+    },
+    {
+      "level": 2,
+      "line": 2177,
+      "path": "README.md",
+      "text": "PureScript"
+    },
+    {
+      "level": 2,
+      "line": 2181,
+      "path": "README.md",
+      "text": "Python"
+    },
+    {
+      "level": 2,
+      "line": 3283,
+      "path": "README.md",
+      "text": "QML"
+    },
+    {
+      "level": 2,
+      "line": 3288,
+      "path": "README.md",
+      "text": "R"
+    },
+    {
+      "level": 2,
+      "line": 3296,
+      "path": "README.md",
+      "text": "REXX"
+    },
+    {
+      "level": 2,
+      "line": 3300,
+      "path": "README.md",
+      "text": "Rich Text Format"
+    },
+    {
+      "level": 2,
+      "line": 3305,
+      "path": "README.md",
+      "text": "Ruby"
+    },
+    {
+      "level": 2,
+      "line": 3348,
+      "path": "README.md",
+      "text": "Rust"
+    },
+    {
+      "level": 2,
+      "line": 3538,
+      "path": "README.md",
+      "text": "SCSS"
+    },
+    {
+      "level": 2,
+      "line": 3547,
+      "path": "README.md",
+      "text": "Sass"
+    },
+    {
+      "level": 2,
+      "line": 3551,
+      "path": "README.md",
+      "text": "Scala"
+    },
+    {
+      "level": 2,
+      "line": 3558,
+      "path": "README.md",
+      "text": "Scheme"
+    },
+    {
+      "level": 2,
+      "line": 3562,
+      "path": "README.md",
+      "text": "Shell"
+    },
+    {
+      "level": 2,
+      "line": 3672,
+      "path": "README.md",
+      "text": "Solidity"
+    },
+    {
+      "level": 2,
+      "line": 3676,
+      "path": "README.md",
+      "text": "Squirrel"
+    },
+    {
+      "level": 2,
+      "line": 3680,
+      "path": "README.md",
+      "text": "Standard ML"
+    },
+    {
+      "level": 2,
+      "line": 3684,
+      "path": "README.md",
+      "text": "Svelte"
+    },
+    {
+      "level": 2,
+      "line": 3689,
+      "path": "README.md",
+      "text": "Swift"
+    },
+    {
+      "level": 2,
+      "line": 3747,
+      "path": "README.md",
+      "text": "TeX"
+    },
+    {
+      "level": 2,
+      "line": 3751,
+      "path": "README.md",
+      "text": "TypeScript"
+    },
+    {
+      "level": 2,
+      "line": 4097,
+      "path": "README.md",
+      "text": "VBScript"
+    },
+    {
+      "level": 2,
+      "line": 4101,
+      "path": "README.md",
+      "text": "Verilog"
+    },
+    {
+      "level": 2,
+      "line": 4107,
+      "path": "README.md",
+      "text": "Vim Script"
+    },
+    {
+      "level": 2,
+      "line": 4114,
+      "path": "README.md",
+      "text": "Visual Basic"
+    },
+    {
+      "level": 2,
+      "line": 4118,
+      "path": "README.md",
+      "text": "Visual Basic .NET"
+    },
+    {
+      "level": 2,
+      "line": 4122,
+      "path": "README.md",
+      "text": "Vue"
+    },
+    {
+      "level": 2,
+      "line": 4139,
+      "path": "README.md",
+      "text": "XSLT"
+    },
+    {
+      "level": 2,
+      "line": 4146,
+      "path": "README.md",
+      "text": "YARA"
+    },
+    {
+      "level": 2,
+      "line": 4153,
+      "path": "README.md",
+      "text": "Zig"
+    },
+    {
+      "level": 2,
+      "line": 4163,
+      "path": "README.md",
+      "text": "License"
+    },
+    {
+      "level": 1,
+      "line": 1,
+      "path": "REPO_CATEGORIES.md",
+      "text": "Repository Categories"
+    },
+    {
+      "level": 1,
+      "line": 2,
+      "path": "topics.md",
+      "text": "Awesome Stars [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)"
+    },
+    {
+      "level": 2,
+      "line": 6,
+      "path": "topics.md",
+      "text": "Contents"
+    },
+    {
+      "level": 2,
+      "line": 353,
+      "path": "topics.md",
+      "text": "3d"
+    },
+    {
+      "level": 2,
+      "line": 361,
+      "path": "topics.md",
+      "text": "agent"
+    },
+    {
+      "level": 2,
+      "line": 413,
+      "path": "topics.md",
+      "text": "agent-skills"
+    },
+    {
+      "level": 2,
+      "line": 435,
+      "path": "topics.md",
+      "text": "agentic-ai"
+    },
+    {
+      "level": 2,
+      "line": 467,
+      "path": "topics.md",
+      "text": "agents"
+    },
+    {
+      "level": 2,
+      "line": 530,
+      "path": "topics.md",
+      "text": "ai"
+    },
+    {
+      "level": 2,
+      "line": 745,
+      "path": "topics.md",
+      "text": "ai-agent"
+    },
+    {
+      "level": 2,
+      "line": 765,
+      "path": "topics.md",
+      "text": "ai-agents"
+    },
+    {
+      "level": 2,
+      "line": 838,
+      "path": "topics.md",
+      "text": "algorithm"
+    },
+    {
+      "level": 2,
+      "line": 845,
+      "path": "topics.md",
+      "text": "algorithms"
+    },
+    {
+      "level": 2,
+      "line": 852,
+      "path": "topics.md",
+      "text": "analytics"
+    },
+    {
+      "level": 2,
+      "line": 869,
+      "path": "topics.md",
+      "text": "android"
+    },
+    {
+      "level": 2,
+      "line": 931,
+      "path": "topics.md",
+      "text": "android-app"
+    },
+    {
+      "level": 2,
+      "line": 935,
+      "path": "topics.md",
+      "text": "angular"
+    },
+    {
+      "level": 2,
+      "line": 945,
+      "path": "topics.md",
+      "text": "animation"
+    },
+    {
+      "level": 2,
+      "line": 951,
+      "path": "topics.md",
+      "text": "ansible"
+    },
+    {
+      "level": 2,
+      "line": 958,
+      "path": "topics.md",
+      "text": "api"
+    },
+    {
+      "level": 2,
+      "line": 1005,
+      "path": "topics.md",
+      "text": "arduino"
+    },
+    {
+      "level": 2,
+      "line": 1023,
+      "path": "topics.md",
+      "text": "artificial-intelligence"
+    },
+    {
+      "level": 2,
+      "line": 1074,
+      "path": "topics.md",
+      "text": "atom"
+    },
+    {
+      "level": 2,
+      "line": 1079,
+      "path": "topics.md",
+      "text": "automation"
+    },
+    {
+      "level": 2,
+      "line": 1138,
+      "path": "topics.md",
+      "text": "awesome"
+    },
+    {
+      "level": 2,
+      "line": 1299,
+      "path": "topics.md",
+      "text": "awesome-list"
+    },
+    {
+      "level": 2,
+      "line": 1455,
+      "path": "topics.md",
+      "text": "aws"
+    },
+    {
+      "level": 2,
+      "line": 1482,
+      "path": "topics.md",
+      "text": "azure"
+    },
+    {
+      "level": 2,
+      "line": 1496,
+      "path": "topics.md",
+      "text": "babel"
+    },
+    {
+      "level": 2,
+      "line": 1503,
+      "path": "topics.md",
+      "text": "backend"
+    },
+    {
+      "level": 2,
+      "line": 1516,
+      "path": "topics.md",
+      "text": "bash"
+    },
+    {
+      "level": 2,
+      "line": 1548,
+      "path": "topics.md",
+      "text": "beginner-project"
+    },
+    {
+      "level": 2,
+      "line": 1552,
+      "path": "topics.md",
+      "text": "bioinformatics"
+    },
+    {
+      "level": 2,
+      "line": 1562,
+      "path": "topics.md",
+      "text": "bitcoin"
+    },
+    {
+      "level": 2,
+      "line": 1569,
+      "path": "topics.md",
+      "text": "blockchain"
+    },
+    {
+      "level": 2,
+      "line": 1578,
+      "path": "topics.md",
+      "text": "bootstrap"
+    },
+    {
+      "level": 2,
+      "line": 1582,
+      "path": "topics.md",
+      "text": "bot"
+    },
+    {
+      "level": 2,
+      "line": 1590,
+      "path": "topics.md",
+      "text": "bugbounty"
+    },
+    {
+      "level": 2,
+      "line": 1641,
+      "path": "topics.md",
+      "text": "c"
+    },
+    {
+      "level": 2,
+      "line": 1675,
+      "path": "topics.md",
+      "text": "c-plus-plus"
+    },
+    {
+      "level": 2,
+      "line": 1699,
+      "path": "topics.md",
+      "text": "c-sharp"
+    },
+    {
+      "level": 2,
+      "line": 1704,
+      "path": "topics.md",
+      "text": "chatbot"
+    },
+    {
+      "level": 2,
+      "line": 1723,
+      "path": "topics.md",
+      "text": "chatgpt"
+    },
+    {
+      "level": 2,
+      "line": 1789,
+      "path": "topics.md",
+      "text": "chatgpt-api"
+    },
+    {
+      "level": 2,
+      "line": 1796,
+      "path": "topics.md",
+      "text": "chrome"
+    },
+    {
+      "level": 2,
+      "line": 1815,
+      "path": "topics.md",
+      "text": "chrome-extension"
+    },
+    {
+      "level": 2,
+      "line": 1835,
+      "path": "topics.md",
+      "text": "claude"
+    },
+    {
+      "level": 2,
+      "line": 1893,
+      "path": "topics.md",
+      "text": "claude-code"
+    },
+    {
+      "level": 2,
+      "line": 1942,
+      "path": "topics.md",
+      "text": "claude-skills"
+    },
+    {
+      "level": 2,
+      "line": 1956,
+      "path": "topics.md",
+      "text": "cli"
+    },
+    {
+      "level": 2,
+      "line": 2069,
+      "path": "topics.md",
+      "text": "clojure"
+    },
+    {
+      "level": 2,
+      "line": 2074,
+      "path": "topics.md",
+      "text": "cloud"
+    },
+    {
+      "level": 2,
+      "line": 2098,
+      "path": "topics.md",
+      "text": "cms"
+    },
+    {
+      "level": 2,
+      "line": 2108,
+      "path": "topics.md",
+      "text": "code"
+    },
+    {
+      "level": 2,
+      "line": 2117,
+      "path": "topics.md",
+      "text": "code-quality"
+    },
+    {
+      "level": 2,
+      "line": 2124,
+      "path": "topics.md",
+      "text": "code-review"
+    },
+    {
+      "level": 2,
+      "line": 2128,
+      "path": "topics.md",
+      "text": "coding"
+    },
+    {
+      "level": 2,
+      "line": 2134,
+      "path": "topics.md",
+      "text": "command-line"
+    },
+    {
+      "level": 2,
+      "line": 2172,
+      "path": "topics.md",
+      "text": "compiler"
+    },
+    {
+      "level": 2,
+      "line": 2189,
+      "path": "topics.md",
+      "text": "computer-science"
+    },
+    {
+      "level": 2,
+      "line": 2200,
+      "path": "topics.md",
+      "text": "computer-vision"
+    },
+    {
+      "level": 2,
+      "line": 2215,
+      "path": "topics.md",
+      "text": "continuous-integration"
+    },
+    {
+      "level": 2,
+      "line": 2221,
+      "path": "topics.md",
+      "text": "covid-19"
+    },
+    {
+      "level": 2,
+      "line": 2225,
+      "path": "topics.md",
+      "text": "cpp"
+    },
+    {
+      "level": 2,
+      "line": 2255,
+      "path": "topics.md",
+      "text": "crawler"
+    },
+    {
+      "level": 2,
+      "line": 2281,
+      "path": "topics.md",
+      "text": "cryptocurrency"
+    },
+    {
+      "level": 2,
+      "line": 2285,
+      "path": "topics.md",
+      "text": "cryptography"
+    },
+    {
+      "level": 2,
+      "line": 2293,
+      "path": "topics.md",
+      "text": "crystal"
+    },
+    {
+      "level": 2,
+      "line": 2299,
+      "path": "topics.md",
+      "text": "csharp"
+    },
+    {
+      "level": 2,
+      "line": 2320,
+      "path": "topics.md",
+      "text": "css"
+    },
+    {
+      "level": 2,
+      "line": 2342,
+      "path": "topics.md",
+      "text": "cybersecurity"
+    },
+    {
+      "level": 2,
+      "line": 2414,
+      "path": "topics.md",
+      "text": "dart"
+    },
+    {
+      "level": 2,
+      "line": 2419,
+      "path": "topics.md",
+      "text": "data"
+    },
+    {
+      "level": 2,
+      "line": 2437,
+      "path": "topics.md",
+      "text": "data-analysis"
+    },
+    {
+      "level": 2,
+      "line": 2450,
+      "path": "topics.md",
+      "text": "data-engineering"
+    },
+    {
+      "level": 2,
+      "line": 2459,
+      "path": "topics.md",
+      "text": "data-science"
+    },
+    {
+      "level": 2,
+      "line": 2486,
+      "path": "topics.md",
+      "text": "data-structures"
+    },
+    {
+      "level": 2,
+      "line": 2491,
+      "path": "topics.md",
+      "text": "data-visualization"
+    },
+    {
+      "level": 2,
+      "line": 2506,
+      "path": "topics.md",
+      "text": "database"
+    },
+    {
+      "level": 2,
+      "line": 2582,
+      "path": "topics.md",
+      "text": "deep-learning"
+    },
+    {
+      "level": 2,
+      "line": 2628,
+      "path": "topics.md",
+      "text": "deno"
+    },
+    {
+      "level": 2,
+      "line": 2633,
+      "path": "topics.md",
+      "text": "deployment"
+    },
+    {
+      "level": 2,
+      "line": 2643,
+      "path": "topics.md",
+      "text": "design"
+    },
+    {
+      "level": 2,
+      "line": 2652,
+      "path": "topics.md",
+      "text": "developer-tools"
+    },
+    {
+      "level": 2,
+      "line": 2724,
+      "path": "topics.md",
+      "text": "development"
+    },
+    {
+      "level": 2,
+      "line": 2736,
+      "path": "topics.md",
+      "text": "devops"
+    },
+    {
+      "level": 2,
+      "line": 2768,
+      "path": "topics.md",
+      "text": "discord"
+    },
+    {
+      "level": 2,
+      "line": 2781,
+      "path": "topics.md",
+      "text": "distributed-systems"
+    },
+    {
+      "level": 2,
+      "line": 2795,
+      "path": "topics.md",
+      "text": "django"
+    },
+    {
+      "level": 2,
+      "line": 2811,
+      "path": "topics.md",
+      "text": "docker"
+    },
+    {
+      "level": 2,
+      "line": 2875,
+      "path": "topics.md",
+      "text": "documentation"
+    },
+    {
+      "level": 2,
+      "line": 2888,
+      "path": "topics.md",
+      "text": "dotfiles"
+    },
+    {
+      "level": 2,
+      "line": 2897,
+      "path": "topics.md",
+      "text": "dotnet"
+    },
+    {
+      "level": 2,
+      "line": 2912,
+      "path": "topics.md",
+      "text": "downloader"
+    },
+    {
+      "level": 2,
+      "line": 2922,
+      "path": "topics.md",
+      "text": "dsh-plugin"
+    },
+    {
+      "level": 2,
+      "line": 2932,
+      "path": "topics.md",
+      "text": "education"
+    },
+    {
+      "level": 2,
+      "line": 2940,
+      "path": "topics.md",
+      "text": "electron"
+    },
+    {
+      "level": 2,
+      "line": 2975,
+      "path": "topics.md",
+      "text": "elixir"
+    },
+    {
+      "level": 2,
+      "line": 2982,
+      "path": "topics.md",
+      "text": "emacs"
+    },
+    {
+      "level": 2,
+      "line": 2988,
+      "path": "topics.md",
+      "text": "embedded"
+    },
+    {
+      "level": 2,
+      "line": 3001,
+      "path": "topics.md",
+      "text": "emoji"
+    },
+    {
+      "level": 2,
+      "line": 3005,
+      "path": "topics.md",
+      "text": "emulator"
+    },
+    {
+      "level": 2,
+      "line": 3015,
+      "path": "topics.md",
+      "text": "english"
+    },
+    {
+      "level": 2,
+      "line": 3019,
+      "path": "topics.md",
+      "text": "es6"
+    },
+    {
+      "level": 2,
+      "line": 3026,
+      "path": "topics.md",
+      "text": "eslint"
+    },
+    {
+      "level": 2,
+      "line": 3034,
+      "path": "topics.md",
+      "text": "esp32"
+    },
+    {
+      "level": 2,
+      "line": 3057,
+      "path": "topics.md",
+      "text": "ethereum"
+    },
+    {
+      "level": 2,
+      "line": 3066,
+      "path": "topics.md",
+      "text": "express"
+    },
+    {
+      "level": 2,
+      "line": 3071,
+      "path": "topics.md",
+      "text": "facebook"
+    },
+    {
+      "level": 2,
+      "line": 3075,
+      "path": "topics.md",
+      "text": "fastapi"
+    },
+    {
+      "level": 2,
+      "line": 3088,
+      "path": "topics.md",
+      "text": "finance"
+    },
+    {
+      "level": 2,
+      "line": 3093,
+      "path": "topics.md",
+      "text": "firebase"
+    },
+    {
+      "level": 2,
+      "line": 3104,
+      "path": "topics.md",
+      "text": "firefox"
+    },
+    {
+      "level": 2,
+      "line": 3114,
+      "path": "topics.md",
+      "text": "flask"
+    },
+    {
+      "level": 2,
+      "line": 3124,
+      "path": "topics.md",
+      "text": "flipperzero"
+    },
+    {
+      "level": 2,
+      "line": 3144,
+      "path": "topics.md",
+      "text": "flutter"
+    },
+    {
+      "level": 2,
+      "line": 3156,
+      "path": "topics.md",
+      "text": "flutter-apps"
+    },
+    {
+      "level": 2,
+      "line": 3160,
+      "path": "topics.md",
+      "text": "font"
+    },
+    {
+      "level": 2,
+      "line": 3165,
+      "path": "topics.md",
+      "text": "framework"
+    },
+    {
+      "level": 2,
+      "line": 3203,
+      "path": "topics.md",
+      "text": "frontend"
+    },
+    {
+      "level": 2,
+      "line": 3216,
+      "path": "topics.md",
+      "text": "game"
+    },
+    {
+      "level": 2,
+      "line": 3229,
+      "path": "topics.md",
+      "text": "game-development"
+    },
+    {
+      "level": 2,
+      "line": 3237,
+      "path": "topics.md",
+      "text": "game-engine"
+    },
+    {
+      "level": 2,
+      "line": 3245,
+      "path": "topics.md",
+      "text": "gamedev"
+    },
+    {
+      "level": 2,
+      "line": 3253,
+      "path": "topics.md",
+      "text": "gamemaker"
+    },
+    {
+      "level": 2,
+      "line": 3257,
+      "path": "topics.md",
+      "text": "games"
+    },
+    {
+      "level": 2,
+      "line": 3262,
+      "path": "topics.md",
+      "text": "generative-ai"
+    },
+    {
+      "level": 2,
+      "line": 3294,
+      "path": "topics.md",
+      "text": "gis"
+    },
+    {
+      "level": 2,
+      "line": 3299,
+      "path": "topics.md",
+      "text": "git"
+    },
+    {
+      "level": 2,
+      "line": 3317,
+      "path": "topics.md",
+      "text": "github"
+    },
+    {
+      "level": 2,
+      "line": 3338,
+      "path": "topics.md",
+      "text": "github-api"
+    },
+    {
+      "level": 2,
+      "line": 3344,
+      "path": "topics.md",
+      "text": "go"
+    },
+    {
+      "level": 2,
+      "line": 3417,
+      "path": "topics.md",
+      "text": "godot"
+    },
+    {
+      "level": 2,
+      "line": 3423,
+      "path": "topics.md",
+      "text": "golang"
+    },
+    {
+      "level": 2,
+      "line": 3521,
+      "path": "topics.md",
+      "text": "good-first-issue"
+    },
+    {
+      "level": 2,
+      "line": 3529,
+      "path": "topics.md",
+      "text": "google"
+    },
+    {
+      "level": 2,
+      "line": 3548,
+      "path": "topics.md",
+      "text": "google-cloud"
+    },
+    {
+      "level": 2,
+      "line": 3553,
+      "path": "topics.md",
+      "text": "gradle"
+    },
+    {
+      "level": 2,
+      "line": 3558,
+      "path": "topics.md",
+      "text": "graphql"
+    },
+    {
+      "level": 2,
+      "line": 3586,
+      "path": "topics.md",
+      "text": "gui"
+    },
+    {
+      "level": 2,
+      "line": 3611,
+      "path": "topics.md",
+      "text": "hack"
+    },
+    {
+      "level": 2,
+      "line": 3621,
+      "path": "topics.md",
+      "text": "hackathon"
+    },
+    {
+      "level": 2,
+      "line": 3625,
+      "path": "topics.md",
+      "text": "hacking"
+    },
+    {
+      "level": 2,
+      "line": 3705,
+      "path": "topics.md",
+      "text": "hacking-tool"
+    },
+    {
+      "level": 2,
+      "line": 3723,
+      "path": "topics.md",
+      "text": "hacking-tools"
+    },
+    {
+      "level": 2,
+      "line": 3735,
+      "path": "topics.md",
+      "text": "hacktoberfest"
+    },
+    {
+      "level": 2,
+      "line": 3902,
+      "path": "topics.md",
+      "text": "haskell"
+    },
+    {
+      "level": 2,
+      "line": 3909,
+      "path": "topics.md",
+      "text": "home-assistant"
+    },
+    {
+      "level": 2,
+      "line": 3917,
+      "path": "topics.md",
+      "text": "homebrew"
+    },
+    {
+      "level": 2,
+      "line": 3923,
+      "path": "topics.md",
+      "text": "homebridge"
+    },
+    {
+      "level": 2,
+      "line": 3928,
+      "path": "topics.md",
+      "text": "html"
+    },
+    {
+      "level": 2,
+      "line": 3944,
+      "path": "topics.md",
+      "text": "html5"
+    },
+    {
+      "level": 2,
+      "line": 3950,
+      "path": "topics.md",
+      "text": "http"
+    },
+    {
+      "level": 2,
+      "line": 3981,
+      "path": "topics.md",
+      "text": "https"
+    },
+    {
+      "level": 2,
+      "line": 3986,
+      "path": "topics.md",
+      "text": "icon-font"
+    },
+    {
+      "level": 2,
+      "line": 3990,
+      "path": "topics.md",
+      "text": "image-processing"
+    },
+    {
+      "level": 2,
+      "line": 4001,
+      "path": "topics.md",
+      "text": "information-gathering"
+    },
+    {
+      "level": 2,
+      "line": 4016,
+      "path": "topics.md",
+      "text": "instagram"
+    },
+    {
+      "level": 2,
+      "line": 4025,
+      "path": "topics.md",
+      "text": "ios"
+    },
+    {
+      "level": 2,
+      "line": 4086,
+      "path": "topics.md",
+      "text": "iot"
+    },
+    {
+      "level": 2,
+      "line": 4112,
+      "path": "topics.md",
+      "text": "ipfs"
+    },
+    {
+      "level": 2,
+      "line": 4128,
+      "path": "topics.md",
+      "text": "java"
+    },
+    {
+      "level": 2,
+      "line": 4169,
+      "path": "topics.md",
+      "text": "javafx"
+    },
+    {
+      "level": 2,
+      "line": 4174,
+      "path": "topics.md",
+      "text": "javascript"
+    },
+    {
+      "level": 2,
+      "line": 4294,
+      "path": "topics.md",
+      "text": "jekyll"
+    },
+    {
+      "level": 2,
+      "line": 4305,
+      "path": "topics.md",
+      "text": "jekyll-theme"
+    },
+    {
+      "level": 2,
+      "line": 4316,
+      "path": "topics.md",
+      "text": "jenkins"
+    },
+    {
+      "level": 2,
+      "line": 4320,
+      "path": "topics.md",
+      "text": "js"
+    },
+    {
+      "level": 2,
+      "line": 4330,
+      "path": "topics.md",
+      "text": "json"
+    },
+    {
+      "level": 2,
+      "line": 4354,
+      "path": "topics.md",
+      "text": "julia"
+    },
+    {
+      "level": 2,
+      "line": 4358,
+      "path": "topics.md",
+      "text": "kali-linux"
+    },
+    {
+      "level": 2,
+      "line": 4369,
+      "path": "topics.md",
+      "text": "knowledge-graph"
+    },
+    {
+      "level": 2,
+      "line": 4387,
+      "path": "topics.md",
+      "text": "kotlin"
+    },
+    {
+      "level": 2,
+      "line": 4395,
+      "path": "topics.md",
+      "text": "kubernetes"
+    },
+    {
+      "level": 2,
+      "line": 4436,
+      "path": "topics.md",
+      "text": "language"
+    },
+    {
+      "level": 2,
+      "line": 4446,
+      "path": "topics.md",
+      "text": "laravel"
+    },
+    {
+      "level": 2,
+      "line": 4452,
+      "path": "topics.md",
+      "text": "latex"
+    },
+    {
+      "level": 2,
+      "line": 4458,
+      "path": "topics.md",
+      "text": "learning"
+    },
+    {
+      "level": 2,
+      "line": 4467,
+      "path": "topics.md",
+      "text": "library"
+    },
+    {
+      "level": 2,
+      "line": 4484,
+      "path": "topics.md",
+      "text": "linux"
+    },
+    {
+      "level": 2,
+      "line": 4589,
+      "path": "topics.md",
+      "text": "llm"
+    },
+    {
+      "level": 2,
+      "line": 4742,
+      "path": "topics.md",
+      "text": "localization"
+    },
+    {
+      "level": 2,
+      "line": 4746,
+      "path": "topics.md",
+      "text": "low-code"
+    },
+    {
+      "level": 2,
+      "line": 4770,
+      "path": "topics.md",
+      "text": "lua"
+    },
+    {
+      "level": 2,
+      "line": 4789,
+      "path": "topics.md",
+      "text": "mac"
+    },
+    {
+      "level": 2,
+      "line": 4807,
+      "path": "topics.md",
+      "text": "machine-learning"
+    },
+    {
+      "level": 2,
+      "line": 4893,
+      "path": "topics.md",
+      "text": "machine-learning-projects"
+    },
+    {
+      "level": 2,
+      "line": 4897,
+      "path": "topics.md",
+      "text": "macos"
+    },
+    {
+      "level": 2,
+      "line": 4988,
+      "path": "topics.md",
+      "text": "malware"
+    },
+    {
+      "level": 2,
+      "line": 5010,
+      "path": "topics.md",
+      "text": "markdown"
+    },
+    {
+      "level": 2,
+      "line": 5040,
+      "path": "topics.md",
+      "text": "material-design"
+    },
+    {
+      "level": 2,
+      "line": 5047,
+      "path": "topics.md",
+      "text": "maven"
+    },
+    {
+      "level": 2,
+      "line": 5052,
+      "path": "topics.md",
+      "text": "mcp"
+    },
+    {
+      "level": 2,
+      "line": 5165,
+      "path": "topics.md",
+      "text": "mcp-server"
+    },
+    {
+      "level": 2,
+      "line": 5211,
+      "path": "topics.md",
+      "text": "microservices"
+    },
+    {
+      "level": 2,
+      "line": 5220,
+      "path": "topics.md",
+      "text": "microsoft"
+    },
+    {
+      "level": 2,
+      "line": 5227,
+      "path": "topics.md",
+      "text": "minecraft"
+    },
+    {
+      "level": 2,
+      "line": 5243,
+      "path": "topics.md",
+      "text": "mobile"
+    },
+    {
+      "level": 2,
+      "line": 5255,
+      "path": "topics.md",
+      "text": "mongodb"
+    },
+    {
+      "level": 2,
+      "line": 5264,
+      "path": "topics.md",
+      "text": "monitoring"
+    },
+    {
+      "level": 2,
+      "line": 5280,
+      "path": "topics.md",
+      "text": "music"
+    },
+    {
+      "level": 2,
+      "line": 5350,
+      "path": "topics.md",
+      "text": "mysql"
+    },
+    {
+      "level": 2,
+      "line": 5373,
+      "path": "topics.md",
+      "text": "natural-language-processing"
+    },
+    {
+      "level": 2,
+      "line": 5387,
+      "path": "topics.md",
+      "text": "neovim"
+    },
+    {
+      "level": 2,
+      "line": 5400,
+      "path": "topics.md",
+      "text": "nestjs"
+    },
+    {
+      "level": 2,
+      "line": 5406,
+      "path": "topics.md",
+      "text": "neural-network"
+    },
+    {
+      "level": 2,
+      "line": 5415,
+      "path": "topics.md",
+      "text": "nextjs"
+    },
+    {
+      "level": 2,
+      "line": 5451,
+      "path": "topics.md",
+      "text": "nim"
+    },
+    {
+      "level": 2,
+      "line": 5461,
+      "path": "topics.md",
+      "text": "nlp"
+    },
+    {
+      "level": 2,
+      "line": 5487,
+      "path": "topics.md",
+      "text": "no-code"
+    },
+    {
+      "level": 2,
+      "line": 5506,
+      "path": "topics.md",
+      "text": "node"
+    },
+    {
+      "level": 2,
+      "line": 5526,
+      "path": "topics.md",
+      "text": "nodejs"
+    },
+    {
+      "level": 2,
+      "line": 5590,
+      "path": "topics.md",
+      "text": "nosql"
+    },
+    {
+      "level": 2,
+      "line": 5608,
+      "path": "topics.md",
+      "text": "npm"
+    },
+    {
+      "level": 2,
+      "line": 5613,
+      "path": "topics.md",
+      "text": "numpy"
+    },
+    {
+      "level": 2,
+      "line": 5621,
+      "path": "topics.md",
+      "text": "objective-c"
+    },
+    {
+      "level": 2,
+      "line": 5632,
+      "path": "topics.md",
+      "text": "obsidian"
+    },
+    {
+      "level": 2,
+      "line": 5644,
+      "path": "topics.md",
+      "text": "obsidian-md"
+    },
+    {
+      "level": 2,
+      "line": 5652,
+      "path": "topics.md",
+      "text": "obsidian-plugin"
+    },
+    {
+      "level": 2,
+      "line": 5658,
+      "path": "topics.md",
+      "text": "open-data"
+    },
+    {
+      "level": 2,
+      "line": 5666,
+      "path": "topics.md",
+      "text": "open-source"
+    },
+    {
+      "level": 2,
+      "line": 5722,
+      "path": "topics.md",
+      "text": "openai"
+    },
+    {
+      "level": 2,
+      "line": 5779,
+      "path": "topics.md",
+      "text": "opencv"
+    },
+    {
+      "level": 2,
+      "line": 5786,
+      "path": "topics.md",
+      "text": "opengl"
+    },
+    {
+      "level": 2,
+      "line": 5796,
+      "path": "topics.md",
+      "text": "operating-system"
+    },
+    {
+      "level": 2,
+      "line": 5804,
+      "path": "topics.md",
+      "text": "osint"
+    },
+    {
+      "level": 2,
+      "line": 5872,
+      "path": "topics.md",
+      "text": "osint-tools"
+    },
+    {
+      "level": 2,
+      "line": 5878,
+      "path": "topics.md",
+      "text": "others"
+    },
+    {
+      "level": 2,
+      "line": 7511,
+      "path": "topics.md",
+      "text": "p2p"
+    },
+    {
+      "level": 2,
+      "line": 7529,
+      "path": "topics.md",
+      "text": "package-manager"
+    },
+    {
+      "level": 2,
+      "line": 7538,
+      "path": "topics.md",
+      "text": "parsing"
+    },
+    {
+      "level": 2,
+      "line": 7547,
+      "path": "topics.md",
+      "text": "penetration-testing"
+    },
+    {
+      "level": 2,
+      "line": 7616,
+      "path": "topics.md",
+      "text": "pentesting"
+    },
+    {
+      "level": 2,
+      "line": 7693,
+      "path": "topics.md",
+      "text": "perl"
+    },
+    {
+      "level": 2,
+      "line": 7698,
+      "path": "topics.md",
+      "text": "phishing"
+    },
+    {
+      "level": 2,
+      "line": 7708,
+      "path": "topics.md",
+      "text": "php"
+    },
+    {
+      "level": 2,
+      "line": 7733,
+      "path": "topics.md",
+      "text": "physics"
+    },
+    {
+      "level": 2,
+      "line": 7740,
+      "path": "topics.md",
+      "text": "pixel-art"
+    },
+    {
+      "level": 2,
+      "line": 7746,
+      "path": "topics.md",
+      "text": "portfolio"
+    },
+    {
+      "level": 2,
+      "line": 7756,
+      "path": "topics.md",
+      "text": "portfolio-website"
+    },
+    {
+      "level": 2,
+      "line": 7760,
+      "path": "topics.md",
+      "text": "postgresql"
+    },
+    {
+      "level": 2,
+      "line": 7793,
+      "path": "topics.md",
+      "text": "powershell"
+    },
+    {
+      "level": 2,
+      "line": 7811,
+      "path": "topics.md",
+      "text": "privacy"
+    },
+    {
+      "level": 2,
+      "line": 7839,
+      "path": "topics.md",
+      "text": "productivity"
+    },
+    {
+      "level": 2,
+      "line": 7869,
+      "path": "topics.md",
+      "text": "programming"
+    },
+    {
+      "level": 2,
+      "line": 7883,
+      "path": "topics.md",
+      "text": "programming-language"
+    },
+    {
+      "level": 2,
+      "line": 7898,
+      "path": "topics.md",
+      "text": "project-management"
+    },
+    {
+      "level": 2,
+      "line": 7905,
+      "path": "topics.md",
+      "text": "prompt-engineering"
+    },
+    {
+      "level": 2,
+      "line": 7935,
+      "path": "topics.md",
+      "text": "pwa"
+    },
+    {
+      "level": 2,
+      "line": 7946,
+      "path": "topics.md",
+      "text": "python"
+    },
+    {
+      "level": 2,
+      "line": 8289,
+      "path": "topics.md",
+      "text": "python3"
+    },
+    {
+      "level": 2,
+      "line": 8326,
+      "path": "topics.md",
+      "text": "pytorch"
+    },
+    {
+      "level": 2,
+      "line": 8354,
+      "path": "topics.md",
+      "text": "qt"
+    },
+    {
+      "level": 2,
+      "line": 8370,
+      "path": "topics.md",
+      "text": "quantitative-finance"
+    },
+    {
+      "level": 2,
+      "line": 8375,
+      "path": "topics.md",
+      "text": "r"
+    },
+    {
+      "level": 2,
+      "line": 8382,
+      "path": "topics.md",
+      "text": "rag"
+    },
+    {
+      "level": 2,
+      "line": 8422,
+      "path": "topics.md",
+      "text": "rails"
+    },
+    {
+      "level": 2,
+      "line": 8429,
+      "path": "topics.md",
+      "text": "raspberry-pi"
+    },
+    {
+      "level": 2,
+      "line": 8445,
+      "path": "topics.md",
+      "text": "react"
+    },
+    {
+      "level": 2,
+      "line": 8521,
+      "path": "topics.md",
+      "text": "react-native"
+    },
+    {
+      "level": 2,
+      "line": 8534,
+      "path": "topics.md",
+      "text": "reactjs"
+    },
+    {
+      "level": 2,
+      "line": 8546,
+      "path": "topics.md",
+      "text": "redteam"
+    },
+    {
+      "level": 2,
+      "line": 8566,
+      "path": "topics.md",
+      "text": "redux"
+    },
+    {
+      "level": 2,
+      "line": 8575,
+      "path": "topics.md",
+      "text": "reinforcement-learning"
+    },
+    {
+      "level": 2,
+      "line": 8582,
+      "path": "topics.md",
+      "text": "rest-api"
+    },
+    {
+      "level": 2,
+      "line": 8605,
+      "path": "topics.md",
+      "text": "reverse-engineering"
+    },
+    {
+      "level": 2,
+      "line": 8701,
+      "path": "topics.md",
+      "text": "robotics"
+    },
+    {
+      "level": 2,
+      "line": 8715,
+      "path": "topics.md",
+      "text": "ruby"
+    },
+    {
+      "level": 2,
+      "line": 8734,
+      "path": "topics.md",
+      "text": "rust"
+    },
+    {
+      "level": 2,
+      "line": 8848,
+      "path": "topics.md",
+      "text": "sass"
+    },
+    {
+      "level": 2,
+      "line": 8854,
+      "path": "topics.md",
+      "text": "scala"
+    },
+    {
+      "level": 2,
+      "line": 8860,
+      "path": "topics.md",
+      "text": "scikit-learn"
+    },
+    {
+      "level": 2,
+      "line": 8866,
+      "path": "topics.md",
+      "text": "security"
+    },
+    {
+      "level": 2,
+      "line": 9056,
+      "path": "topics.md",
+      "text": "security-tools"
+    },
+    {
+      "level": 2,
+      "line": 9128,
+      "path": "topics.md",
+      "text": "self-hosted"
+    },
+    {
+      "level": 2,
+      "line": 9206,
+      "path": "topics.md",
+      "text": "server"
+    },
+    {
+      "level": 2,
+      "line": 9222,
+      "path": "topics.md",
+      "text": "serverless"
+    },
+    {
+      "level": 2,
+      "line": 9244,
+      "path": "topics.md",
+      "text": "shell"
+    },
+    {
+      "level": 2,
+      "line": 9290,
+      "path": "topics.md",
+      "text": "sketch"
+    },
+    {
+      "level": 2,
+      "line": 9294,
+      "path": "topics.md",
+      "text": "skills"
+    },
+    {
+      "level": 2,
+      "line": 9313,
+      "path": "topics.md",
+      "text": "software"
+    },
+    {
+      "level": 2,
+      "line": 9322,
+      "path": "topics.md",
+      "text": "solidity"
+    },
+    {
+      "level": 2,
+      "line": 9326,
+      "path": "topics.md",
+      "text": "spring"
+    },
+    {
+      "level": 2,
+      "line": 9331,
+      "path": "topics.md",
+      "text": "spring-boot"
+    },
+    {
+      "level": 2,
+      "line": 9335,
+      "path": "topics.md",
+      "text": "sql"
+    },
+    {
+      "level": 2,
+      "line": 9369,
+      "path": "topics.md",
+      "text": "sql-server"
+    },
+    {
+      "level": 2,
+      "line": 9375,
+      "path": "topics.md",
+      "text": "sqlite"
+    },
+    {
+      "level": 2,
+      "line": 9398,
+      "path": "topics.md",
+      "text": "stable-diffusion"
+    },
+    {
+      "level": 2,
+      "line": 9410,
+      "path": "topics.md",
+      "text": "static-site-generator"
+    },
+    {
+      "level": 2,
+      "line": 9423,
+      "path": "topics.md",
+      "text": "statistics"
+    },
+    {
+      "level": 2,
+      "line": 9428,
+      "path": "topics.md",
+      "text": "storybook"
+    },
+    {
+      "level": 2,
+      "line": 9432,
+      "path": "topics.md",
+      "text": "support"
+    },
+    {
+      "level": 2,
+      "line": 9436,
+      "path": "topics.md",
+      "text": "svelte"
+    },
+    {
+      "level": 2,
+      "line": 9448,
+      "path": "topics.md",
+      "text": "swift"
+    },
+    {
+      "level": 2,
+      "line": 9484,
+      "path": "topics.md",
+      "text": "swiftui"
+    },
+    {
+      "level": 2,
+      "line": 9499,
+      "path": "topics.md",
+      "text": "symfony"
+    },
+    {
+      "level": 2,
+      "line": 9505,
+      "path": "topics.md",
+      "text": "tailwind"
+    },
+    {
+      "level": 2,
+      "line": 9510,
+      "path": "topics.md",
+      "text": "tailwindcss"
+    },
+    {
+      "level": 2,
+      "line": 9522,
+      "path": "topics.md",
+      "text": "telegram"
+    },
+    {
+      "level": 2,
+      "line": 9530,
+      "path": "topics.md",
+      "text": "telegram-bot"
+    },
+    {
+      "level": 2,
+      "line": 9535,
+      "path": "topics.md",
+      "text": "tensorflow"
+    },
+    {
+      "level": 2,
+      "line": 9552,
+      "path": "topics.md",
+      "text": "terminal"
+    },
+    {
+      "level": 2,
+      "line": 9612,
+      "path": "topics.md",
+      "text": "termux"
+    },
+    {
+      "level": 2,
+      "line": 9618,
+      "path": "topics.md",
+      "text": "termux-hacking"
+    },
+    {
+      "level": 2,
+      "line": 9623,
+      "path": "topics.md",
+      "text": "termux-tool"
+    },
+    {
+      "level": 2,
+      "line": 9627,
+      "path": "topics.md",
+      "text": "terraform"
+    },
+    {
+      "level": 2,
+      "line": 9637,
+      "path": "topics.md",
+      "text": "testing"
+    },
+    {
+      "level": 2,
+      "line": 9661,
+      "path": "topics.md",
+      "text": "text-to-speech"
+    },
+    {
+      "level": 2,
+      "line": 9672,
+      "path": "topics.md",
+      "text": "trading"
+    },
+    {
+      "level": 2,
+      "line": 9676,
+      "path": "topics.md",
+      "text": "tui"
+    },
+    {
+      "level": 2,
+      "line": 9701,
+      "path": "topics.md",
+      "text": "twitter"
+    },
+    {
+      "level": 2,
+      "line": 9709,
+      "path": "topics.md",
+      "text": "typescript"
+    },
+    {
+      "level": 2,
+      "line": 9802,
+      "path": "topics.md",
+      "text": "ubuntu"
+    },
+    {
+      "level": 2,
+      "line": 9809,
+      "path": "topics.md",
+      "text": "ui"
+    },
+    {
+      "level": 2,
+      "line": 9830,
+      "path": "topics.md",
+      "text": "ui-design"
+    },
+    {
+      "level": 2,
+      "line": 9836,
+      "path": "topics.md",
+      "text": "unity"
+    },
+    {
+      "level": 2,
+      "line": 9847,
+      "path": "topics.md",
+      "text": "unreal-engine"
+    },
+    {
+      "level": 2,
+      "line": 9851,
+      "path": "topics.md",
+      "text": "vagrant"
+    },
+    {
+      "level": 2,
+      "line": 9855,
+      "path": "topics.md",
+      "text": "verilog"
+    },
+    {
+      "level": 2,
+      "line": 9859,
+      "path": "topics.md",
+      "text": "video"
+    },
+    {
+      "level": 2,
+      "line": 9870,
+      "path": "topics.md",
+      "text": "vim"
+    },
+    {
+      "level": 2,
+      "line": 9887,
+      "path": "topics.md",
+      "text": "virtual-reality"
+    },
+    {
+      "level": 2,
+      "line": 9891,
+      "path": "topics.md",
+      "text": "visual-basic"
+    },
+    {
+      "level": 2,
+      "line": 9895,
+      "path": "topics.md",
+      "text": "visual-studio-code"
+    },
+    {
+      "level": 2,
+      "line": 9901,
+      "path": "topics.md",
+      "text": "visualization"
+    },
+    {
+      "level": 2,
+      "line": 9922,
+      "path": "topics.md",
+      "text": "vpn"
+    },
+    {
+      "level": 2,
+      "line": 9933,
+      "path": "topics.md",
+      "text": "vscode"
+    },
+    {
+      "level": 2,
+      "line": 9951,
+      "path": "topics.md",
+      "text": "vue"
+    },
+    {
+      "level": 2,
+      "line": 9968,
+      "path": "topics.md",
+      "text": "vuejs"
+    },
+    {
+      "level": 2,
+      "line": 9979,
+      "path": "topics.md",
+      "text": "wagtail"
+    },
+    {
+      "level": 2,
+      "line": 9983,
+      "path": "topics.md",
+      "text": "web"
+    },
+    {
+      "level": 2,
+      "line": 10022,
+      "path": "topics.md",
+      "text": "web-development"
+    },
+    {
+      "level": 2,
+      "line": 10034,
+      "path": "topics.md",
+      "text": "web3"
+    },
+    {
+      "level": 2,
+      "line": 10039,
+      "path": "topics.md",
+      "text": "webapp"
+    },
+    {
+      "level": 2,
+      "line": 10054,
+      "path": "topics.md",
+      "text": "webpack"
+    },
+    {
+      "level": 2,
+      "line": 10061,
+      "path": "topics.md",
+      "text": "website"
+    },
+    {
+      "level": 2,
+      "line": 10076,
+      "path": "topics.md",
+      "text": "whatsapp"
+    },
+    {
+      "level": 2,
+      "line": 10083,
+      "path": "topics.md",
+      "text": "windows"
+    },
+    {
+      "level": 2,
+      "line": 10166,
+      "path": "topics.md",
+      "text": "windows-11"
+    },
+    {
+      "level": 2,
+      "line": 10175,
+      "path": "topics.md",
+      "text": "wordpress"
+    },
+    {
+      "level": 2,
+      "line": 10179,
+      "path": "topics.md",
+      "text": "workflow"
+    },
+    {
+      "level": 2,
+      "line": 10199,
+      "path": "topics.md",
+      "text": "xamarin"
+    },
+    {
+      "level": 2,
+      "line": 10203,
+      "path": "topics.md",
+      "text": "xcode"
+    },
+    {
+      "level": 2,
+      "line": 10211,
+      "path": "topics.md",
+      "text": "xml"
+    },
+    {
+      "level": 2,
+      "line": 10216,
+      "path": "topics.md",
+      "text": "youtube"
+    },
+    {
+      "level": 2,
+      "line": 10227,
+      "path": "topics.md",
+      "text": "zig"
+    },
+    {
+      "level": 2,
+      "line": 10236,
+      "path": "topics.md",
+      "text": "zsh"
+    },
+    {
+      "level": 2,
+      "line": 10254,
+      "path": "topics.md",
+      "text": "License"
+    }
+  ]
+}
