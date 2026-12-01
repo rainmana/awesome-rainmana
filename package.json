@@ -19,7 +19,9 @@
     "evaluation:prepare": "node scripts/evaluate.ts prepare",
     "evaluation:status": "node scripts/evaluate.ts status",
     "evaluation:score": "node scripts/evaluate.ts score",
-    "evaluation:labeler": "node scripts/labeling-page.ts"
+    "evaluation:labeler": "node scripts/labeling-page.ts",
+    "evidence:pilot": "node --use-env-proxy scripts/evidence.ts pilot",
+    "enrichment:status": "node scripts/evidence.ts status"
   },
   "dependencies": {
     "zod": "4.6.7"

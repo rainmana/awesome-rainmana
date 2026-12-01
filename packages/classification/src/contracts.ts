@@ -8,6 +8,8 @@ export const evidenceExcerptSchema = z.strictObject({
   id: z.string().regex(/^[a-z][a-z0-9-]{0,79}$/), kind: z.enum(['upstream_metadata', 'readme']),
   url: z.url(), text: z.string().min(1).max(32768), contentHash: sha256,
   blobSha: z.string().regex(/^[a-f0-9]{40}$/).nullable(),
+  commitSha: z.string().regex(/^[a-f0-9]{40}$/).optional(), path: z.string().min(1).max(1024).optional(),
+  startByte: z.number().int().nonnegative().optional(), endByte: z.number().int().positive().optional(),
 });
 export const evidenceSchema = z.strictObject({
   repository: starRecordSchema, inputHash: sha256, excerpts: z.array(evidenceExcerptSchema).min(1).max(16),
@@ -25,15 +27,17 @@ export const proposalSchema = recipeSchema.extend({
 export type Proposal = z.infer<typeof proposalSchema>;
 const distinct = <T>(values: T[]) => new Set(values).size === values.length;
 
-async function inputHash(repository: StarRecord, excerpts: Evidence['excerpts']): Promise<string> {
-  return hash({ semanticHash: (await recordHashes(repository)).semantic, excerpts });
+export async function evidenceInputHash(repository: StarRecord, excerpts: Evidence['excerpts']): Promise<string> {
+  // Immutable provenance remains in the evidence record. Only the selected README content drives regeneration.
+  const semanticExcerpts = excerpts.map(e => e.kind === 'readme' ? { id: e.id, kind: e.kind, text: e.text, contentHash: e.contentHash } : e);
+  return hash({ semanticHash: (await recordHashes(repository)).semantic, excerpts: semanticExcerpts });
 }
 export async function makeEvidence(value: unknown): Promise<Evidence> {
   const repository = starRecordSchema.parse(value);
   const r = repository.repository;
   const text = canonicalJson({ name: r.fullName, upstreamDescription: r.description, sourceLanguage: r.language, sourceTopics: r.topics });
   const excerpts: Evidence['excerpts'] = [{ id: 'metadata', kind: 'upstream_metadata', url: r.url, text, contentHash: await hash(text), blobSha: null }];
-  return validateEvidence({ repository, excerpts, inputHash: await inputHash(repository, excerpts) });
+  return validateEvidence({ repository, excerpts, inputHash: await evidenceInputHash(repository, excerpts) });
 }
 export async function validateEvidence(value: unknown): Promise<Evidence> {
   const evidence = evidenceSchema.parse(value); const base = evidence.repository.repository.url.toLowerCase();
@@ -43,11 +47,19 @@ export async function validateEvidence(value: unknown): Promise<Evidence> {
     const url = new URL(e.url);
     if (url.origin !== 'https://github.com' || url.username || url.password || url.hash || url.search
       || !(e.url.toLowerCase() === base || e.url.toLowerCase().startsWith(base + '/'))
-      || (e.kind === 'readme' && e.blobSha === null) || await hash(e.text) !== e.contentHash) throw new Error('INVALID_EVIDENCE');
+      || await hash(e.text) !== e.contentHash) throw new Error('INVALID_EVIDENCE');
+    if (e.kind === 'readme') {
+      if (!e.blobSha || !e.commitSha || !e.path || !validEvidencePath(e.path) || e.startByte === undefined || e.endByte === undefined
+        || e.endByte - e.startByte !== new TextEncoder().encode(e.text).byteLength
+        || e.url !== `${evidence.repository.repository.url}/blob/${e.commitSha}/${e.path.split('/').map(encodeURIComponent).join('/')}`) throw new Error('INVALID_EVIDENCE');
+    } else if (e.blobSha !== null || e.commitSha !== undefined || e.path !== undefined || e.startByte !== undefined || e.endByte !== undefined) throw new Error('INVALID_EVIDENCE');
     bytes += new TextEncoder().encode(e.text).byteLength;
   }
-  if (bytes > 32768 || await inputHash(evidence.repository, evidence.excerpts) !== evidence.inputHash) throw new Error('INVALID_EVIDENCE');
+  if (bytes > 32768 || await evidenceInputHash(evidence.repository, evidence.excerpts) !== evidence.inputHash) throw new Error('INVALID_EVIDENCE');
   return evidence;
+}
+export function validEvidencePath(path: string): boolean {
+  return !/[\\\u0000-\u001f\u007f]/.test(path) && path.split('/').every(part => part !== '' && part !== '.' && part !== '..');
 }
 export async function validateProposal(value: unknown, evidenceValue: Evidence, ontology: Ontology, recipe: Recipe): Promise<Proposal> {
   const evidence = await validateEvidence(evidenceValue); const proposal = proposalSchema.parse(value);
