@@ -52,7 +52,7 @@ npm run evaluation:score -- /path/to/labels.json /path/to/development-prediction
 npm run evaluation:score -- /path/to/labels.json /path/to/held-out-predictions.json --allow-held-out
 ```
 
-Predictions must use the same dataset, split, evidence/input hashes, ontology and pinned recipe. Duplicates and cross-split proposals fail. Missing proposals count as abstention and false negatives where human gold is positive. Unknown human dimensions are excluded from scores and their predictions counted separately; they are never treated as negative truth.
+Predictions must use the same dataset, split, evidence/input hashes, ontology and pinned recipe. Each dimension has exactly one disposition: positive assignments, an explicit none-applicable answer (`negativeDimensions`), or abstention. Explicit negative answers count as answered, not abstained. Duplicates and cross-split proposals fail. Missing proposals count as abstention and false negatives where human gold is positive. Unknown human dimensions are excluded from scores and their predictions counted separately; they are never treated as negative truth.
 
 Reports include exact micro precision/recall/F1, macro F1 over supported or assessed-predicted labels, hierarchical precision/recall/F1, per-dimension counts, coverage/abstention, inter-reviewer agreement and disagreements. Parent closure is used only for hierarchical metrics. Unused labels do not earn perfect scores. Brier scores and ten calibration bins cover only reported positive provider probabilities; absent probabilities and uncalibrated scores are not silently interpreted as zero. This is not full-label calibration.
 

@@ -13,7 +13,7 @@ export const recipe = { provider: 'synthetic-fixture', model: 'fixture-1', promp
 export async function proposal(evidence: Evidence, labels = ['capability.static-analysis']): Promise<Proposal> {
   const assigned = new Set(labels.map(id => activeCategory(ontology, id).dimension));
   return { ...recipe, repositoryId: evidence.repository.repository.id, inputHash: evidence.inputHash, ontologyVersion: ontology.version, ontologyHash: await ontologyHash(ontology), generatedAt: TIME,
-    assignments: labels.map(categoryId => ({ categoryId, score: .8, scoreKind: 'provider_probability', evidenceIds: ['metadata'] })), abstainedDimensions: dimensions.filter(d => !assigned.has(d)) };
+    assignments: labels.map(categoryId => ({ categoryId, score: .8, scoreKind: 'provider_probability', evidenceIds: ['metadata'] })), abstainedDimensions: dimensions.filter(d => !assigned.has(d)), negativeDimensions: [] };
 }
 export async function syntheticPacket(): Promise<Packet> {
   const records = Array.from({ length: 160 }, (_, i) => {

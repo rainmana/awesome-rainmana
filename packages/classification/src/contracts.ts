@@ -20,6 +20,7 @@ export const proposalSchema = recipeSchema.extend({
   assignments: z.array(z.strictObject({ categoryId, score: z.number().min(0).max(1),
     scoreKind: z.enum(['provider_probability', 'uncalibrated_score']), evidenceIds: z.array(z.string()).min(1).max(16) })).max(200),
   abstainedDimensions: z.array(dimensionSchema).max(9),
+  negativeDimensions: z.array(dimensionSchema).max(9),
 });
 export type Proposal = z.infer<typeof proposalSchema>;
 const distinct = <T>(values: T[]) => new Set(values).size === values.length;
@@ -54,9 +55,9 @@ export async function validateProposal(value: unknown, evidenceValue: Evidence, 
   if (proposal.repositoryId !== evidence.repository.repository.id || proposal.inputHash !== evidence.inputHash
     || proposal.ontologyVersion !== ontology.version || proposal.ontologyHash !== await ontologyHash(ontology)
     || (['provider', 'model', 'promptVersion'] as const).some(k => recipe[k] !== proposal[k])) throw new Error('STALE_OR_FOREIGN_PROPOSAL');
-  if (!distinct(proposal.assignments.map(a => a.categoryId)) || !distinct(proposal.abstainedDimensions)) throw new Error('DUPLICATE_CLASSIFICATION');
+  if (!distinct(proposal.assignments.map(a => a.categoryId)) || !distinct(proposal.abstainedDimensions) || !distinct(proposal.negativeDimensions)) throw new Error('DUPLICATE_CLASSIFICATION');
   const assignedDimensions = new Set(proposal.assignments.map(a => activeCategory(ontology, a.categoryId).dimension));
-  if (dimensions.some(d => assignedDimensions.has(d) === proposal.abstainedDimensions.includes(d))) throw new Error('INCOMPLETE_CLASSIFICATION');
+  if (dimensions.some(d => +assignedDimensions.has(d) + +proposal.abstainedDimensions.includes(d) + +proposal.negativeDimensions.includes(d) !== 1)) throw new Error('INCOMPLETE_CLASSIFICATION');
   const refs = new Set(evidence.excerpts.map(e => e.id));
   for (const a of proposal.assignments) if (!distinct(a.evidenceIds) || a.evidenceIds.some(id => !refs.has(id))) throw new Error('UNKNOWN_EVIDENCE');
   return proposal;

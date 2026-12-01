@@ -147,6 +147,24 @@
                 "research"
               ]
             }
+          },
+          "negativeDimensions": {
+            "maxItems": 9,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "domain",
+                "subdomain",
+                "capability",
+                "artifact",
+                "audience",
+                "platform",
+                "deployment",
+                "ecosystem",
+                "research"
+              ]
+            }
           }
         },
         "required": [
@@ -159,7 +177,8 @@
           "ontologyHash",
           "generatedAt",
           "assignments",
-          "abstainedDimensions"
+          "abstainedDimensions",
+          "negativeDimensions"
         ],
         "additionalProperties": false
       }

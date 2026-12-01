@@ -13,7 +13,7 @@ export const predictionsSchema = z.strictObject({ schemaVersion: z.literal(1), d
   split: splitSchema, recipe: recipeSchema, proposals: z.array(proposalSchema).max(150) });
 type Counts = { tp: number; fp: number; fn: number };
 type Observation = { exact: Counts; hierarchical: Counts; labels: Map<string, Counts>; perDimension: Map<Dimension, Counts>;
-  knownDimensions: number; answeredDimensions: number; scored: { score: number; truth: number }[]; unassessedPredictions: number };
+  knownDimensions: number; answeredDimensions: Set<Dimension>; scored: { score: number; truth: number }[]; unassessedPredictions: number };
 const counts = (): Counts => ({ tp: 0, fp: 0, fn: 0 });
 const add = (to: Counts, from: Counts) => { to.tp += from.tp; to.fp += from.fp; to.fn += from.fn; };
 const measure = (c: Counts) => ({ ...c, precision: c.tp + c.fp ? c.tp / (c.tp + c.fp) : null,
@@ -22,7 +22,7 @@ function confusion(gold: Set<string>, predicted: Set<string>): Counts {
   return { tp: [...gold].filter(id => predicted.has(id)).length, fp: [...predicted].filter(id => !gold.has(id)).length, fn: [...gold].filter(id => !predicted.has(id)).length };
 }
 function observe(gold: Gold, prediction: Proposal | undefined, ontology: Ontology): Observation {
-  const result: Observation = { exact: counts(), hierarchical: counts(), labels: new Map(), perDimension: new Map(), knownDimensions: 0, answeredDimensions: 0, scored: [], unassessedPredictions: 0 };
+  const result: Observation = { exact: counts(), hierarchical: counts(), labels: new Map(), perDimension: new Map(), knownDimensions: 0, answeredDimensions: new Set(), scored: [], unassessedPredictions: 0 };
   const known = new Set(gold.judgments.filter(j => j.status === 'labeled').map(j => j.dimension));
   const dimensionById = new Map(ontology.categories.map(c => [c.id, c.dimension]));
   const expectedAll = new Set<string>(); const predictedAll = new Set<string>();
@@ -30,7 +30,7 @@ function observe(gold: Gold, prediction: Proposal | undefined, ontology: Ontolog
     const assignments = prediction?.assignments.filter(a => dimensionById.get(a.categoryId) === j.dimension) ?? [];
     if (!known.has(j.dimension)) { result.unassessedPredictions += assignments.length; continue; }
     result.knownDimensions++;
-    if (assignments.length) result.answeredDimensions++;
+    if (assignments.length || prediction?.negativeDimensions.includes(j.dimension)) result.answeredDimensions.add(j.dimension);
     const expected = new Set(j.categoryIds); const predicted = new Set(assignments.map(a => a.categoryId));
     const c = confusion(expected, predicted); add(result.exact, c); result.perDimension.set(j.dimension, c);
     for (const id of new Set([...expected, ...predicted])) {
@@ -49,9 +49,9 @@ function summarize(rows: Observation[]) {
   const scores: Observation['scored'] = [];
   for (const row of rows) {
     add(exact, row.exact); add(hierarchical, row.hierarchical);
-    knownDimensions += row.knownDimensions; answeredDimensions += row.answeredDimensions; unassessedPredictions += row.unassessedPredictions; scores.push(...row.scored);
+    knownDimensions += row.knownDimensions; answeredDimensions += row.answeredDimensions.size; unassessedPredictions += row.unassessedPredictions; scores.push(...row.scored);
     for (const [id, c] of row.labels) { const sum = labels.get(id) ?? counts(); add(sum, c); labels.set(id, sum); }
-    for (const [d, c] of row.perDimension) { add(perDimension[d], c); perDimension[d].knownExamples++; if (c.tp + c.fp) perDimension[d].answeredExamples++; }
+    for (const [d, c] of row.perDimension) { add(perDimension[d], c); perDimension[d].knownExamples++; if (row.answeredDimensions.has(d)) perDimension[d].answeredExamples++; }
   }
   const labelF1 = [...labels.values()].map(c => measure(c).f1).filter((x): x is number => x !== null);
   return { exact: measure(exact), hierarchical: measure(hierarchical), macroF1: labelF1.length ? labelF1.reduce((a, b) => a + b, 0) / labelF1.length : null,

@@ -90,6 +90,16 @@ describe('evaluation arithmetic and release boundaries (synthetic data only)', (
     expect(report.missingPredictions).toBe(100); expect(report.metrics.abstentionRate).toBe(1);
     expect(report.metrics.calibration.brier).toBeNull();
   });
+  it('distinguishes an explicit none-applicable answer from provider abstention', async () => {
+    const predictions = await predicted();
+    for (const p of predictions.proposals) { p.negativeDimensions = ['artifact']; p.abstainedDimensions = p.abstainedDimensions.filter(d => d !== 'artifact'); }
+    const report = await evaluate(packet, syntheticLabels(packet), predictions, ontology);
+    expect(report.metrics.abstentionRate).toBe(0);
+    expect(report.metrics.perDimension.artifact.answeredExamples).toBe(100);
+    expect(report.metrics.exact).toMatchObject({ tp: 100, fp: 0, fn: 0 });
+    predictions.proposals[0]!.negativeDimensions.push('capability');
+    await expect(evaluate(packet, syntheticLabels(packet), predictions, ontology)).rejects.toThrow('INCOMPLETE_CLASSIFICATION');
+  });
   it('does not count unknown judgments as negatives or assign a score to unassessed dimensions', async () => {
     const predictions = await predicted();
     for (const p of predictions.proposals) { p.assignments.push({ categoryId: 'platform.linux', score: .9, scoreKind: 'provider_probability', evidenceIds: ['metadata'] }); p.abstainedDimensions = p.abstainedDimensions.filter(d => d !== 'platform'); }
