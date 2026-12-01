@@ -89,6 +89,18 @@ describe('bounded public README evidence', () => {
       await expect(validateEvidence(invalid)).rejects.toThrow();
     }
   });
+  it('preserves a UTF-8 BOM in both full and truncated evidence byte ranges', async () => {
+    for (const excerptBytes of [8192, 8]) {
+      const source = '\ufeff# Purpose\nA useful library.'; const f = await fixture(source);
+      const result = await captureReadme(record(1), { ...settings, fetch: f.transport, excerptBytes });
+      expect(result.ok).toBe(true); if (!result.ok) continue;
+      const excerpt = result.evidence.excerpts[1]!;
+      expect(excerpt.text.startsWith('\ufeff')).toBe(true);
+      expect(excerpt.endByte).toBe(Math.min(new TextEncoder().encode(source).byteLength, excerptBytes));
+      expect(excerpt.endByte! - excerpt.startByte!).toBe(new TextEncoder().encode(excerpt.text).byteLength);
+      await validateEvidence(result.evidence);
+    }
+  });
   it('stops redirects and rate limits, retries transient errors only three times, and sanitizes failures', async () => {
     const redirect = vi.fn<typeof fetch>(async () => new Response(null, { status: 302, headers: { location: 'https://evil.invalid' } }));
     expect(await captureReadme(record(1), { fetch: redirect })).toMatchObject({ ok: false, code: 'HTTP_ERROR', requests: 1 });

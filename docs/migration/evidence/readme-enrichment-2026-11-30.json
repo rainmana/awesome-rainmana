@@ -29,7 +29,7 @@
     "accountingHold": false
   },
   "localValidation": {
-    "typescriptTests": 116,
+    "typescriptTests": 117,
     "typescriptFiles": 11,
     "pythonTests": 9,
     "baselineReproduction": "passed",

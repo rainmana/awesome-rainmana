@@ -115,10 +115,11 @@ export async function captureReadme(value: unknown, options: ReadmeOptions = {})
     const decoded = atob(compact); if (btoa(decoded) !== compact) throw new EvidenceFault('INVALID_README');
     const bytes = Uint8Array.from(decoded, c => c.charCodeAt(0));
     if (bytes.length !== file.data.size || await gitBlobSha(bytes) !== file.data.sha) throw new EvidenceFault('BLOB_MISMATCH');
-    let whole: string; try { whole = new TextDecoder('utf-8', { fatal: true }).decode(bytes); } catch { throw new EvidenceFault('INVALID_README'); }
+    // Preserve a UTF-8 BOM in the selected text so recorded byte ranges remain exact.
+    let whole: string; try { whole = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(bytes); } catch { throw new EvidenceFault('INVALID_README'); }
     if (/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/.test(whole) || !whole.trim()) throw new EvidenceFault('INVALID_README');
     let end = Math.min(bytes.length, excerptLimit); let text = '';
-    while (end > 0) { try { text = new TextDecoder('utf-8', { fatal: true }).decode(bytes.slice(0, end)); break; } catch { end--; } }
+    while (end > 0) { try { text = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(bytes.slice(0, end)); break; } catch { end--; } }
     if (!text.trim()) throw new EvidenceFault('INVALID_README');
     evidence.excerpts.push({ id: 'readme-introduction', kind: 'readme', url: `${after.url}/blob/${commitSha}/${file.data.path.split('/').map(encodeURIComponent).join('/')}`,
       text, contentHash: await hash(text), blobSha: file.data.sha, commitSha, path: file.data.path, startByte: 0, endByte: end });
