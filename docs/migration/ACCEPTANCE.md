@@ -6,8 +6,8 @@ Status language: **executed** means actual evidence exists; **proposed** means a
 
 | Milestone | Scope and exit gate | Status |
 | --- | --- | --- |
-| 1. Audit/preservation/ADRs | Pinned complete file/link manifest, public-ID crosswalk, local restore, defects/settings limitations, architecture and cost proposals, reviewable PR | Local audit executed; independent/maintainer review pending |
-| 2. Isolated ingestion/import | TypeScript/runtime schemas, complete legacy import, stable IDs, visibility gate, paginated candidate runs; failure-injection tests; no live publisher | Pending architecture authorization |
+| 1. Audit/preservation/ADRs | Pinned complete file/link manifest, public-ID crosswalk, local restore, defects/settings limitations, architecture and cost proposals, reviewable PR | Executed; independent review passed; maintainer authorized continuation |
+| 2. Isolated ingestion/import | TypeScript/runtime schemas, complete legacy import, stable IDs, visibility gate, paginated candidate runs; failure-injection tests; no live publisher | Implemented and locally validated; see INGESTION.md and final PR checks/review |
 | 3. Ontology/evaluation | Controlled seed/schema, manual overrides, human-labeled corpus, held-out metrics and taxonomy regression | Pending |
 | 4. Descriptions/enrichment | Separate providers, provenance, semantic hashes, retries/reservations, approved paid pilot and factuality review | Pending budget/provider approval |
 | 5. Public snapshots/exports | Allowlisted public projection; compatible Markdown, machine schemas, feeds and atomic candidate validation | Pending |
@@ -35,10 +35,10 @@ Use semantic code releases, independently versioned ontology/export schemas and 
 | Requirement | Evidence needed | Current result |
 | --- | --- | --- |
 | Every baseline repository accounted for | Reproducible original blobs/occurrences + ID/disposition crosswalk | Executed for 3,781 catalog entries; six supporting references separately tracked |
-| Failed sync cannot erase/corrupt live data | Fault injection across pagination, transport, restart and promotion; unchanged live snapshot/hash | Proposed; no replacement exists yet |
-| No private repo/editorial leak | Explicit visibility rejection; secret-canary scans of exports, search, feeds, caches, embeddings, logs and client assets | Audit excluded eight nonpublic API rows before serialization; full platform tests pending |
-| AI cannot invent endorsements | Forged service credentials and hostile README attempts rejected; human actor audit required | Design only |
-| Unchanged input costs no AI | Repeat identical input and metric-only changes; spy provider sees zero calls | Design only |
+| Failed sync cannot erase/corrupt live data | Fault injection across pagination, transport, restart and promotion; unchanged live snapshot/hash | Failed/empty/interrupted shadow runs preserve prior complete data; live promotion remains unimplemented |
+| No private repo/editorial leak | Explicit visibility rejection; secret-canary scans of exports, search, feeds, caches, embeddings, logs and client assets | Public projections/cache and D1 canary tests pass; live reads exclude nonpublic rows. Future publication/editorial paths still need tests |
+| AI cannot invent endorsements | Forged service credentials and hostile README attempts rejected; human actor audit required | Ingestion drops endorsement fields; discovery storage permits only Discovered. AI/admin authorization tests remain pending |
+| Unchanged input costs no AI | Repeat identical input and metric-only changes; spy provider sees zero calls | Stable semantic hashing tested and observed in repeated live reads; no enrichment/provider integration yet |
 | Stable category IDs | Taxonomy migration fixtures, deprecated IDs, foreign keys and compatibility diffs | Design only |
 | Manual assignments survive machines | Concurrent/stale jobs, explicit includes/excludes and taxonomy migration tests | Design only |
 | Search relevance | Human judgments, representative technical queries and published metrics | No results claimed; evaluation not run |
@@ -47,12 +47,12 @@ Use semantic code releases, independently versioned ontology/export schemas and 
 | Environment isolation | Inspect deployed bindings/secrets/hosts; staging token cannot deploy/publish production | No environments deployed |
 | Restore prior publication | Git bundle restore now; future D1/R2/website rollback with current revocations | Local Git restore executed; deployed rollback pending |
 | Automated tests actually execute | Saved commands/results tied to commit/head | Offline audit tests and byte reproduction executed; see verification evidence |
-| Passing CI | Exact PR-head checks, logs and branch policy | No repository-owned PR test workflow exists; no CI workflow changed in this packet |
-| Independent review | GitHub Codex review on PR, resolved findings, current head | Requested after PR creation; completion must be checked on GitHub |
+| Passing CI | Exact PR-head checks, logs and branch policy | Additive read-only verification workflow executed on governance PR; implementation check status is on its PR |
+| Independent review | GitHub Codex review on PR, resolved findings, current head | Audit and governance reviews passed; verify implementation review on its final GitHub head |
 | Deployment validation | Real staging URL, runtime checks, measured accessibility/search/performance | Not deployed; no deployment evidence claimed |
 
 ## Audit validation scope
 
 The offline inventory test suite checks actual preservation failure modes. Verification reproduces all four inventory artifacts from the pinned blobs, compares every original path/hash in the local restore, checks all catalog names against unique public GitHub IDs, validates page-projection hashes and counts, checks all public star records have an allowlisted schema and public visibility, verifies artifact checksums and confirms no original file was changed.
 
-The existing scheduled Actions runs are recorded as observations, not CI evidence for this PR. Creating or dispatching the legacy categorizer would risk production mutations and does not test the replacement. CI bootstrap remains a separate authorized workflow/policy change. Keep this PR in draft while review/governance gates are unresolved.
+The existing scheduled Actions runs are observations, not CI evidence for new code. The separately reviewed verification bootstrap provides unprivileged PR CI; it does not dispatch or alter the legacy categorizer. Keep the PR stack unmerged until maintainer review and acceptance. Local implementation evidence is recorded in INGESTION.md and its linked receipt; deployment gates remain pending.

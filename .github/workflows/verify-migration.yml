@@ -1,0 +1,50 @@
+name: Verify migration
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: migration-verification-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out proposed changes
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce preservation inventory
+        run: |
+          python -m unittest discover -s docs/migration/tools -v
+          python docs/migration/tools/baseline.py --commit f38425036651bb04fabdf39d94c243032552cab1 --output docs/migration/baseline/f384250 --verify
+          (cd docs/migration/baseline/f384250 && sha256sum -c SHA256SUMS)
+      - name: Preserve legacy production files during shadow migration
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git diff --exit-code "$PR_BASE_SHA...$PR_HEAD_SHA" -- README.md topics.md REPO_CATEGORIES.md LICENSE scripts/generate_repo_categories.py .github/workflows/schedules.yml .github/workflows/categorize-repos.yml
+          git diff --check "$PR_BASE_SHA...$PR_HEAD_SHA"
+      - name: Set up Node
+        if: hashFiles('package-lock.json') != ''
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+      - name: Verify implementation when present
+        if: hashFiles('package-lock.json') != ''
+        run: |
+          npm ci --ignore-scripts
+          npm run verify
+          npm audit --audit-level=high
