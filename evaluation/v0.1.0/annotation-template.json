@@ -1,0 +1,63 @@
+{
+  "repositoryId": 6860771,
+  "annotator": null,
+  "origin": "human",
+  "humanAttested": false,
+  "reviewedAt": null,
+  "judgments": [
+    {
+      "dimension": "domain",
+      "status": null,
+      "categoryIds": [],
+      "evidenceIds": []
+    },
+    {
+      "dimension": "subdomain",
+      "status": null,
+      "categoryIds": [],
+      "evidenceIds": []
+    },
+    {
+      "dimension": "capability",
+      "status": null,
+      "categoryIds": [],
+      "evidenceIds": []
+    },
+    {
+      "dimension": "artifact",
+      "status": null,
+      "categoryIds": [],
+      "evidenceIds": []
+    },
+    {
+      "dimension": "audience",
+      "status": null,
+      "categoryIds": [],
+      "evidenceIds": []
+    },
+    {
+      "dimension": "platform",
+      "status": null,
+      "categoryIds": [],
+      "evidenceIds": []
+    },
+    {
+      "dimension": "deployment",
+      "status": null,
+      "categoryIds": [],
+      "evidenceIds": []
+    },
+    {
+      "dimension": "ecosystem",
+      "status": null,
+      "categoryIds": [],
+      "evidenceIds": []
+    },
+    {
+      "dimension": "research",
+      "status": null,
+      "categoryIds": [],
+      "evidenceIds": []
+    }
+  ]
+}

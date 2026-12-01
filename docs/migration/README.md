@@ -2,7 +2,7 @@
 
 **Status: audit complete; the maintainer authorized isolated implementation after review. Production cutover and paid-provider activation remain unapproved.**
 
-The [governance bootstrap](GOVERNANCE.md) and [isolated ingestion/import runbook](INGESTION.md) describe the subsequent implementation and evidence. The baseline below remains an immutable audit checkpoint.
+The [governance bootstrap](GOVERNANCE.md), [isolated ingestion/import runbook](INGESTION.md) and [ontology/evaluation runbook](ONTOLOGY.md) describe subsequent implementation and evidence. The baseline below remains an immutable audit checkpoint. The maintainer merged PRs #1–#3; PR #4 integrates the reviewed foundation after the earlier stack merge order left it outside master. Ontology/evaluation development continues on a separate branch.
 
 Audit date: November 29, 2026 (America/Boise). Machine evidence uses UTC on November 30.
 Baseline: [`f38425036651bb04fabdf39d94c243032552cab1`](https://github.com/rainmana/awesome-rainmana/commit/f38425036651bb04fabdf39d94c243032552cab1).
@@ -50,4 +50,4 @@ Without `--verify`, use a new output directory. The utility refuses to overwrite
 
 ## Authorization boundaries
 
-The maintainer's instruction to continue authorizes the next isolated slice: schema, complete legacy import, read-only shadow ingestion and additive PR verification. It does not authorize production cutover, merging the PR stack, a paid provider or domain routing. Policy changes remain independently reviewable before maintainer merge. No phase is marked complete merely because it has a design document.
+The maintainer's instructions to continue authorize isolated ingestion and ontology/evaluation implementation, labeling preparation and additive verification. They do not authorize agent merges, production cutover, paid-provider activation or domain routing. Policy changes remain independently reviewable before maintainer merge. Human labels and measured classifier quality must come from actual review/evaluation, not generated fixtures.
