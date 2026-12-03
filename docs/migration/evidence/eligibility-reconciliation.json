@@ -1,5 +1,5 @@
 {
-  "executedAt": "2026-12-03T06:59:42.903518+00:00",
+  "executedAt": "2026-12-03T07:05:31.356437+00:00",
   "mode": "local_eligibility_investigation",
   "baseCommit": "e22c3b8d671a950828befab1070d3fe5bb4dc84c",
   "node": "v24.22.3",
@@ -48,9 +48,9 @@
   },
   "verification": {
     "npm_run_verify": "passed",
-    "typescriptTests": 168,
+    "typescriptTests": 169,
     "typescriptTestFiles": 14,
-    "eligibilityTests": 20,
+    "eligibilityTests": 21,
     "browserTests": 13,
     "browserFailures": 0,
     "pythonPreservationTests": 9,
@@ -59,7 +59,13 @@
     "npmAuditVulnerabilities": 0,
     "astroErrors": 0,
     "astroWarnings": 0,
-    "gitDiffCheck": "passed"
+    "gitDiffCheck": "passed",
+    "restrictionRaceRegression": {
+      "reproducedOn": "478e574bc0796319391611bffbaaa505f8e1859a",
+      "reviewFinding": "https://github.com/rainmana/awesome-rainmana/pull/9#discussion_r4781073998",
+      "before": "Validated source returned a restriction but publication/search holds missed it",
+      "after": "The same invocation applies the restriction and withholds both export and search reads"
+    }
   },
   "hostedWrites": 0,
   "paidProviderCalls": 0,
@@ -79,11 +85,11 @@
     "packages/eligibility/src/files.ts": "69a4fb0ed620e248b1b09709174d3c32379ee5e3464fdc4883745ba47788e757",
     "packages/eligibility/src/probe.ts": "e594184e631f865f572095f49145018d76abe93b94f07b6f0e69027b207133cf",
     "packages/eligibility/src/review.ts": "a93bfbaf936fe267da139a30528e8b322e59ce8e178d4258796f9667cac137ed",
-    "packages/eligibility/src/source.ts": "c504400d55287f60750c5fdebfe72e37c8196c7834409e052f5fa19c381bf25d",
+    "packages/eligibility/src/source.ts": "27c0cfab1cd29fd1a87b97d1d7a9bda42b0a06cea841975b66ebee6d77e83599",
     "scripts/eligibility.ts": "635504fcac5e32f8346e6b48817315c33edcc087a8d914b1bbdc491027086f98",
     "scripts/local-eligibility.ts": "fe635dc11290147f9b7b5e4464626162fda718ea7c984f72bfc2ebde5702c907",
     "scripts/search.ts": "6117c8381d3eab93ab4d8ef4f3d325f4db8f63c7c5f27b344ee99a18393eff89",
     "scripts/snapshots.ts": "a3d679c3ffba33d2ed1374a801f44a41b2556a66fe8e130964b4a673d73733a1",
-    "tests/eligibility.test.ts": "bb200ac5efc73182e645c22ce206f4c81c8957aba8a1d5133d5c36dbb56d8b9a"
+    "tests/eligibility.test.ts": "8a22f2a77957abbe11292bf07e256e332bff4619edb8aa90fef65dde1815db42"
   }
 }

@@ -38,6 +38,7 @@ export async function refreshEligibilityHolds(sourceDb:D1Database,publicationDb:
   const propagate=async()=>{const revoked=await publicationDb.prepare('SELECT repository_id FROM public_revocations ORDER BY repository_id').all<{repository_id:number}>();
     const holds=revoked.results.map(r=>r.repository_id);if(searchDb)await revokeIndex(searchDb,holds);return holds;};
   await propagate();const source=await readEligibilitySource(sourceDb);
-  await publication.revoke(source?.missing.map(r=>r.id)??[]);const holds=await propagate();
+  // Include restrictions learned by the transactional read after the early query.
+  await publication.revoke(source?[...source.restrictedIds,...source.missing.map(r=>r.id)]:[]);const holds=await propagate();
   return {source,holds};
 }

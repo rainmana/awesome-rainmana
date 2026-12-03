@@ -103,6 +103,15 @@ describe('eligibility review and protective propagation in actual D1',()=>{
     expect(await release.current()).toBeNull();expect(await new CatalogReader(search,clock).context()).toBeNull();
     await source.prepare('DELETE FROM run_reconciliation').run();expect((await refreshEligibilityHolds(source,publication,search)).source).toBeNull();
   });
+  it('propagates a restriction arriving between the early query and the validated source read',async()=>{
+    await serving();await run([1,3]);const batch=source.batch.bind(source);
+    const racing={prepare:source.prepare.bind(source),batch:async<T>(...args:Parameters<D1Database['batch']>)=>{
+      await shadow.restrict([{id:2,reason:'not_public'}],clock().toISOString());return batch<T>(...args);
+    }} as D1Database;
+    const result=await refreshEligibilityHolds(racing,publication,search);
+    expect(result.source!.restrictedIds).toEqual([2]);expect(result.source!.missing).toEqual([]);expect(result.holds).toEqual([2]);
+    expect(await release.current()).toBeNull();expect(await new CatalogReader(search,clock).context()).toBeNull();
+  });
   it('ignores incomplete and unreconciled runs instead of inferring removals',async()=>{
     await run([1,2,3]);const expected=await readEligibilitySource(source);await run([1],false);
     const h=(await shadow.start('running','github','rainmana'))!;await shadow.addEntries(h,[record(1)]);
