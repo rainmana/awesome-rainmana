@@ -1,0 +1,18 @@
+---
+import Arrow from '../components/Arrow.astro';
+import '../styles/site.css';
+import { path } from '../lib/paths';
+interface Props {title:string;section?:string;sample?:boolean;}
+const {title,section='browse',sample=false}=Astro.props;
+---
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="description" content="An open-source field guide from Rainmana. Explore discoveries with clear source context."/><title>{title} · Rainmana</title><link rel="icon" href={path('rainmana-mark.svg')} type="image/svg+xml"/></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><a class="brand" href={path()}><img src={path('rainmana-mark.svg')} width="38" height="38" alt=""/><span>rainmana<span class="brand-sub">OPEN-SOURCE FIELD GUIDE</span></span></a><div class="header-right"><span class="preview-tag">LOCAL PREVIEW</span><button id="theme-toggle" class="icon-button" hidden aria-label="Use dark theme">◐</button><a class="github-top" href="https://github.com/rainmana/awesome-rainmana" rel="noreferrer">View on GitHub <Arrow/></a></div></header>
+{sample&&<div class="sample-notice" role="note"><strong>Design sample.</strong> These projects and statistics are fictional. The real catalog remains separate.</div>}
+<div class="workspace"><aside class="navigation" aria-label="Main navigation"><div class="nav-label">EXPLORE</div><nav><a href={path()} aria-current={section==='browse'?'page':undefined}><span aria-hidden="true">▦</span> Browse discoveries</a><a href={path('?sort=newest')} aria-current={section==='recent'?'page':undefined}><span aria-hidden="true">◷</span> Recently discovered</a><a href={path('about/')} aria-current={section==='about'?'page':undefined}><span aria-hidden="true">◎</span> About this field guide</a></nav><div class="sidebar-note"><span class="small-mark" aria-hidden="true">✳</span><h2>Follow your curiosity.</h2><p>Start with a problem. Explore the tools. Make your own call.</p></div><div class="sidebar-footer">Built in the open.<br/><a href="https://github.com/rainmana/awesome-rainmana" rel="noreferrer">Contribute on GitHub <Arrow/></a></div></aside><main id="main" tabindex="-1"><slot/></main></div>
+<footer class="site-footer"><span>Rainmana · An open-source field guide</span><span>Catalog CC0 · Upstream projects retain their own licenses</span></footer>
+<script src="../scripts/interaction.ts"></script>
+</body></html>

@@ -1,0 +1,6 @@
+---
+import Shell from '../layouts/Shell.astro';
+import {path} from '../lib/paths';
+Astro.response.status=404;
+---
+<Shell title="Page not found"><section class="empty-state"><p class="eyebrow">404 · PAGE NOT FOUND</p><h1>This trail ends here.</h1><p>There is no page at this address.</p><a class="button" href={path()}>Browse discoveries</a></section></Shell>

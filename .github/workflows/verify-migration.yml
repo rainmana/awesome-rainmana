@@ -48,3 +48,8 @@ jobs:
           npm ci --ignore-scripts
           npm run verify
           npm audit --audit-level=high
+      - name: Verify built discovery interface in Chromium
+        if: hashFiles('apps/web/package.json') != ''
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:browser

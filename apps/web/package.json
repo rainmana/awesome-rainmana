@@ -1,0 +1,19 @@
+{
+  "name": "@rainmana/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 WRANGLER_SEND_METRICS=false astro dev --host 0.0.0.0 --port 3000",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 WRANGLER_SEND_METRICS=false astro build",
+    "preview": "ASTRO_TELEMETRY_DISABLED=1 WRANGLER_SEND_METRICS=false astro preview --host 0.0.0.0 --port 3000",
+    "check": "ASTRO_TELEMETRY_DISABLED=1 WRANGLER_SEND_METRICS=false astro check"
+  },
+  "devDependencies": {
+    "astro": "7.4.14",
+    "@astrojs/cloudflare": "14.4.10",
+    "@astrojs/check": "0.9.12",
+    "typescript": "6.0.3",
+    "wrangler": "4.170.0"
+  }
+}

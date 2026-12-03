@@ -1,0 +1,14 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "rainmana-local-discovery",
+  "main": "@astrojs/cloudflare/entrypoints/server",
+  "compatibility_date": "2026-11-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": { "directory": "./dist/client", "binding": "ASSETS" },
+  "d1_databases": [{
+    "binding": "CATALOG_DB", "database_name": "rainmana-web-local",
+    "database_id": "00000000-0000-0000-0000-000000000000"
+  }]
+}
