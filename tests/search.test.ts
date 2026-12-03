@@ -9,12 +9,14 @@ import { buildSnapshot, FRESHNESS_MS } from '../packages/publication/src/snapsho
 import { hash } from '../packages/catalog/src/model.ts';
 import { ontology } from './classification-fixtures.ts';
 import { TIME, record } from './fixtures.ts';
+import { ftsTable } from '../packages/search/src/fts.ts';
 
 const q=(s='')=>parseQuery(new URLSearchParams(s));
 describe('bounded search inputs',()=>{
   it('quotes all input as Unicode word prefixes, never FTS operators or SQL',()=>{
     expect(matchExpression('café "OR" -foo*')).toBe('"café"* AND "OR"* AND "foo"*');
     expect(matchExpression('ＣＡＴ')).toBe('"CAT"*');expect(matchExpression('')).toBe('');
+    expect(()=>ftsTable('a; DROP TABLE catalog_rows')).toThrow();
     for(const s of ['q=***','q='+('a '.repeat(13)),'q='+'a'.repeat(257),'q=a&q=b','sort=DROP','extra=secret','language='+'a'.repeat(101)])expect(()=>q(s)).toThrow();
   });
 });
@@ -49,6 +51,21 @@ describe('public search in actual D1 FTS5',()=>{
     await expect(reader.search(q('cursor=BAD'))).rejects.toThrow('STALE_SEARCH_CURSOR');
     const forged=await cursorFor(q(), '0'.repeat(64),20);await expect(reader.search(q('cursor='+forged))).rejects.toThrow('STALE_SEARCH_CURSOR');
     expect(s.snapshotId).not.toBe('0'.repeat(64));
+  });
+  it('isolates active BM25 rankings from candidate corpus changes, even when activation fails',async()=>{
+    const active=Array.from({length:22},(_,i)=>{const r=record(i+1);r.repository.description=i<11?'alpha '.repeat(20)+'beta':'alpha '+'beta '.repeat(20);return r;});
+    const make=async(records:ReturnType<typeof record>[])=>{const ids=records.map(r=>r.repository.id);return (await buildSnapshot({state:'complete',runId:'fixture:ranking',completedAt:TIME,publicCount:ids.length,fingerprint:await hash(ids),records,observedIds:ids,restrictedIds:[],baselineIds:ids,historicalIds:ids},ontology,{languages:[],topics:[]},new Date(time))).snapshot;};
+    const snapshot=await make(active);await indexSnapshot(db,snapshot,'sample',new Date(time));await revokeIndex(db,[23]);
+    const first=(await reader.search(q('q=alpha+beta')))!;
+    const secondBefore=(await reader.search(q('q=alpha+beta&cursor='+first.next)))!;
+    const candidate=await make([...active,...Array.from({length:100},(_,i)=>{const r=record(i+23);r.repository.description='alpha';return r;})]);
+    await expect(indexSnapshot(db,candidate,'sample',new Date(time))).rejects.toThrow('SEARCH_INDEX_RESTRICTED');
+    const firstAfter=(await reader.search(q('q=alpha+beta')))!;
+    const secondAfter=(await reader.search(q('q=alpha+beta&cursor='+first.next)))!;
+    expect(firstAfter.context).toEqual(first.context);expect(firstAfter.repositories).toEqual(first.repositories);expect(secondAfter.repositories).toEqual(secondBefore.repositories);
+    expect(new Set([...first.repositories,...secondAfter.repositories].map(r=>r.id)).size).toBe(22);
+    expect(await db.prepare(`SELECT count(*) AS n FROM ${ftsTable(snapshot.snapshotId)}`).first('n')).toBe(22);
+    expect(await db.prepare(`SELECT count(*) AS n FROM ${ftsTable(candidate.snapshotId)}`).first('n')).toBe(122);
   });
   it('sorts stars, discovery and updates with stable numeric ID tie breakers',async()=>{
     await seed();const stars=(await reader.search(q('sort=stars')))!;expect(stars.repositories[0]!.id).toBe(31);

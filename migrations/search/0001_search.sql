@@ -9,7 +9,6 @@ CREATE TABLE IF NOT EXISTS catalog_rows (
   UNIQUE(snapshot_id,repository_id)
 );
 CREATE INDEX IF NOT EXISTS catalog_snapshot_rows ON catalog_rows(snapshot_id,repository_id);
-CREATE VIRTUAL TABLE IF NOT EXISTS catalog_fts USING fts5(name,description,topics,tokenize='unicode61 remove_diacritics 2');
 CREATE TABLE IF NOT EXISTS catalog_revocations (repository_id INTEGER PRIMARY KEY);
 CREATE TABLE IF NOT EXISTS catalog_head (id INTEGER PRIMARY KEY CHECK(id=1), revision INTEGER NOT NULL, epoch INTEGER NOT NULL, snapshot_id TEXT);
 INSERT INTO catalog_head(id,revision,epoch,snapshot_id) VALUES(1,0,0,NULL) ON CONFLICT DO NOTHING;

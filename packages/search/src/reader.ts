@@ -4,6 +4,7 @@ import { publicRepositorySchema } from '../../publication/src/snapshot.ts';
 import type { PublicRepository } from '../../publication/src/snapshot.ts';
 import { cursorFor, matchExpression, PAGE_SIZE, querySchema, readCursor } from './query.ts';
 import type { SearchQuery } from './query.ts';
+import { ftsTable } from './fts.ts';
 
 export type CatalogContext = { snapshot_id:string; revision:number; epoch:number; kind:'catalog'|'sample'; expected_count:number; source_at:number; expires_at:number };
 export type Facet = { label:string; count:number };
@@ -34,17 +35,18 @@ export class CatalogReader {
   async search(value:SearchQuery):Promise<Results|null> {
     const query=querySchema.parse(value); const context=await this.context(); if (!context) return null;
     const offset=await readCursor(query,context.snapshot_id); const match=matchExpression(query.q);
-    const from=`catalog_rows r${match?' JOIN catalog_fts ON catalog_fts.rowid=r.row_id':''}`;
+    const fts=ftsTable(context.snapshot_id);
+    const from=`catalog_rows r${match?` JOIN ${fts} ON ${fts}.rowid=r.row_id`:''}`;
     const filter=(omit?:'language'|'topic') => {
       const clauses=['r.snapshot_id=?']; const params: (string|number)[]=[context.snapshot_id];
-      if (match) { clauses.push('catalog_fts MATCH ?'); params.push(match); }
+      if (match) { clauses.push(`${fts} MATCH ?`); params.push(match); }
       if (query.language && omit!=='language') { clauses.push("coalesce(r.language,'Unknown')=?"); params.push(query.language); }
       if (query.topic && omit!=='topic') { clauses.push('EXISTS(SELECT 1 FROM json_each(r.topics_json) WHERE value=?)'); params.push(query.topic); }
       if (query.archived==='active') clauses.push('coalesce(r.archived,0)=0');
       return {sql:clauses.join(' AND '),params};
     };
     const all=filter(); const language=filter('language'); const topic=filter('topic');
-    const sort={ relevance:`CASE WHEN r.name=? OR r.short_name=? THEN 0 ELSE 1 END,${match?'bm25(catalog_fts,8.0,1.0,3.0),':''}coalesce(r.discovered_at,0) DESC,r.repository_id`,
+    const sort={ relevance:`CASE WHEN r.name=? OR r.short_name=? THEN 0 ELSE 1 END,${match?`bm25(${fts},8.0,1.0,3.0),`:''}coalesce(r.discovered_at,0) DESC,r.repository_id`,
       newest:'coalesce(r.discovered_at,0) DESC,r.repository_id', updated:'coalesce(r.updated_at,0) DESC,r.repository_id',stars:'coalesce(r.stars,-1) DESC,r.repository_id' }[query.sort];
     const rows=this.db.prepare(`SELECT r.repository_id,r.record_json,r.record_hash FROM ${from} WHERE ${all.sql} ORDER BY ${sort} LIMIT ? OFFSET ?`)
       .bind(...all.params,...(query.sort==='relevance'?[query.q.toLowerCase(),query.q.toLowerCase()]:[]),PAGE_SIZE,offset);
