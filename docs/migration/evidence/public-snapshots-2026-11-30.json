@@ -1,0 +1,213 @@
+{
+  "successfulRehearsal": {
+    "executedAt": "2026-12-01T05:35:30.076Z",
+    "mode": "local_simulation",
+    "source": {
+      "kind": "github_public_stars",
+      "runId": "github:a3817bbc-486e-4236-804f-aca71ee02342",
+      "completedAt": "2026-12-01T01:43:34.408Z"
+    },
+    "snapshotId": "51f0b4811cf31c6888f717d2e8c80e18648a1c156a827788089a7db4aa20ff2b",
+    "manifestHash": "35e941c9d685927b0c23efd3025b12cdf11b4fe33ec39f3dfd3be8a5aa340fe7",
+    "coverage": {
+      "baseline": 3781,
+      "historical": 3781,
+      "eligible": 3781,
+      "restricted": 0,
+      "unexplained": 0
+    },
+    "artifacts": [
+      {
+        "path": "catalog.v1.json",
+        "bytes": 2875800,
+        "sha256": "0bb14b218def7b0937460a086aa05b2e8e6fff33209cb18db99af2dc7f7500d1"
+      },
+      {
+        "path": "catalog.v1.ndjson",
+        "bytes": 2901527,
+        "sha256": "481e205d36108dc4816699b2ac60a77e83b0693f67cd293768205b97c7231235"
+      },
+      {
+        "path": "README.md",
+        "bytes": 606191,
+        "sha256": "f2d9e045177fe7979aad132ae7d2de5bc283bd3e871ea0a4a244b392629685ce"
+      },
+      {
+        "path": "topics.md",
+        "bytes": 4925405,
+        "sha256": "4f1ff152aefd867687fa44ee54055ee93fc11f180456003610b56cf83a18fe39"
+      },
+      {
+        "path": "REPO_CATEGORIES.md",
+        "bytes": 597107,
+        "sha256": "a3e7af5b846c7ff7722d2a9822f217964937ce2173e7d5817b27e339fb89c5c6"
+      },
+      {
+        "path": "stats.json",
+        "bytes": 285409,
+        "sha256": "23ea521fd692dc5440d3c675e39601d861aee236631d73fc98aa4260595584f8"
+      },
+      {
+        "path": "feed.json",
+        "bytes": 14205,
+        "sha256": "190e3a8b544d1681c07b4f007e1b31424ef7c6eeba5ef1c529b6677a50d9a7ac"
+      },
+      {
+        "path": "rss.xml",
+        "bytes": 17316,
+        "sha256": "41e9871669f982bb2df6a5fbdd506f8cc985589fb05600f654d3348252724772"
+      },
+      {
+        "path": "atom.xml",
+        "bytes": 18601,
+        "sha256": "549069b960974623b774284b1197ebf5a922883dd200018bf0f76aea3af69a5a"
+      }
+    ],
+    "totalBytes": 12241561,
+    "status": {
+      "mode": "local_simulation",
+      "head": {
+        "revision": 1,
+        "snapshot_id": "51f0b4811cf31c6888f717d2e8c80e18648a1c156a827788089a7db4aa20ff2b"
+      },
+      "readable": true,
+      "candidates": [
+        {
+          "state": "ready",
+          "count": 1
+        }
+      ],
+      "targets": [
+        {
+          "target": "github_dry_run",
+          "state": "verified",
+          "count": 1
+        },
+        {
+          "target": "website_dry_run",
+          "state": "verified",
+          "count": 1
+        }
+      ]
+    },
+    "providerCalls": 0,
+    "publicUploads": 0,
+    "dataPullRequests": 0,
+    "deployed": false,
+    "rendererNote": "Initial local rehearsal before the independently reviewed RSS escaping correction; preserved as historical evidence, not an active release."
+  },
+  "latestCapture": {
+    "runId": "github:30d1af1e-e0b4-478b-8fdf-d0c885d7c55c",
+    "completedAt": "2026-12-01T05:35:58.955Z",
+    "records": 3780,
+    "excludedNonpublicRows": 8,
+    "unresolvedMissing": 1
+  },
+  "failureRehearsal": {
+    "error": "UNEXPLAINED_DISCOVERY_LOSS",
+    "pointerPreserved": true,
+    "missingIdentityHttpStatus": 404,
+    "disposition": "unresolved",
+    "currentBundleWithdrawn": true,
+    "identityDetailsOmitted": true
+  },
+  "currentLocalStatus": {
+    "mode": "local_simulation",
+    "head": {
+      "revision": 1,
+      "snapshot_id": "51f0b4811cf31c6888f717d2e8c80e18648a1c156a827788089a7db4aa20ff2b"
+    },
+    "readable": false,
+    "candidates": [
+      {
+        "state": "ready",
+        "count": 1
+      }
+    ],
+    "targets": [
+      {
+        "target": "github_dry_run",
+        "state": "verified",
+        "count": 1
+      },
+      {
+        "target": "website_dry_run",
+        "state": "verified",
+        "count": 1
+      }
+    ]
+  },
+  "validation": {
+    "typescriptTests": 136,
+    "testFiles": 12,
+    "pythonTests": 9,
+    "baselineReproduction": "passed",
+    "dependencyVulnerabilities": 0,
+    "independentReview": "see final PR head"
+  },
+  "limitations": [
+    "All target receipts are local simulations, not GitHub publication or website deployment.",
+    "A missing identity returning 404 remains unresolved; the newer capture is quarantined and the older local bundle is withheld from guarded reads.",
+    "No raw catalog data is committed by this code PR. Original production files and workflows are unchanged.",
+    "No real human classification labels or generated descriptions are published."
+  ],
+  "finalRendererVerification": {
+    "executedAt": "2026-12-01T05:47:52.936Z",
+    "inputSnapshotId": "51f0b4811cf31c6888f717d2e8c80e18648a1c156a827788089a7db4aa20ff2b",
+    "mode": "offline_render_of_withheld_historical_input",
+    "manifestHash": "ce169b630cab2f1b8aaf5619938a317e125b2aa50b77d82d0b0c4911eadfc102",
+    "artifacts": [
+      {
+        "path": "catalog.v1.json",
+        "bytes": 2875800,
+        "sha256": "0bb14b218def7b0937460a086aa05b2e8e6fff33209cb18db99af2dc7f7500d1"
+      },
+      {
+        "path": "catalog.v1.ndjson",
+        "bytes": 2901527,
+        "sha256": "481e205d36108dc4816699b2ac60a77e83b0693f67cd293768205b97c7231235"
+      },
+      {
+        "path": "README.md",
+        "bytes": 606191,
+        "sha256": "f2d9e045177fe7979aad132ae7d2de5bc283bd3e871ea0a4a244b392629685ce"
+      },
+      {
+        "path": "topics.md",
+        "bytes": 4925405,
+        "sha256": "4f1ff152aefd867687fa44ee54055ee93fc11f180456003610b56cf83a18fe39"
+      },
+      {
+        "path": "REPO_CATEGORIES.md",
+        "bytes": 597107,
+        "sha256": "a3e7af5b846c7ff7722d2a9822f217964937ce2173e7d5817b27e339fb89c5c6"
+      },
+      {
+        "path": "stats.json",
+        "bytes": 285409,
+        "sha256": "23ea521fd692dc5440d3c675e39601d861aee236631d73fc98aa4260595584f8"
+      },
+      {
+        "path": "feed.json",
+        "bytes": 14205,
+        "sha256": "190e3a8b544d1681c07b4f007e1b31424ef7c6eeba5ef1c529b6677a50d9a7ac"
+      },
+      {
+        "path": "rss.xml",
+        "bytes": 17345,
+        "sha256": "efb738ebfc23740e801fb1d841d3e9026852dc48f2b9475769589928230cc229"
+      },
+      {
+        "path": "atom.xml",
+        "bytes": 18601,
+        "sha256": "549069b960974623b774284b1197ebf5a922883dd200018bf0f76aea3af69a5a"
+      }
+    ],
+    "totalBytes": 12241590,
+    "rssItems": 50,
+    "renderableHtmlTags": 0,
+    "publiclyEligible": false,
+    "activationAttempted": false,
+    "artifactDirectoryWritten": false
+  }
+}

@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit",
     "build": "node scripts/build-worker.mjs",
     "test": "vitest run",
-    "verify": "npm run typecheck && npm run build && npm run ontology:check && npm test",
+    "verify": "npm run typecheck && npm run build && npm run ontology:check && npm run snapshots:check && npm test",
     "import:legacy": "node scripts/shadow.ts import",
     "sync:shadow": "node --use-env-proxy scripts/shadow.ts sync",
     "shadow:status": "node scripts/shadow.ts status",
@@ -21,7 +21,11 @@
     "evaluation:score": "node scripts/evaluate.ts score",
     "evaluation:labeler": "node scripts/labeling-page.ts",
     "evidence:pilot": "node --use-env-proxy scripts/evidence.ts pilot",
-    "enrichment:status": "node scripts/evidence.ts status"
+    "enrichment:status": "node scripts/evidence.ts status",
+    "snapshots:schemas": "node scripts/snapshots.ts schemas",
+    "snapshots:check": "node scripts/snapshots.ts check",
+    "snapshots:rehearse": "node scripts/snapshots.ts rehearse",
+    "snapshots:status": "node scripts/snapshots.ts status"
   },
   "dependencies": {
     "zod": "4.6.7"
