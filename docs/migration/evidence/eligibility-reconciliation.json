@@ -1,0 +1,89 @@
+{
+  "executedAt": "2026-12-03T06:59:42.903518+00:00",
+  "mode": "local_eligibility_investigation",
+  "baseCommit": "e22c3b8d671a950828befab1070d3fe5bb4dc84c",
+  "node": "v24.22.3",
+  "source": {
+    "completedAt": "2026-12-03T06:41:43.244Z",
+    "publicCount": 3780,
+    "historicalDiscoveries": 3782,
+    "pages": 38,
+    "excludedRows": 8,
+    "newDiscoveries": 1,
+    "unexplainedAbsences": 2,
+    "knownRestrictionCountAmongMissing": 0
+  },
+  "check": {
+    "mode": "local_eligibility_review",
+    "createdAt": "2026-12-03T06:59:15.861Z",
+    "sourceFresh": true,
+    "publicCount": 3780,
+    "historicalCount": 3782,
+    "unresolved": 2,
+    "heldObserved": 0,
+    "outcomes": {
+      "unavailable": 2
+    },
+    "decisions": "not_recorded",
+    "publication": "disabled",
+    "requiresHumanDisposition": true,
+    "privatePacketWritten": true,
+    "networkProbeLimit": 20,
+    "hostedWrites": 0
+  },
+  "privatePackets": {
+    "permissions": "0600",
+    "identitiesOmittedFromPublicReceipt": true,
+    "sourceKeysAndPrivateHashesOmitted": true
+  },
+  "guards": {
+    "publicationPointerRevision": 1,
+    "historicalPointerRetained": true,
+    "publicExportReadable": false,
+    "realSearchReadable": false,
+    "realSearchProjects": 0,
+    "protectiveHolds": 2,
+    "sourceDispositionsChanged": false,
+    "humanDecisionsRecorded": false
+  },
+  "verification": {
+    "npm_run_verify": "passed",
+    "typescriptTests": 168,
+    "typescriptTestFiles": 14,
+    "eligibilityTests": 20,
+    "browserTests": 13,
+    "browserFailures": 0,
+    "pythonPreservationTests": 9,
+    "baselineReproduction": "passed",
+    "originalSevenFilesUnchanged": true,
+    "npmAuditVulnerabilities": 0,
+    "astroErrors": 0,
+    "astroWarnings": 0,
+    "gitDiffCheck": "passed"
+  },
+  "hostedWrites": 0,
+  "paidProviderCalls": 0,
+  "deployed": false,
+  "pending": [
+    "independent GitHub Codex review and CI on final PR head",
+    "maintainer merge review",
+    "private investigation of both unresolved 404s",
+    "authenticated operator workflow and human dispositions",
+    "explicitly authorized hold release with current-source revalidation",
+    "resumable bounded probe backfill",
+    "hosted revocation propagation and publication approval"
+  ],
+  "files": {
+    "migrations/eligibility/0001_eligibility.sql": "fc2780897770dc01c91f7cb3aa4c73f735ee16e524f57a0c693887d9bcffe2e8",
+    "package.json": "d35e6a9b8f56f99fdf8e065ed0d7b80386bbfb9f91e28fd5a5852b9563e89236",
+    "packages/eligibility/src/files.ts": "69a4fb0ed620e248b1b09709174d3c32379ee5e3464fdc4883745ba47788e757",
+    "packages/eligibility/src/probe.ts": "e594184e631f865f572095f49145018d76abe93b94f07b6f0e69027b207133cf",
+    "packages/eligibility/src/review.ts": "a93bfbaf936fe267da139a30528e8b322e59ce8e178d4258796f9667cac137ed",
+    "packages/eligibility/src/source.ts": "c504400d55287f60750c5fdebfe72e37c8196c7834409e052f5fa19c381bf25d",
+    "scripts/eligibility.ts": "635504fcac5e32f8346e6b48817315c33edcc087a8d914b1bbdc491027086f98",
+    "scripts/local-eligibility.ts": "fe635dc11290147f9b7b5e4464626162fda718ea7c984f72bfc2ebde5702c907",
+    "scripts/search.ts": "6117c8381d3eab93ab4d8ef4f3d325f4db8f63c7c5f27b344ee99a18393eff89",
+    "scripts/snapshots.ts": "a3d679c3ffba33d2ed1374a801f44a41b2556a66fe8e130964b4a673d73733a1",
+    "tests/eligibility.test.ts": "bb200ac5efc73182e645c22ce206f4c81c8957aba8a1d5133d5c36dbb56d8b9a"
+  }
+}

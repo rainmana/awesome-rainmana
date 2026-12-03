@@ -21,6 +21,8 @@
     "web:sample:preview": "RAINMANA_DATA_MODE=sample npm run web:preview",
     "web:index": "node scripts/search.ts catalog",
     "web:status": "node scripts/search.ts status",
+    "eligibility:check": "node --use-env-proxy scripts/eligibility.ts check",
+    "eligibility:status": "node scripts/eligibility.ts status",
     "test:browser": "playwright test",
     "import:legacy": "node scripts/shadow.ts import",
     "sync:shadow": "node --use-env-proxy scripts/shadow.ts sync",
