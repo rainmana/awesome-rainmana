@@ -1,0 +1,38 @@
+---
+import Arrow from '../components/Arrow.astro';
+import Shell from '../layouts/Shell.astro';
+import Unavailable from '../components/Unavailable.astro';
+import { path, href, number } from '../lib/paths';
+import { parseQuery } from '../../../../packages/search/src/query';
+import type { SearchQuery } from '../../../../packages/search/src/query';
+import type { Results } from '../../../../packages/search/src/reader';
+const params=Astro.url.searchParams;
+let results:Results|null=null; let error=''; let query:SearchQuery|undefined;
+try { query=parseQuery(params); } catch { error='That search could not be read. Use up to 12 words and choose filters from the options below.'; Astro.response.status=400; }
+if(query)try { results=await Astro.locals.catalog.search(query); }catch(e){if(e instanceof Error&&e.message==='STALE_SEARCH_CURSOR'){error='This page link has expired. Start from the first page to see the current results.';Astro.response.status=409;}else throw e;}
+if(!results&&!error) Astro.response.status=503;
+if(results) Astro.locals.guard=results.context;
+const sample=(results?.context??Astro.locals.catalogContext)?.kind==='sample';
+const selected=(key:string)=>params.get(key)??'';
+const languages=results?.languages??[]; const topics=results?.topics??[];
+const clipped=(s:string|null)=>!s?'No upstream description available.':s.length>220?s.slice(0,217)+'…':s;
+---
+<Shell title="Browse discoveries" section={selected('sort')==='newest'?'recent':'browse'} sample={sample}>
+{!results&&!error?<Unavailable/>:<>
+<section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><p class="eyebrow">THE OPEN-SOURCE FIELD GUIDE</p><h1 id="hero-title">Good tools,<br/><em>worth finding.</em></h1><p>A place to explore curious projects and useful ideas.<br class="wide-only"/> Follow a thread. Find your next tool.</p><div class="hero-meta"><span class="live-dot" aria-hidden="true"></span>{results?`${results.context.expected_count.toLocaleString()} ${sample?'sample projects':'discoveries'}`:'Explore the catalog'}<span aria-hidden="true">/</span><span>Always open source</span></div></div><img class="hero-art" src={path('field-lines.svg')} alt="" width="320" height="220"/></section>
+<section class="discovery" aria-labelledby="browse-title">
+<div class="section-heading"><div><p class="eyebrow muted">FIND YOUR NEXT THREAD</p><h2 id="browse-title">Browse discoveries</h2></div><span class="shortcut" aria-hidden="true">Press <kbd>/</kbd> to search</span></div>
+{error&&<div class="notice error" role="alert"><h3>Let’s try that again</h3><p>{error}</p><a href={Astro.response.status===409?href(params,{cursor:null}):path()}>Restart search →</a></div>}
+<form class="search-form" action={path()} method="get" role="search" aria-label="Search discoveries">
+<div class="search-line"><label class="sr-only" for="search">Search projects</label><span aria-hidden="true">⌕</span><input id="search" name="q" type="search" maxlength="256" placeholder="Search projects, ideas, or a problem to solve…" value={selected('q')} autocomplete="off"/><button type="submit" class="button">Search <span aria-hidden="true">→</span></button></div>
+<div class="filter-row"><div class="filter"><label for="language">Language</label><select id="language" name="language"><option value="">All languages</option>{selected('language')&&!languages.some(f=>f.label===selected('language'))&&<option selected value={selected('language')}>{selected('language')}</option>}{languages.map(f=><option selected={selected('language')===f.label} value={f.label}>{f.label} ({f.count})</option>)}</select></div>
+<div class="filter"><label for="topic">Topic</label><select id="topic" name="topic"><option value="">All topics</option>{selected('topic')&&!topics.some(f=>f.label===selected('topic'))&&<option selected value={selected('topic')}>{selected('topic')}</option>}{topics.map(f=><option selected={selected('topic')===f.label} value={f.label}>{f.label} ({f.count})</option>)}</select></div>
+<div class="filter"><label for="archived">Activity</label><select id="archived" name="archived"><option value="all" selected={selected('archived')!=='active'}>Include archived</option><option value="active" selected={selected('archived')==='active'}>Hide archived</option></select></div>
+<div class="filter"><label for="sort">Sort by</label><select id="sort" name="sort">{[['relevance','Best match'],['newest','Recently discovered'],['updated','Recently updated'],['stars','Most GitHub stars']].map(([value,label])=><option value={value} selected={(selected('sort')||'relevance')===value}>{label}</option>)}</select></div><button class="filter-submit" type="submit">Apply filters</button></div>
+</form>
+{results&&<><div class="results-heading"><p><strong>{results.total.toLocaleString()}</strong> {results.total===1?'project':'projects'}{selected('q')&&<> matching <strong>“{selected('q')}”</strong></>}</p><a href={path()}>Reset filters</a></div>
+{results.repositories.length===0?<div class="empty-state"><span class="empty-symbol" aria-hidden="true">⌕</span><h3>No discoveries on this trail yet.</h3><p>Try fewer words or a different language or topic.</p><a class="button secondary" href={path()}>Explore all projects</a></div>:<ol class="project-list" start={results.offset+1}>{results.repositories.map(r=><li class="project-row"><div class={`project-icon lang-${(r.language??'other').toLowerCase()}`} aria-hidden="true">{r.fullName.split('/')[1]!.slice(0,2).toUpperCase()}</div><div class="project-copy"><div class="project-title"><h3><a href={path(`repositories/${r.id}/`)}><span class="owner">{r.fullName.split('/')[0]} / </span>{r.fullName.split('/')[1]}</a></h3>{r.archived&&<span class="archive-badge">Archived</span>}</div><p>{clipped(r.description.text)}</p><div class="project-meta"><span class="language"><span class={`language-dot lang-${(r.language??'other').toLowerCase()}`} aria-hidden="true"></span>{r.language??'Language unknown'}</span><span title="GitHub stars indicate attention, not a recommendation"><span aria-hidden="true">☆ </span>{number(r.stars)}<span class="sr-only"> GitHub stars</span></span>{r.topics.slice(0,3).map(t=><a class="topic" href={href(new URLSearchParams(),{topic:t})}>{t}</a>)}</div></div><a class="project-open" href={path(`repositories/${r.id}/`)} aria-label={`View ${r.fullName} details`}><Arrow/></a></li>)}</ol>}
+<div class="results-footer"><span>Showing {results.total===0?0:results.offset+1}–{Math.min(results.offset+results.repositories.length,results.total)} of {results.total} {sample?'sample projects':'projects'}</span><nav class="pagination" aria-label="Search pages">{results.previous&&<a class="button secondary" href={href(params,{cursor:results.previous})}>← Previous</a>}{results.next&&<a class="button secondary" href={href(params,{cursor:results.next})}>Next page →</a>}</nav></div>
+<p class="catalog-note"><span aria-hidden="true">◎</span> Discovery is a starting point. A star means “interesting,” not tested or recommended. <a href={path('about/')}>How this works →</a></p></>}
+</section></>}
+</Shell>

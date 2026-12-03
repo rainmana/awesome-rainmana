@@ -1,0 +1,111 @@
+{
+  "executedAt": "2026-12-03T05:00:38.525679+00:00",
+  "mode": "local_only_fictional_catalog",
+  "baseCommit": "559153915e0b17eea22bf49761e9045ad1e7a4d3",
+  "node": "v24.22.3",
+  "browser": "Chromium 156.0.8078.79 built on Debian GNU/Linux 13 (trixie)",
+  "checks": {
+    "npm_run_verify": "passed",
+    "typescriptTests": 147,
+    "typescriptTestFiles": 13,
+    "searchTests": 11,
+    "astroCheck": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "cloudflareSsrBuild": "passed",
+    "pythonPreservationTests": 9,
+    "baselineReproduction": "passed",
+    "originalSevenFilesUnchanged": true,
+    "npmAuditVulnerabilities": 0,
+    "browser": {
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0,
+      "durationMs": 24588.446,
+      "widths": [
+        320,
+        768,
+        1440
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "axeTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "violations": 0,
+      "coverage": [
+        "shareable native GET search and filters",
+        "snapshot cursor pagination",
+        "repository details",
+        "keyboard and theme persistence",
+        "JavaScript disabled",
+        "responsive overflow",
+        "empty and error states",
+        "HTTP read-only/CSP/no-store",
+        "revoked and expired data returns 503",
+        "upstream markup escaped",
+        "private-field canary fails closed"
+      ]
+    }
+  },
+  "realCatalog": {
+    "readable": false,
+    "indexedProjects": 0,
+    "indexAttempt": "ELIGIBLE_RELEASE_REQUIRED",
+    "unresolved404HoldPreserved": true
+  },
+  "sampleProjects": 32,
+  "hostedWrites": 0,
+  "paidProviderCalls": 0,
+  "deployed": false,
+  "pending": [
+    "independent GitHub Codex review and CI on final PR head",
+    "maintainer merge review",
+    "human screen-reader review",
+    "30-query human relevance judgments",
+    "full-corpus load/p95 and mobile Lighthouse",
+    "hosted ongoing revocation propagation and rollback",
+    "approved host, canonical URLs and feeds"
+  ],
+  "files": {
+    ".github/workflows/verify-migration.yml": "751cda0d2ec758acfdbb7c5cf38a83400f2ed4d9aa5090453f507ba243ebc7e1",
+    "apps/web/astro.config.mjs": "f1df85565ad2667a5cb8ae4ec79afd04f5a6e28c20ca53bd9e7517d80a179366",
+    "apps/web/package.json": "603013b47c23cf524e061527f9fd866bcbcaa7577508e2ea57300173de873115",
+    "apps/web/public/field-lines.svg": "97f69811fa34d89407d134e8a241f74d0d1bae336675571b0cb5255faa69399f",
+    "apps/web/public/rainmana-mark.svg": "bbce0b6a9d892e02ca912a66ca7737d79455be53bf1c97905281cb1a28649238",
+    "apps/web/src/components/Arrow.astro": "0fa3c6bb1dcb24c6cd58034c5ffcbc1a755770ce8fe7847271d18633fa92e399",
+    "apps/web/src/components/Unavailable.astro": "eb2150694bbcc97b9a31d5a4f684b2957140a2ca031852f961257094c20bbdb9",
+    "apps/web/src/env.d.ts": "8ec8a365d3c5f4b25222093b1d7b56ab6b457979d428551730353f8a204102d0",
+    "apps/web/src/layouts/Shell.astro": "28ea714b6fa46c5daa69e0481068d982872308e63f613812accbbc93138bc7ee",
+    "apps/web/src/lib/paths.ts": "c9361abc06f7b75527c1dd2225f70545cde45d0ff7121158ebee0d591f5dfa56",
+    "apps/web/src/middleware.ts": "a4eaa9919879d59df04427bf7f611b1d43e6429c87b91a73edba5d325f2ad1ad",
+    "apps/web/src/pages/404.astro": "350d08a52857325084634c630a9221255d01ff5b6e08872073a27aba44f13801",
+    "apps/web/src/pages/about.astro": "f26fe308280515a5e0abb9e39faec67ea0597a4c726c57085bb5ee382a9ea669",
+    "apps/web/src/pages/index.astro": "bd9ed3df2b39273edf9a0632fd65444c1dada585f870efabb05bf3d6e700ff7a",
+    "apps/web/src/pages/repositories/[id].astro": "62f2b9ab3ff6b4cddbe8f7527288bc604a1af4fc11218631a5feae54b917c503",
+    "apps/web/src/scripts/interaction.ts": "ffacac1eff0b3ba963695bc0dc62f1b8a36d8c45ca3ac94cc2f84dc503a413ee",
+    "apps/web/src/styles/site.css": "31e4896df8b2eb9dd2df46e9df4d38d0f3025e450cb2a246864ff6140940d470",
+    "apps/web/src/styles/tokens.css": "cc6560cb540c5e001c55bb00ff2a987f87b1ccde42245acf79657d8b51b131d3",
+    "apps/web/tsconfig.json": "e8492db835b96e25550a0a7715d68730087560604cd824d5be2ff097ebe6d8c1",
+    "apps/web/wrangler.jsonc": "08fb27f37136e4954d7bd1f839165ab4f74c0c067756e97cac36511196c6e286",
+    "migrations/search/0001_search.sql": "faad97799610c03ce48b804fe310112eac0e12ed6b6e0c3c89ecac7d097dc6fd",
+    "package-lock.json": "25edbf05ae332cb7942ee28635b776fa9e7776bf86adae37a6a609a78283bc61",
+    "package.json": "9452f11b9ea8f7345f516fc786d57757cf83ee412c046398a27cb187187d85fe",
+    "packages/search/src/indexer.ts": "ef14d0fd4148e02bdb566b335d3b0e34d9fcb1d40baeb2df0a1fba47d264e0e6",
+    "packages/search/src/query.ts": "3dde07e4abb8a54c8a85eb7b33ba1f8193f605d13c314aa52a1278a687d03bd1",
+    "packages/search/src/reader.ts": "2aa0574884cf02a78d45234fb0d38f88b916c206c430f1a7b15a4bbbcedec17a",
+    "packages/search/src/sample.ts": "6a16bed18f9a2b5f0ebc19856354a5a652d2df95fc9df03ed40af77cb65ef1dc",
+    "playwright.config.ts": "8f27e98a72877574ca448faa7ec1063440494c6091e86ff0d8c09b5d98c59f83",
+    "scripts/local-search.ts": "80b421f84d85a271efdcd7dd05e4606302f31efd564d83566348ce0cdd5a1d1d",
+    "scripts/search.ts": "7fdb76ee2b7c2be01a9e86fb8f7bf7ce39fdca555438f9bb6f28c56a34e0ecff",
+    "tests/browser/discovery.spec.ts": "fc804b7123274462dcd2219aa4b4632e962be3569e0b5794dfbd0055e11fae74",
+    "tests/search.test.ts": "59b8304786c4f42af8e3392ebadd001bbf806da1ec6b4c5335f23ab70bec992a"
+  }
+}

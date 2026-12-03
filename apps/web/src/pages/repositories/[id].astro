@@ -1,0 +1,15 @@
+---
+import Arrow from '../../components/Arrow.astro';
+import Shell from '../../layouts/Shell.astro';
+import Unavailable from '../../components/Unavailable.astro';
+import { path, href, number, date } from '../../lib/paths';
+const id=Astro.params.id??'';
+const result=/^[1-9]\d{0,15}$/.test(id)?await Astro.locals.catalog.detail(Number(id)):null;
+const context=result?.context??await Astro.locals.catalog.context();
+if(!context) Astro.response.status=503; else if(!result) Astro.response.status=404;
+if(context) Astro.locals.guard=context;
+const r=result?.repository;const sample=context?.kind==='sample';
+---
+<Shell title={r?.fullName??'Project unavailable'} sample={sample}>
+{!context?<Unavailable/>:!r?<section class="empty-state"><p class="eyebrow">404 · PROJECT NOT FOUND</p><h1>This trail ends here.</h1><p>This project is not in the current catalog.</p><a class="button" href={path()}>Browse discoveries</a></section>:<article class="detail"><a class="back-link" href={path()}>← All discoveries</a><div class="detail-heading"><div class="project-icon large" aria-hidden="true">{r.fullName.split('/')[1]!.slice(0,2).toUpperCase()}</div><p class="eyebrow muted">{sample?'FICTIONAL SAMPLE PROJECT':'OPEN-SOURCE DISCOVERY'}</p><h1><span class="detail-owner">{r.fullName.split('/')[0]} /</span>{r.fullName.split('/')[1]}</h1><div class="detail-badges"><span class="status-badge">Discovered</span>{r.archived&&<span class="archive-badge">Archived</span>}<span>Classification pending</span></div></div><p class="detail-description">{r.description.text??'No upstream description available.'}</p><p class="source-label">{sample?'Fictional description for interface testing.':'Description provided by the upstream project.'}</p><div class="detail-actions">{!sample&&<a class="button" href={r.url} rel="noreferrer">Explore on GitHub <Arrow/></a>}<a class="button secondary" href={href(new URLSearchParams(),{language:r.language??'Unknown'})}>More in {r.language??'this language'}</a></div><dl class="facts"><div><dt>Language</dt><dd>{r.language??'Unknown'}</dd></div><div><dt>GitHub stars</dt><dd>{number(r.stars)}</dd></div><div><dt>Forks</dt><dd>{number(r.forks)}</dd></div><div><dt>License</dt><dd>{r.licenseSpdx??'Not specified'}</dd></div><div><dt>Discovered</dt><dd>{date(r.discovery.starredAt)}</dd></div><div><dt>Last updated</dt><dd>{date(r.updatedAt)}</dd></div></dl><section class="detail-section"><h2>Follow a related thread</h2><div class="topic-list">{r.topics.length?r.topics.map(t=><a class="topic" href={href(new URLSearchParams(),{topic:t})}>{t}</a>):<p>No upstream topics available.</p>}</div></section><div class="notice"><h2>A discovery, with context.</h2><p>This project has not been assigned a personal recommendation or tested status. GitHub stars measure attention. Check the project’s documentation, maintenance, and license before depending on it.</p><a href={path('about/')}>Read the field guide’s principles →</a></div><p class="source-label">{sample?'Sample generated':'Public metadata checked'} {date(r.observedAt)} · {sample?'Fictional statistics':'Source: GitHub'}</p></article>}
+</Shell>

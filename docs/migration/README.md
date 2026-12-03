@@ -2,7 +2,7 @@
 
 **Status: audit complete; the maintainer authorized isolated implementation after review. Production cutover and paid-provider activation remain unapproved.**
 
-The [governance bootstrap](GOVERNANCE.md), [isolated ingestion/import runbook](INGESTION.md), [ontology/evaluation runbook](ONTOLOGY.md), [README/enrichment runbook](ENRICHMENT.md) and [local snapshot/export runbook](SNAPSHOTS.md) describe subsequent implementation and evidence. The baseline below remains an immutable audit checkpoint. The maintainer merged PRs #1–#6; PR #4 integrated the reviewed foundation after the earlier stack merge order left it outside master. Public snapshot/export development continues from merged master on a separate branch.
+The [governance bootstrap](GOVERNANCE.md), [isolated ingestion/import runbook](INGESTION.md), [ontology/evaluation runbook](ONTOLOGY.md), [README/enrichment runbook](ENRICHMENT.md), [local snapshot/export runbook](SNAPSHOTS.md) and [discovery interface runbook](DISCOVERY.md) describe subsequent implementation and evidence. The baseline below remains an immutable audit checkpoint. The maintainer merged PRs #1–#7; PR #4 integrated the reviewed foundation after the earlier stack merge order left it outside master. Read-only discovery development continues from merged master on a separate branch.
 
 Audit date: November 29, 2026 (America/Boise). Machine evidence uses UTC on November 30.
 Baseline: [`f38425036651bb04fabdf39d94c243032552cab1`](https://github.com/rainmana/awesome-rainmana/commit/f38425036651bb04fabdf39d94c243032552cab1).
