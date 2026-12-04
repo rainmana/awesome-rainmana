@@ -1,0 +1,90 @@
+{
+  "executedAt": "2026-12-04T00:51:35.566425+00:00",
+  "mode": "local_authenticated_review_with_fictional_signed_identities",
+  "baseCommit": "a8e677d601440da450dd52121cf58022e568e518",
+  "node": "v24.22.3",
+  "authentication": {
+    "jwtLibrary": "jose@6.2.19",
+    "algorithm": "RS256",
+    "ephemeralFixtureKeys": true,
+    "realAccessApplicationConfigured": false,
+    "realMaintainerCredentialsUsed": false
+  },
+  "verification": {
+    "npm_run_verify": "passed",
+    "typescriptTests": 181,
+    "typescriptTestFiles": 15,
+    "adminTests": 12,
+    "browserTests": 22,
+    "adminBrowserTests": 9,
+    "browserFailures": 0,
+    "browserSkipped": 0,
+    "browserDurationMs": 39847.89,
+    "pythonPreservationTests": 9,
+    "baselineReproduction": "passed",
+    "originalSevenFilesUnchanged": true,
+    "npmAuditVulnerabilities": 0,
+    "astroErrors": 0,
+    "astroWarnings": 0,
+    "gitDiffCheck": "passed"
+  },
+  "browser": {
+    "widths": [
+      320,
+      768,
+      1440
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "axeViolations": 0,
+    "noJavaScriptDecisionFlow": "passed",
+    "privateTextEscaping": "passed",
+    "staleEvidenceRejection": "passed",
+    "unauthenticatedCaseRejection": "passed"
+  },
+  "failureEvidence": {
+    "browserOriginRegression": {
+      "before": "Chromium sends Origin null for a native form with no-referrer; the exact-Origin CSRF guard rejected it",
+      "after": "same-origin referrer policy preserves same-origin form submission and suppresses external referrers; native flow passes"
+    },
+    "auditFailureRollback": "A rejected audit insert retains the unused confirmation and leaves no decision head; retry succeeds after failure is removed",
+    "concurrentDecisions": "One conflicting revision succeeds; duplicate confirmation returns its original receipt without rolling back a later head"
+  },
+  "realLocalState": {
+    "adminSchemaPrepared": true,
+    "recordedHumanDecisions": 0,
+    "publicExportReadable": false,
+    "realSearchReadable": false,
+    "realSearchProjects": 0,
+    "upstreamProbesRerun": false,
+    "historicalEligibilityHoldsPreserved": true
+  },
+  "hostedWrites": 0,
+  "paidProviderCalls": 0,
+  "deployed": false,
+  "pending": [
+    "independent GitHub Codex review and CI on final PR head",
+    "maintainer merge review",
+    "concrete staging Access configuration and human identity verification",
+    "approved hosted setup and real identity-provider testing",
+    "human dispositions for the real cases",
+    "separate authorized application of decisions with source and publication fencing",
+    "human accessibility review and hosted rate-limit/load/backup evidence"
+  ],
+  "files": {
+    "migrations/admin/0001_reviews.sql": "bd45c28747a46c73e8f5afcb32a782d7fd633a511e9205b0dc82eca48343ecaa",
+    "package-lock.json": "a8e613ea1370670ae229fa6e89a4219cbc72b3e0017b53f6b4ddbd53dde6f8b4",
+    "package.json": "d3cb9d2e8f798a32fabf505b76d560c659de1d1a000ee1d0c145cb2ca8d83583",
+    "packages/admin/src/auth.ts": "e28d68a11a4b601a04222f358245e9d50928844bb5f467c93c0784070c54a6de",
+    "packages/admin/src/pages.ts": "d3fad6a693deec8b60520cd1ccf7e6fb45b3f8a4ca058a595084e21c688585f0",
+    "packages/admin/src/reviews.ts": "c900faf51ad52e0c0dc18d7ab96d92038adb7a0af955932d232395f375f962d2",
+    "scripts/admin.ts": "12a1849ddfbb672e2950a7f7d90d7ba20a7774cde5a2086ad56222551f6267d0",
+    "scripts/build-worker.mjs": "2b0dc241a0ed340d836275a17a00a9447d3989db461f27e0f31e053c079a332c",
+    "tests/admin-fixtures.ts": "8cbecc8e9f6d9c01ecac73f357fd3d56ffeb38b9ac587005949785f938bfda87",
+    "tests/admin.test.ts": "53b71715e04fe2880c697e9bd1b0f4da844ca62fe42e79892cba11035e0ea715",
+    "tests/browser/admin.spec.ts": "5e068d512644f119af883ddfd2236b0c2e5985203250795100379d0ad97a938d",
+    "workers/admin/src/index.ts": "bf7972b7620c8d4e0c7cb3da4fa38d504fb668f7eafb655a0c4a4ffe354a66c8"
+  }
+}
