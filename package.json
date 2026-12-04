@@ -23,6 +23,8 @@
     "web:status": "node scripts/search.ts status",
     "eligibility:check": "node --use-env-proxy scripts/eligibility.ts check",
     "eligibility:status": "node scripts/eligibility.ts status",
+    "admin:prepare": "node scripts/admin.ts prepare",
+    "admin:status": "node scripts/admin.ts status",
     "test:browser": "playwright test",
     "import:legacy": "node scripts/shadow.ts import",
     "sync:shadow": "node --use-env-proxy scripts/shadow.ts sync",
@@ -41,6 +43,7 @@
     "snapshots:status": "node scripts/snapshots.ts status"
   },
   "dependencies": {
+    "jose": "6.2.19",
     "zod": "4.6.7"
   },
   "overrides": {
