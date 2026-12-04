@@ -2,12 +2,13 @@ import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { validateOntology } from '../packages/ontology/src/ontology.ts';
 import { sampleSnapshot } from '../packages/search/src/sample.ts';
-import { indexSnapshot, revokeIndex } from '../packages/search/src/indexer.ts';
+import { indexSnapshot } from '../packages/search/src/indexer.ts';
 import { CatalogReader } from '../packages/search/src/reader.ts';
 import { LocalReleaseStore } from '../packages/publication/src/store.ts';
 import { localSearch } from './local-search.ts';
 import { localPublication } from './local-publication.ts';
 import { localDatabase } from './local-d1.ts';
+import { refreshEligibilityHolds } from '../packages/eligibility/src/source.ts';
 
 async function main(){
   const command=process.argv[2];if(command!=='sample'&&command!=='catalog'&&command!=='status')throw new Error('USE_SAMPLE_CATALOG_OR_STATUS');
@@ -23,16 +24,14 @@ async function main(){
       const source=await localDatabase(resolve('.local/shadow-d1'));
       try{
         const store=new LocalReleaseStore(publication.db);
-        const restrictions=await source.db.prepare('SELECT github_id FROM visibility_restrictions').all<{github_id:number}>();
-        await store.revoke(restrictions.results.map(r=>r.github_id));
-        const revoked=await publication.db.prepare('SELECT repository_id FROM public_revocations').all<{repository_id:number}>();
-        await revokeIndex(local.db,revoked.results.map(r=>r.repository_id));
+        await refreshEligibilityHolds(source.db,publication.db,local.db);
         const bundle=await store.current();
         // A withdrawn source also withdraws the public index. Never fall back to an old disk export.
         if(!bundle){await local.db.prepare('UPDATE catalog_head SET snapshot_id=NULL,revision=revision+1 WHERE id=1 AND snapshot_id IS NOT NULL').run();
           if(command==='catalog')throw new Error('ELIGIBLE_RELEASE_REQUIRED');}
         if(command==='catalog'&&bundle){
           await indexSnapshot(local.db,bundle.snapshot,'catalog');
+          await refreshEligibilityHolds(source.db,publication.db,local.db);
           const current=await store.current();
           if(!current||current.snapshot.snapshotId!==bundle.snapshot.snapshotId){
             await local.db.prepare('UPDATE catalog_head SET snapshot_id=NULL,revision=revision+1 WHERE id=1').run();throw new Error('SOURCE_CHANGED_DURING_INDEX');}

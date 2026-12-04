@@ -11,6 +11,7 @@ import { verifyDirectory, writeDirectory } from '../packages/publication/src/fil
 import { validateOntology } from '../packages/ontology/src/ontology.ts';
 import { localDatabase } from './local-d1.ts';
 import { localPublication } from './local-publication.ts';
+import { refreshEligibilityHolds } from '../packages/eligibility/src/source.ts';
 
 async function main() {
   const command = process.argv[2];
@@ -28,9 +29,8 @@ async function main() {
     const store = new LocalReleaseStore(local.db);
     const source = await localDatabase(resolve('.local/shadow-d1'));
     try {
-      // Refresh current known restrictions on every CLI read, not just on a successful new capture.
-      const restrictions = await source.db.prepare('SELECT github_id FROM visibility_restrictions').all<{ github_id: number }>();
-      await store.revoke(restrictions.results.map(r => r.github_id));
+      // Refresh restrictions and unexplained-absence holds on every CLI read.
+      await refreshEligibilityHolds(source.db,local.db);
       if (command === 'status') { console.log(JSON.stringify(await store.summary(), null, 2)); return; }
       const legacy = await loadLegacyImport(process.cwd()); const baselineIds = legacy.records.map(r => r.repository.id);
       const capture = await readCapture(source.db, baselineIds);
@@ -40,6 +40,7 @@ async function main() {
       const sectionLabels = (path: string) => anchors.headings.filter(h => h.path === path && h.level === 2 && h.text !== 'Contents').map(h => h.text);
       const { snapshot, coverage } = await buildSnapshot(capture, ontology, { languages: sectionLabels('README.md'), topics: sectionLabels('topics.md') });
       const before = await store.head(); await store.stage(snapshot);
+      await refreshEligibilityHolds(source.db,local.db);
       const latest = await readCapture(source.db, baselineIds); await store.revoke(latest.restrictedIds);
       if (latest.runId !== capture.runId) throw new Error('SOURCE_CHANGED_DURING_BUILD');
       const bundle = await store.readBundle(snapshot.snapshotId); if (!bundle) throw new Error('CANDIDATE_WITHDRAWN');

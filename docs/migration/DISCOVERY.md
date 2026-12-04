@@ -30,13 +30,13 @@ The build is SSR and contains no catalog dataset in client assets. `RAINMANA_BAS
 Default builds/previews use `.local/web-catalog/v3/d1`. Explicit sample builds/previews use `.local/web-sample/v3/d1`; `RAINMANA_DATA_MODE=sample` selects it. These databases share only a deliberately invalid hosted UUID in the local-only Wrangler configuration. The writer rejects mixing sample and catalog versions in either database. The sample banner and project-detail labels derive from the stored index kind, not a browser flag; fictional projects never link to purported upstream repositories. Refresh a sample after 24 hours by rerunning its build command.
 
 ```sh
-npm run web:status  # refresh known restrictions, report whether a real index is readable
+npm run web:status  # refresh restrictions and unknown-absence holds, report readability
 npm run web:index   # import only LocalReleaseStore.current(); fails if withdrawn
 npm run web:build
 npm run web:preview
 ```
 
-Real import reads the guarded release ledger, refreshes shadow restrictions and publication holds into the search database, validates the snapshot, and rechecks the release after indexing. A withdrawn source clears the search head. It never reads raw historical export files. Current real import returns `ELIGIBLE_RELEASE_REQUIRED`: the unresolved 404 hold remains, and evidence is older than the freshness window. There is no hosted publisher or live cross-database revocation service. This CLI is a local bridge, **not production revocation propagation**; hosted activation must wire ongoing restrictions into the public index before deployment is accepted.
+Real import reads the guarded release ledger, refreshes shadow restrictions and unexplained historical-absence holds into the search database, validates the snapshot, and rechecks eligibility and the release after indexing. A withdrawn source clears the search head. It never reads raw historical export files. Current real import returns `ELIGIBLE_RELEASE_REQUIRED`: two unresolved 404 holds remain; the historical release also exceeds the freshness window. See [eligibility checks](ELIGIBILITY.md) for the newer source investigation. There is no hosted publisher or live cross-database revocation service. This CLI is a local bridge, **not production revocation propagation**; hosted activation must wire ongoing restrictions into the public index before deployment is accepted.
 
 ## Read boundary and search contract
 
