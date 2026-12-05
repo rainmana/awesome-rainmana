@@ -55,4 +55,6 @@ The compiled entrypoint is `dist/admin.js`. The integration and browser fixtures
 
 ## Next operational gate
 
+See [private staging preparation](STAGING.md) for the implemented offline bundle command and the account/login handoff. It does not activate a hostname or inspect live Access policy.
+
 No deployment configuration, resource identifiers, route, Access application or login URL ships in this slice. Next, prepare a concrete staging configuration for maintainer approval: separate private databases with migrations, one Access-protected HTTPS hostname, verified human subject/email pairs, a one-hour human-only policy with MFA, disabled request-body/identity logging and private backup/retention controls. Test the real identity-provider flow and origin restrictions before entering actual case decisions. Keep private admin routes, notes, packets and audit records out of public logs, telemetry, model inputs and public exports. Hosted resource creation and activation require the separately reviewed configuration and authorization; this code PR is not production cutover or approval of any repository removal.
