@@ -25,6 +25,7 @@
     "eligibility:status": "node scripts/eligibility.ts status",
     "admin:prepare": "node scripts/admin.ts prepare",
     "admin:status": "node scripts/admin.ts status",
+    "staging:prepare": "node scripts/staging.ts",
     "test:browser": "playwright test",
     "import:legacy": "node scripts/shadow.ts import",
     "sync:shadow": "node --use-env-proxy scripts/shadow.ts sync",
