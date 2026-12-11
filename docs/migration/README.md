@@ -4,6 +4,8 @@
 
 The [governance bootstrap](GOVERNANCE.md), [isolated ingestion/import runbook](INGESTION.md), [ontology/evaluation runbook](ONTOLOGY.md), [README/enrichment runbook](ENRICHMENT.md), [local snapshot/export runbook](SNAPSHOTS.md), [discovery interface runbook](DISCOVERY.md), [eligibility investigation](ELIGIBILITY.md) and [authenticated review runbook](ADMIN.md) describe subsequent implementation and evidence. The baseline below remains an immutable audit checkpoint. The maintainer merged PRs #1–#9; PR #4 integrated the reviewed foundation after the earlier stack merge order left it outside master. Authenticated eligibility review continues from merged master on a separate branch.
 
+PR #10 is now merged. The next [private staging preparation and handoff](STAGING.md) packages the admin for account-specific setup; hosted resources and real login remain pending. Scheduled catalog updates on master are preserved when starting new implementation branches.
+
 Audit date: November 29, 2026 (America/Boise). Machine evidence uses UTC on November 30.
 Baseline: [`f38425036651bb04fabdf39d94c243032552cab1`](https://github.com/rainmana/awesome-rainmana/commit/f38425036651bb04fabdf39d94c243032552cab1).
 

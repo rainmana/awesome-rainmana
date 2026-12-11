@@ -32,6 +32,12 @@ Cloudflare's project estimate is **not** a provider-enforced aggregate hard cap.
 
 ## Separate decisions
 
+### Private admin staging estimate (December 5, 2026)
+
+The proposed first hosted check uses one private Worker and two empty D1 databases, with no queues, R2 upload, provider calls or scheduled jobs. [Workers Free](https://developers.cloudflare.com/workers/platform/pricing/) includes 100,000 requests/day with a 10ms CPU limit; [D1 Free](https://developers.cloudflare.com/d1/platform/pricing/) includes 10 databases, 5M rows read/day, 100,000 rows written/day and 5GB total; [Zero Trust Free](https://www.cloudflare.com/plans/zero-trust-services/) supports up to 50 users. Existing account usage shares these allowances. Subject to actual plan eligibility and usage, this small staging check may cost $0 incremental. Verify JWT/query CPU behavior on the selected plan; local tests do not establish that it fits the free CPU limit. No upgrade is authorized if it does not. Paid-account usage can incur overages under the rates above. Account usage, MFA provider configuration, jurisdiction and backup/retention requirements remain unverified; see [STAGING.md](STAGING.md).
+
+### Approval gates
+
 | Gate | Concrete decision |
 | --- | --- |
 | Architecture | Review ADRs and authorize the next isolated implementation slice; no production mutation implied |
