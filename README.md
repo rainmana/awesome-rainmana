@@ -102,6 +102,7 @@
 
 ## Assembly 
 
+- [binarygolf/BGGP](https://github.com/binarygolf/BGGP) - Binary Golf Grand Prix
 - [apple/swift-crypto](https://github.com/apple/swift-crypto) - Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.
 - [loonwerks/CASE](https://github.com/loonwerks/CASE) - DARPA CASE program
 - [CyberGrandChallenge/libcgc](https://github.com/CyberGrandChallenge/libcgc) - DARPA Cyber Grand Challenge OS syscall library
@@ -439,6 +440,7 @@
 
 ## C++ 
 
+- [PowerDNS/pdns](https://github.com/PowerDNS/pdns) - PowerDNS Authoritative, PowerDNS Recursor, dnsdist
 - [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel) - Goxel: Free and Open Source 3D Voxel Editor
 - [pwilkin/trellis.cpp](https://github.com/pwilkin/trellis.cpp) - TRELLIS.2 image-to-3D in C++/GGML (CUDA + Vulkan), with a resident HTTP server
 - [AsPJT/DungeonTemplateLibrary](https://github.com/AsPJT/DungeonTemplateLibrary) - 🌏: Dungeon free resources (terrain & roguelike generation)
@@ -974,6 +976,7 @@
 - [jm33-m0/emp3r0r](https://github.com/jm33-m0/emp3r0r) - Stealthy, Linux-first multi-operator C2 with a self-healing mesh, in-memory execution,  AI-driven MCP assistant, and autonomous evasion loop.
 - [BishopFox/sliver](https://github.com/BishopFox/sliver) - Adversary Emulation Framework
 - [projectdiscovery/subfinder](https://github.com/projectdiscovery/subfinder) - Fast passive subdomain enumeration tool.
+- [filegator/filegator](https://github.com/filegator/filegator) - Powerful Multi-User File Manager
 - [mickael-kerjean/filestash](https://github.com/mickael-kerjean/filestash) - :file_folder: Universal File Management Platform (for humans and agents)
 - [ezekg/git-hound](https://github.com/ezekg/git-hound) - Git plugin that prevents sensitive data from being committed.
 - [fatedier/frp](https://github.com/fatedier/frp) - A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
@@ -1701,6 +1704,7 @@
 
 ## Others 
 
+- [nationalarchives/pronom](https://github.com/nationalarchives/pronom) - PRONOM is an online database that provides clear, reliable information about digital file formats.
 - [michelpereira/awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games) - Collection of Games that have the source code available on GitHub
 - [elManto/elmanto.github.io](https://github.com/elManto/elmanto.github.io) - 
 - [shankarsivarajan/IthkuilBasic](https://github.com/shankarsivarajan/IthkuilBasic) - Ithkuil font in the "calligraphic" style.
@@ -2126,7 +2130,6 @@
 - [php-embed/Embed](https://github.com/php-embed/Embed) - Get info from any web service or page
 - [symfony/panther](https://github.com/symfony/panther) - A browser testing and web crawling library for PHP and Symfony
 - [netgen/query-translator](https://github.com/netgen/query-translator) - Query Translator is a search query translator with AST representation
-- [filegator/filegator](https://github.com/filegator/filegator) - Powerful Multi-User File Manager
 - [fuzzdb-project/fuzzdb](https://github.com/fuzzdb-project/fuzzdb) - Dictionary of attack patterns and primitives for black-box application fault injection and resource discovery.
 - [opnsense/core](https://github.com/opnsense/core) - OPNsense GUI, API and systems backend
 - [pan-unit42/iocs](https://github.com/pan-unit42/iocs) - Indicators from Unit 42 Public Reports
@@ -2193,6 +2196,7 @@
 
 ## Python 
 
+- [construct/construct](https://github.com/construct/construct) - Construct: Declarative data structures for python that allow symmetric parsing and building
 - [onekey-sec/ubi_reader](https://github.com/onekey-sec/ubi_reader) - Collection of Python scripts for reading information about and extracting data from UBI and UBIFS images.
 - [CodeGraphContext/CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) - An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.
 - [fizyk20/ithkuil](https://github.com/fizyk20/ithkuil) - A set of tools for analysis of texts in the Ithkuil constructed language
