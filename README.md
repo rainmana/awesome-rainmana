@@ -441,6 +441,10 @@
 
 ## C++ 
 
+- [not1cyyy/Selene](https://github.com/not1cyyy/Selene) - Unity IL2CPP Auto-Mapper plugin for IDA Pro
+- [not1cyyy/Anti-Cheat-Amateur](https://github.com/not1cyyy/Anti-Cheat-Amateur) - Stealth virtualized memory scanner designed to operate undetected by Tencent ACE (Anti-Cheat Expert)
+- [not1cyyy/Kiroshi](https://github.com/not1cyyy/Kiroshi) - Anti-Cheat Artifacts detector plugin for IDA Pro
+- [not1cyyy/War-Thunder-Unlocked](https://github.com/not1cyyy/War-Thunder-Unlocked) - External Cheat designed to unlock all vehicles, weapons, and modifications for offline test drives in War Thunder.
 - [PowerDNS/pdns](https://github.com/PowerDNS/pdns) - PowerDNS Authoritative, PowerDNS Recursor, dnsdist
 - [guillaumechereau/goxel](https://github.com/guillaumechereau/goxel) - Goxel: Free and Open Source 3D Voxel Editor
 - [pwilkin/trellis.cpp](https://github.com/pwilkin/trellis.cpp) - TRELLIS.2 image-to-3D in C++/GGML (CUDA + Vulkan), with a resident HTTP server
@@ -644,7 +648,7 @@
 - [1amSimp1e/dots](https://github.com/1amSimp1e/dots) - Nothing here but Dotfiles & Customization 💫
 - [dchristl/esp32_nat_router_extended](https://github.com/dchristl/esp32_nat_router_extended) - a simple ESP32 NAT Router with some additional features
 - [OWASP/wstg](https://github.com/OWASP/wstg) - The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.
-- [troxler/awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) - List of awesome CSS frameworks in 2026
+- [troxler/awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) - List of awesome CSS frameworks in 2027
 - [joernweissenborn/lcars](https://github.com/joernweissenborn/lcars) - CSS Framework to style web pages like the fictional computer operating system of a popular sci-fi franchise.
 
 ## Clojure 
@@ -2133,6 +2137,7 @@
 
 ## Pascal 
 
+- [not1cyyy/PowerVM](https://github.com/not1cyyy/PowerVM) - Stealth Type-1 Hypervisor designed specifically to debug processes protected by modern Anti-Cheat systems like Tencent ACE and VMProtect
 - [cheat-engine/cheat-engine](https://github.com/cheat-engine/cheat-engine) - Cheat Engine. A development environment focused on modding
 
 ## Perl 
@@ -2193,6 +2198,8 @@
 
 ## Python 
 
+- [EleutherAI/deep-ignorance](https://github.com/EleutherAI/deep-ignorance) - 
+- [rainmana/autognosis](https://github.com/rainmana/autognosis) - Can a language model predict the consequences of editing its own weights? Reversible experiments, paired controls and a local MCP server.
 - [kobimusic/dettato](https://github.com/kobimusic/dettato) - SOTA multi-instrument audio-to-MIDI transcriber
 - [Rexeh/joystick-diagrams](https://github.com/Rexeh/joystick-diagrams) - Automatically create hardware-accurate visual reference cards for your HOTAS bindings. Supports DCS World, MSFS, Star Citizen, IL-2, Joystick Gremlin, Elite Dangerous, Falcon BMS. Free and open-source
 - [construct/construct](https://github.com/construct/construct) - Construct: Declarative data structures for python that allow symmetric parsing and building
@@ -2811,7 +2818,6 @@
 - [mahaloz/decomp2dbg](https://github.com/mahaloz/decomp2dbg) - A plugin to introduce interactive symbols into your debugger from your decompiler
 - [ex0dus-0x/fuzzable](https://github.com/ex0dus-0x/fuzzable) - Framework for Automating Fuzzable Target Discovery with Static Analysis.
 - [aalex954/Hidden-in-Plain-Hex](https://github.com/aalex954/Hidden-in-Plain-Hex) - CTF Writeup- Hidden in Plain Hex
-- [bee-san/pyWhat](https://github.com/bee-san/pyWhat) - 🐸   Identify anything. pyWhat easily lets you identify emails, IP addresses, and more. Feed it a .pcap file or some text and it'll tell you what it is! 🧙‍♀️
 - [Trusted-AI/adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) - Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams
 - [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) - Open-Source Unified Vulnerability Management, DevSecOps & ASPM
 - [OWASP/pytm](https://github.com/OWASP/pytm) - A Pythonic framework for threat modeling
@@ -3511,6 +3517,7 @@
 - [jdx/mise](https://github.com/jdx/mise) - dev tools, env vars, task runner
 - [tursodatabase/turso](https://github.com/tursodatabase/turso) - A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.
 - [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep) - ripgrep recursively searches directories for a regex pattern while respecting your gitignore
+- [bee-san/pyWhat](https://github.com/bee-san/pyWhat) - 🐸   Identify anything. pyWhat easily lets you identify emails, IP addresses, and more. Feed it a .pcap file or some text and it'll tell you what it is! 🧙‍♀️
 - [swanandx/lemmeknow](https://github.com/swanandx/lemmeknow) - The fastest way to identify anything!
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) - Truly independent web browser
 - [adileo/squirreldisk](https://github.com/adileo/squirreldisk) - Free, open-source disk usage analyzer for macOS, Windows and Linux. See what fills your disk, servers (SSH) and cloud storage in an animated sunburst or treemap, and clean it up safely. A DaisyDisk, W
