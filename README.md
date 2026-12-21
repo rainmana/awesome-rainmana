@@ -1914,7 +1914,7 @@
 - [brunopulis/awesome-a11y](https://github.com/brunopulis/awesome-a11y) - A curate list about A11Y
 - [ligurio/sqa-wiki](https://github.com/ligurio/sqa-wiki) - My own notes (drafts mostly) about software quality
 - [emijrp/awesome-awesome](https://github.com/emijrp/awesome-awesome) - A curated list of awesome curated lists of many topics.
-- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🐚
+- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🫧
 - [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell) - A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.
 - [stevemao/awesome-git-addons](https://github.com/stevemao/awesome-git-addons) - :sunglasses: A curated list of add-ons that extend/enhance the git CLI.
 - [secfigo/Awesome-Fuzzing](https://github.com/secfigo/Awesome-Fuzzing) - A curated list of fuzzing resources ( Books, courses - free and paid, videos, tools, tutorials and vulnerable applications to practice on ) for learning Fuzzing and initial phases of Exploit Developme
@@ -2199,6 +2199,7 @@
 
 ## Python 
 
+- [LeonGuertler/SuperTinyLanguageModels](https://github.com/LeonGuertler/SuperTinyLanguageModels) - 
 - [opengeos/aws-open-data](https://github.com/opengeos/aws-open-data) - A list of open datasets on AWS
 - [EleutherAI/deep-ignorance](https://github.com/EleutherAI/deep-ignorance) - 
 - [rainmana/autognosis](https://github.com/rainmana/autognosis) - Can a language model predict the consequences of editing its own weights? Reversible experiments, paired controls and a local MCP server.
