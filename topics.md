@@ -1242,7 +1242,7 @@
 - [brunopulis/awesome-a11y](https://github.com/brunopulis/awesome-a11y) - A curate list about A11Y
 - [emijrp/awesome-awesome](https://github.com/emijrp/awesome-awesome) - A curated list of awesome curated lists of many topics.
 - [awesome-lists/awesome-bash](https://github.com/awesome-lists/awesome-bash) - A curated list of delightful Bash scripts and resources.
-- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🐚
+- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🫧
 - [unixorn/awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) - A collection of ZSH frameworks, plugins, themes and tutorials.
 - [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell) - A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.
 - [stevemao/awesome-git-addons](https://github.com/stevemao/awesome-git-addons) - :sunglasses: A curated list of add-ons that extend/enhance the git CLI.
@@ -5974,6 +5974,7 @@
 
 ## others 
 
+- [LeonGuertler/SuperTinyLanguageModels](https://github.com/LeonGuertler/SuperTinyLanguageModels) - 
 - [RobertStephens/BinVis](https://github.com/RobertStephens/BinVis) - Visual arbitrary binary files using Hilbert space filling curves and thresholding
 - [EleutherAI/deep-ignorance](https://github.com/EleutherAI/deep-ignorance) - 
 - [rainmana/autognosis](https://github.com/rainmana/autognosis) - Can a language model predict the consequences of editing its own weights? Reversible experiments, paired controls and a local MCP server.
