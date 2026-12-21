@@ -441,6 +441,7 @@
 
 ## C++ 
 
+- [RobertStephens/BinVis](https://github.com/RobertStephens/BinVis) - Visual arbitrary binary files using Hilbert space filling curves and thresholding
 - [not1cyyy/Selene](https://github.com/not1cyyy/Selene) - Unity IL2CPP Auto-Mapper plugin for IDA Pro
 - [not1cyyy/Anti-Cheat-Amateur](https://github.com/not1cyyy/Anti-Cheat-Amateur) - Stealth virtualized memory scanner designed to operate undetected by Tencent ACE (Anti-Cheat Expert)
 - [not1cyyy/Kiroshi](https://github.com/not1cyyy/Kiroshi) - Anti-Cheat Artifacts detector plugin for IDA Pro
@@ -2198,6 +2199,7 @@
 
 ## Python 
 
+- [opengeos/aws-open-data](https://github.com/opengeos/aws-open-data) - A list of open datasets on AWS
 - [EleutherAI/deep-ignorance](https://github.com/EleutherAI/deep-ignorance) - 
 - [rainmana/autognosis](https://github.com/rainmana/autognosis) - Can a language model predict the consequences of editing its own weights? Reversible experiments, paired controls and a local MCP server.
 - [kobimusic/dettato](https://github.com/kobimusic/dettato) - SOTA multi-instrument audio-to-MIDI transcriber
