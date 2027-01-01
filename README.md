@@ -1700,7 +1700,6 @@
 
 - [jakubtomsu/awesome-odin](https://github.com/jakubtomsu/awesome-odin) - A collection of Odin libraries, bindings, software and resources
 - [rainmana/spall-web](https://github.com/rainmana/spall-web) - Simple, Fast, Portable Profiling
-- [Skytrias/todool](https://github.com/Skytrias/todool) - Powerful Todo Editor
 
 ## Others 
 
