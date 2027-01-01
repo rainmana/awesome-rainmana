@@ -137,6 +137,7 @@
 
 ## C 
 
+- [ivoszbg/bb-usbdl](https://github.com/ivoszbg/bb-usbdl) - 
 - [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 - [the-developer-guy/SmokeDisplays](https://github.com/the-developer-guy/SmokeDisplays) - Library for salvaged displays from vapes
 - [onekey-sec/sasquatch](https://github.com/onekey-sec/sasquatch) - 
@@ -728,6 +729,7 @@
 
 ## Go 
 
+- [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) - Fully autonomous AI Agents system capable of performing complex penetration testing tasks
 - [rclone/rclone-ui](https://github.com/rclone/rclone-ui) - The cross-platform GUI for rclone & S3.
 - [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) - Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own m
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
@@ -2197,6 +2199,10 @@
 
 ## Python 
 
+- [mechpen/sockdump](https://github.com/mechpen/sockdump) - Dump unix domain socket traffic with bpf
+- [usestrix/strix](https://github.com/usestrix/strix) - Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
+- [Zenofex/SoC-BootROMs](https://github.com/Zenofex/SoC-BootROMs) - BootROM dumps from misc SoCs
+- [Daniel224455/SoC-BootROMs](https://github.com/Daniel224455/SoC-BootROMs) - BootROM dumps from misc SoCs
 - [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) - Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 - [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) - Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
 - [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
