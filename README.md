@@ -679,6 +679,7 @@
 
 ## Dart 
 
+- [BlueBubblesApp/bluebubbles-app](https://github.com/BlueBubblesApp/bluebubbles-app) - A cross-platform app ecosystem, bringing iMessage to Android, PC (Windows, Linux, & even macOS), and Web!
 - [daodao97/chatmcp](https://github.com/daodao97/chatmcp) - ChatMCP is an AI chat client implementing the Model Context Protocol (MCP).
 - [Xingsandesu/CarrotAI](https://github.com/Xingsandesu/CarrotAI) - CarrotAI is a cutting-edge AI agent application that delivers real-time streaming chat via Server-Sent Events (SSE) with built-in Model Control Protocol (MCP) integration. It supports concurrent conne
 - [flutter/flutter](https://github.com/flutter/flutter) - Flutter makes it easy and fast to build beautiful apps for mobile and beyond
@@ -1222,6 +1223,7 @@
 
 ## JavaScript 
 
+- [rainmana/tinybrain-obsidian-plugin](https://github.com/rainmana/tinybrain-obsidian-plugin) - Capture field notes, cite local tinybrain evidence, and flag report claims that need another look in Obsidian.
 - [Maxunit/bl4_echo_mod_menu](https://github.com/Maxunit/bl4_echo_mod_menu) - A Borderlands 4 Native Mod Menu
 - [porpoiseless/ithkuil](https://github.com/porpoiseless/ithkuil) - tools for the ithkuil language
 - [rsimmons/isovoxel](https://github.com/rsimmons/isovoxel) - Isometric voxel generative art
@@ -1705,6 +1707,7 @@
 
 ## Others 
 
+- [45hgv43whgf/ACBFRToolsPublic](https://github.com/45hgv43whgf/ACBFRToolsPublic) - 
 - [Papyrusans/ReadyOrNot-Weapon-Mods](https://github.com/Papyrusans/ReadyOrNot-Weapon-Mods) - This project is all about helping people who want to update and fix my ReadyOrNot mods more easily after I no longer maintain it.
 - [nationalarchives/pronom](https://github.com/nationalarchives/pronom) - PRONOM is an online database that provides clear, reliable information about digital file formats.
 - [michelpereira/awesome-open-source-games](https://github.com/michelpereira/awesome-open-source-games) - Collection of Games that have the source code available on GitHub
@@ -2020,7 +2023,6 @@
 - [danielecook/Awesome-Bioinformatics](https://github.com/danielecook/Awesome-Bioinformatics) - A curated list of awesome Bioinformatics libraries and software.
 - [broadinstitute/AwesomeGenomics](https://github.com/broadinstitute/AwesomeGenomics) - Cancer Data Science's go to place for excellent genomics tools and packages
 - [jesusprubio/awesome-nodejs-pentest](https://github.com/jesusprubio/awesome-nodejs-pentest) - :skull_and_crossbones: Delightful Node.js packages useful for penetration testing, exploiting, reverse engineer, cryptography ...
-- [Anil-matcha/Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) - Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI
 - [streaak/keyhacks](https://github.com/streaak/keyhacks) - Keyhacks is a repository which shows quick ways in which API keys leaked by a bug bounty program can be checked to see if they're valid.
 - [rainmana/neurodiversity-checklists](https://github.com/rainmana/neurodiversity-checklists) - Checklists and guides to help neurodivergent people navigate the workplace
 - [tylerha97/awesome-reversing](https://github.com/tylerha97/awesome-reversing) - A curated list of awesome reversing resources
@@ -2199,6 +2201,7 @@
 
 ## Python 
 
+- [extremecoders-re/pyinstxtractor](https://github.com/extremecoders-re/pyinstxtractor) - PyInstaller Extractor
 - [mechpen/sockdump](https://github.com/mechpen/sockdump) - Dump unix domain socket traffic with bpf
 - [usestrix/strix](https://github.com/usestrix/strix) - Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 - [Zenofex/SoC-BootROMs](https://github.com/Zenofex/SoC-BootROMs) - BootROM dumps from misc SoCs
@@ -3061,6 +3064,7 @@
 - [tobiabocchi/flipperzero-bruteforce](https://github.com/tobiabocchi/flipperzero-bruteforce) - Brute force subghz fixed codes using flipper zero
 - [agrawalsmart7/scodescanner](https://github.com/agrawalsmart7/scodescanner) - SCodeScanner stands for Source Code scanner where the user can scans the source code for finding the Critical Vulnerabilities.
 - [tg12/script-toolbox](https://github.com/tg12/script-toolbox) - This repository contains a collection of scripts and tools that I have written to solve various problems that I have come across.
+- [Anil-matcha/Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) - Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI
 - [openai/chatgpt-retrieval-plugin](https://github.com/openai/chatgpt-retrieval-plugin) - The ChatGPT Retrieval Plugin lets you easily find personal or work documents by asking questions in natural language.
 - [andresriancho/enumerate-iam](https://github.com/andresriancho/enumerate-iam) - Enumerate the permissions associated with AWS credential set
 - [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
@@ -3811,6 +3815,7 @@
 
 ## TypeScript 
 
+- [photon-hq/spectrum-ts](https://github.com/photon-hq/spectrum-ts) - Bring agents to any interfaces
 - [lusor-ai/lusor](https://github.com/lusor-ai/lusor) - Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
 - [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) - Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% loca
 - [JonnoC/CodeRAG](https://github.com/JonnoC/CodeRAG) - Advanced graph-based code analysis for AI-assisted software development
